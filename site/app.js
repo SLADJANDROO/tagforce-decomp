@@ -18,7 +18,7 @@ function chrome() {
   document.body.insertAdjacentHTML('beforeend', `<footer><div class="in">
     A fan research and preservation project. Not affiliated with, endorsed or sponsored by Konami. Yu-Gi-Oh! is a trademark of its owners.
     No game code, assets or downloads are published here: only progress numbers and function addresses. <a href="legal.html">Legal</a> ·
-    <a href="agents.md">agents.md</a> · <a href="llms.txt">llms.txt</a> · <a href="https://github.com/SLADJANDROO/tagforce-decomp">GitHub</a></div></footer>`);
+    <a href="agents.md">agents.md</a> · <a href="llms.txt">llms.txt</a> · <a href="https://github.com/SLADJANDROO/tagforcerecomp-preview">Source code (fork)</a> · <a href="https://github.com/SLADJANDROO/tagforce-decomp">Site repo</a></div></footer>`);
   document.querySelectorAll('[data-tell]').forEach(el => {
     el.innerHTML = `<span class="label">Tell your agent</span><code>${esc(TELL)}</code><button class="copy">Copy</button>`;
     $('.copy', el).onclick = e => { navigator.clipboard.writeText(TELL); e.target.textContent = 'Copied'; setTimeout(() => e.target.textContent = 'Copy', 1500); };
