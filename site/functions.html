@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tag Force Decomp - functions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="functions">
+<main>
+  <div class="hero">
+    <div class="kicker">Every function of the game</div>
+    <h1>Functions</h1>
+    <p>Each row is one function of the game: its id (module and address, the name it has in the generated C), its size,
+      whether it is done, and what we know about it. Agents use the same list through <code>api/v1/functions/&lt;module&gt;.json</code>.</p>
+  </div>
+  <section>
+    <div class="filters">
+      <select id="module"></select>
+      <select id="status"><option value="all">All</option><option value="todo">To do</option><option value="claimed">Claimed</option><option value="done">Done</option></select>
+      <input id="q" type="search" placeholder="Search address, name or description…">
+    </div>
+    <p class="count" id="count">Loading…</p>
+    <div class="panel" id="list"></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1252 @@
+{
+"BOOT:08833fc4": {
+"name": "Every frame",
+"what": "The game calls this once every frame. Hook it to run your own code every frame.",
+"watch_out": ""
+},
+"BOOT:0884a694": {
+"name": "Read deck recipe",
+"what": "Loads a built-in deck (recipe RCPnnn) into a 0x108-byte box: counts + main/side/extra card ids.",
+"watch_out": "Several mods changing it at once clash (only one may replace it)"
+},
+"BOOT:0884a5cc": {
+"name": "Deck name",
+"what": "Gives the name of the game's ready-made deck number N (Jaden's: 1 New Hero Summon, 2 Ultimate Hero, 3 Comradery, 4 Power of Slifer Red, 5 Former Master, 6 Hero Omen; 7 Heart of Gold is Syrus's; 232 Elemental Hero Deck).",
+"watch_out": "Empty names are unused numbers"
+},
+"BOOT:0883f4f8": {
+"name": "Commit duel setup",
+"what": "Copies the player's saved deck into the duel just before it starts.",
+"watch_out": ""
+},
+"BOOT:0883f4ec": {
+"name": "Duel settings block",
+"what": "Address of the duel setup data (+0x11a = 2 means a tag duel with four duelists).",
+"watch_out": ""
+},
+"BOOT:0883f400": {
+"name": "Duel option",
+"what": "Reads a duel option (option 3 = Auto Draw).",
+"watch_out": ""
+},
+"BOOT:0884b46c": {
+"name": "Card name",
+"what": "Gives the card's name (UTF-16 text).",
+"watch_out": ""
+},
+"BOOT:0884b4b8": {
+"name": "Card text",
+"what": "Gives the card's description (UTF-16 text; $C codes mark colours).",
+"watch_out": ""
+},
+"BOOT:0884b4f8": {
+"name": "Card properties",
+"what": "Card id -> its 8 bytes in CARD_Prop (ATK/DEF/level/attribute/category/rarity).",
+"watch_out": "word1 bits 0-3 = category, 4-7 = attribute (1 LIGHT..6 WIND), 20-22 = rarity (0 common 1 rare 3 super 4 ultra), bit 31 = blocks Graveyard revival"
+},
+"BOOT:0884b7ec": {
+"name": "Card ATK",
+"what": "Card id -> ATK.",
+"watch_out": ""
+},
+"BOOT:0884b830": {
+"name": "Card DEF",
+"what": "Card id -> DEF.",
+"watch_out": ""
+},
+"BOOT:0884b77c": {
+"name": "Card level",
+"what": "Card id -> level (stars).",
+"watch_out": ""
+},
+"BOOT:0884b754": {
+"name": "Card kind",
+"what": "Card id -> kind (9 = trap).",
+"watch_out": ""
+},
+"BOOT:0884c0d8": {
+"name": "Is monster?",
+"what": "Card id -> 1 if it is a monster.",
+"watch_out": ""
+},
+"BOOT:0884b8fc": {
+"name": "Ban list status",
+"what": "Card id -> forbidden/limited/semi-limited status (0-2; 3 = unlimited).",
+"watch_out": ""
+},
+"BOOT:0884b9ec": {
+"name": "Card genre bit",
+"what": "Is search tag (genre) number N set for this card? 35 tags like Toon / Spirit / Search Deck.",
+"watch_out": "See genre list in GUIDE"
+},
+"BOOT:0883de3c": {
+"name": "Collection entry",
+"what": "Card id -> its collection entry; 0 for ids that are not collectable cards.",
+"watch_out": ""
+},
+"BOOT:0884de5c": {
+"name": "Spell speed",
+"what": "Spell speed of a card's effect.",
+"watch_out": ""
+},
+"BOOT:0883d908": {
+"name": "Read DP",
+"what": "Reads the player's Duel Points (money).",
+"watch_out": ""
+},
+"BOOT:0883d938": {
+"name": "Add DP",
+"what": "Adds Duel Points.",
+"watch_out": ""
+},
+"BOOT:0883d698": {
+"name": "Save base",
+"what": "Base address of the save data.",
+"watch_out": ""
+},
+"BOOT:08840200": {
+"name": "Recipe slot",
+"what": "Address of saved deck recipe slot k (50 slots of 348 bytes; +0 used +4 name +84 deck).",
+"watch_out": ""
+},
+"BOOT:08833540": {
+"name": "Data file member",
+"what": "Gets a member of a packed data file (.ehp) by its name, e.g. the duel's card back pictures. Answering with your own picture's address swaps it.",
+"watch_out": "The duel asks for cil_0000.gim / cim_0000.gim more than once per duel (from BOOT 08833e74 and libduel_draw)."
+},
+"BOOT:08851b7c": {
+"name": "Stream request",
+"what": "Asks for a file to be loaded in the background.",
+"watch_out": ""
+},
+"BOOT:08851f00": {
+"name": "Stream ready?",
+"what": "Is the background file load finished?",
+"watch_out": ""
+},
+"BOOT:08851d24": {
+"name": "Stream get",
+"what": "Gets the loaded file.",
+"watch_out": ""
+},
+"BOOT:08863294": {
+"name": "Play sound effect",
+"what": "Plays a sound effect by number.",
+"watch_out": "Deck Edit ids: 25106 cursor 25107 open 25108 close 25110"
+},
+"BOOT:08862f70": {
+"name": "Play music",
+"what": "Starts a background music track.",
+"watch_out": "Pinch music = Destiny Draw trigger"
+},
+"BOOT:08841664": {
+"name": "Read string",
+"what": "Gets string number N from a text resource.",
+"watch_out": ""
+},
+"BOOT:08844f40": {
+"name": "Draw text",
+"what": "Draws a line of text. Positions are in 1/64 pixel.",
+"watch_out": "Text colour/size live at u32(0x088ED190)+0x50000: +0xC14 colour, +0xC2B height, +0xC44 list cursor"
+},
+"BOOT:08845e6c": {
+"name": "Draw text fitted",
+"what": "Draws text shrunk to fit a width (calls Draw text).",
+"watch_out": ""
+},
+"BOOT:08844804": {
+"name": "Text width",
+"what": "Measures how wide a text is (in 1/64 pixel).",
+"watch_out": ""
+},
+"BOOT:0884474c": {
+"name": "Font size",
+"what": "Sets the font size.",
+"watch_out": "EU font sizes are NOT at the USA cheat addresses"
+},
+"BOOT:08846c44": {
+"name": "Small caps on/off",
+"what": "Turns small capitals on (1) or off.",
+"watch_out": ""
+},
+"BOOT:0884479c": {
+"name": "Text colour",
+"what": "Sets the text colour.",
+"watch_out": ""
+},
+"BOOT:08848a14": {
+"name": "Draw window",
+"what": "Draws a game window/menu (box",
+"watch_out": " buttons)."
+},
+"BOOT:08848720": {
+"name": "Set up window",
+"what": "Lays out a menu window (item count at +204).",
+"watch_out": ""
+},
+"BOOT:088493cc": {
+"name": "Update window",
+"what": "Moves the cursor and returns the chosen row (-1 none / -2 cancel).",
+"watch_out": ""
+},
+"BOOT:08849ad8": {
+"name": "Close window",
+"what": "Closes a window.",
+"watch_out": ""
+},
+"BOOT:08849e40": {
+"name": "Row highlight",
+"what": "Draws the highlight bar on the selected row.",
+"watch_out": ""
+},
+"BOOT:08849fb8": {
+"name": "Window box",
+"what": "Draws a window's box.",
+"watch_out": ""
+},
+"BOOT:08849b0c": {
+"name": "Window button",
+"what": "Draws a window's button.",
+"watch_out": ""
+},
+"BOOT:08839098": {
+"name": "Begin draw list",
+"what": "Starts a list of drawing commands for the graphics chip.",
+"watch_out": ""
+},
+"BOOT:088391b0": {
+"name": "End draw list",
+"what": "Finishes a drawing list. Good place to draw things on top.",
+"watch_out": ""
+},
+"BOOT:0883922c": {
+"name": "Allocate in list",
+"what": "Reserves space inside the current drawing list.",
+"watch_out": ""
+},
+"BOOT:088392d4": {
+"name": "Enable feature",
+"what": "Turns a graphics feature on (blending etc).",
+"watch_out": ""
+},
+"BOOT:088394bc": {
+"name": "Disable feature",
+"what": "Turns a graphics feature off.",
+"watch_out": ""
+},
+"BOOT:08834d34": {
+"name": "Bind texture",
+"what": "Chooses which picture (texture) the next sprites use.",
+"watch_out": ""
+},
+"BOOT:08839d68": {
+"name": "Sprite size",
+"what": "Sets the size of the next sprite.",
+"watch_out": ""
+},
+"BOOT:08839b70": {
+"name": "Draw sprite",
+"what": "Draws a rectangle/picture on screen.",
+"watch_out": ""
+},
+"BOOT:0883a9e4": {
+"name": "Set colour",
+"what": "Sets the tint colour.",
+"watch_out": ""
+},
+"BOOT:0883ae84": {
+"name": "Texture function",
+"what": "How texture and colour mix.",
+"watch_out": "Leave it at (0,1) afterwards: (0,0) breaks transparency of everything drawn next"
+},
+"BOOT:0883ae34": {
+"name": "Texture filter",
+"what": "Smooth or sharp (nearest) scaling.",
+"watch_out": ""
+},
+"BOOT:0883b6b8": {
+"name": "Blend mode",
+"what": "How new pixels mix with old ones (normal / additive glow).",
+"watch_out": ""
+},
+"BOOT:0883b3e4": {
+"name": "Scissor",
+"what": "Clips drawing to a rectangle.",
+"watch_out": ""
+},
+"BOOT:0883adb4": {
+"name": "Texture format",
+"what": "Sets the pixel format of a raw texture.",
+"watch_out": ""
+},
+"BOOT:0883acac": {
+"name": "Texture image",
+"what": "Points a texture at raw pixels in memory. Hook it to swap one picture for another.",
+"watch_out": "Non power-of-two sizes are rounded to 1024 and re-uploaded every frame = lag"
+},
+"BOOT:08831a70": {
+"name": "Layout node draw",
+"what": "Draws one piece of a screen layout file (frames/boxes).",
+"watch_out": ""
+},
+"BOOT:088340d4": {
+"name": "Timer",
+"what": "Frame timer (bit 3 used for blinking).",
+"watch_out": ""
+},
+"BOOT:08852678": {
+"name": "Card panel (whole)",
+"what": "Draws the card panel (picture, stats, name, type, text) used by duels and Deck Edit. In duels it is called from return 09a1a21c with state = the duel panel's block (+0 card id, -1 hidden; +136 / +140 text scroll and its end, 1/64 px). Returns the list cursor, so its drawing can be thrown away by handing back the starting cursor.",
+"watch_out": ""
+},
+"BOOT:0885389c": {
+"name": "Panel card picture",
+"what": "Draws the big card picture into a 108x154 texture then one sprite.",
+"watch_out": ""
+},
+"BOOT:08854398": {
+"name": "ATK bar background",
+"what": "Dark bar behind the ATK/DEF line.",
+"watch_out": ""
+},
+"BOOT:088559cc": {
+"name": "Stats line",
+"what": "Draws ATK (088550b0), DEF (08855194), attribute (08855278), type (0885533c).",
+"watch_out": ""
+},
+"BOOT:08855ef4": {
+"name": "Level stars",
+"what": "Draws the level stars.",
+"watch_out": ""
+},
+"BOOT:08854550": {
+"name": "Card text box",
+"what": "Draws the name/type/description text box with scrolling.",
+"watch_out": ""
+},
+"BOOT:08856740": {
+"name": "Scroll bar",
+"what": "Scroll bar of the text box.",
+"watch_out": ""
+},
+"BOOT:0885366c": {
+"name": "Panel update",
+"what": "Per-frame panel logic incl. the card change fade.",
+"watch_out": ""
+},
+"BOOT:08852e84": {
+"name": "Show card in panel",
+"what": "The right way to change which card the panel shows (through the panel object, not by writing the state).",
+"watch_out": "Writing state+0 directly loops the change animation forever"
+},
+"BOOT:08856550": {
+"name": "Build panel state",
+"what": "Builds the panel state from its object each frame.",
+"watch_out": ""
+},
+"BOOT:088564f4": {
+"name": "Big image loader",
+"what": "Loads the big card image.",
+"watch_out": "Never ready for cards with no art; forcing it crashes"
+},
+"BOOT:08853f48": {
+"name": "Spell property icon",
+"what": "Spell/trap property icon.",
+"watch_out": ""
+},
+"BOOT:08854004": {
+"name": "Spell kind icon",
+"what": "Spell/trap kind icon.",
+"watch_out": ""
+},
+"BOOT:08857cd4": {
+"name": "Card Details screen",
+"what": "Draws the full Card Details screen (no inputs: reads its block at 08bf0cdc). Deck Edit calls it from 08f04588 (return address 08f045ac) and draws nothing else while it is open.",
+"watch_out": "Skipping it leaves a black screen: call Deck Edit's normal draw 08f06650 yourself first to keep the editor behind"
+},
+"BOOT:08859970": {
+"name": "Genre icon",
+"what": "Draws one search-tag icon.",
+"watch_out": ""
+},
+"libdeck:08efca00": {
+"name": "(module start) libdeck",
+"what": "Deck Edit code is loaded here (address shared with other screens' modules).",
+"watch_out": "Check module_loaded() in hooks"
+},
+"libdeck:08efcb68": {
+"name": "Build Trunk list",
+"what": "Builds the list of all owned cards (Trunk).",
+"watch_out": ""
+},
+"libdeck:08efd69c": {
+"name": "Remove card from list",
+"what": "Removes one card from a deck list.",
+"watch_out": ""
+},
+"libdeck:08efd8d4": {
+"name": "Add card to list",
+"what": "Adds a card (6-byte entry) to a deck list. Merges copies in the Trunk.",
+"watch_out": ""
+},
+"libdeck:08efd43c": {
+"name": "Count copies",
+"what": "Counts copies of a card.",
+"watch_out": ""
+},
+"libdeck:08efeab0": {
+"name": "Move card (X button)",
+"what": "The game's own 'move this card' action.",
+"watch_out": "Builds its message from u16 0x08f1c684/86"
+},
+"libdeck:08efe300": {
+"name": "Load recipe",
+"what": "Loads a saved deck recipe into the deck.",
+"watch_out": ""
+},
+"libdeck:08f00978": {
+"name": "Card fly animation",
+"what": "Animation of a card flying between lists.",
+"watch_out": ""
+},
+"libduel_mgr:08f01188": {
+"name": "Main-thread messages",
+"what": "Main thread message pump (pausable during effects).",
+"watch_out": ""
+},
+"libdeck:08f01d1c": {
+"name": "Input handler",
+"what": "Deck Edit reads the controller here.",
+"watch_out": ""
+},
+"libdeck:08f023cc": {
+"name": "Direction handler",
+"what": "Moves the grid cursor with the D-pad.",
+"watch_out": ""
+},
+"libdeck:08f03934": {
+"name": "Apply layout preset",
+"what": "Switches the grid layout (2 = split view).",
+"watch_out": ""
+},
+"libdeck:08f0dcfc": {
+"name": "Layout menu wrapper",
+"what": "Menu version of the above.",
+"watch_out": "Crashes outside the menu"
+},
+"libdeck:08f04ff8": {
+"name": "Undo record",
+"what": "Saves an undo step.",
+"watch_out": ""
+},
+"libdeck:08f04818": {
+"name": "Entry under cursor",
+"what": "Card entry the cursor is on.",
+"watch_out": ""
+},
+"libdeck:08f047ac": {
+"name": "Cursor position",
+"what": "Cursor index in a view.",
+"watch_out": ""
+},
+"libdeck:08f05484": {
+"name": "Change deck name",
+"what": "Opens the name entry for the deck name.",
+"watch_out": ""
+},
+"libdeck:08f06498": {
+"name": "Get resource",
+"what": "Gets a Deck Edit picture/text resource by number (0x8007-0x8033).",
+"watch_out": "0x8009 digits, 0x800a NEW mark, 0x800b menu icons, 0x800c genre icons, 0x8031 card picture table, 0x8033 strings"
+},
+"libdeck:08f06bec": {
+"name": "Frame layout",
+"what": "Draws the screen frames from a layout file.",
+"watch_out": ""
+},
+"libdeck:08f06d4c": {
+"name": "Frame piece",
+"what": "Frame drawing (skippable to hide frames).",
+"watch_out": ""
+},
+"libdeck:08f0fa78": {
+"name": "Frame piece 2",
+"what": "Frame drawing (skippable).",
+"watch_out": ""
+},
+"libdeck:08f07800": {
+"name": "Six counters",
+"what": "Draws the six number counters.",
+"watch_out": ""
+},
+"libdeck:08f078fc": {
+"name": "Gauge",
+"what": "Draws the gauge next to the counters.",
+"watch_out": ""
+},
+"libdeck:08f07e3c": {
+"name": "Grid draw",
+"what": "Draws a card grid.",
+"watch_out": ""
+},
+"libdeck:08f0e1b0": {
+"name": "Grid cursor",
+"what": "Draws the cursor box.",
+"watch_out": ""
+},
+"libdeck:08f0ed88": {
+"name": "Card thumbnail",
+"what": "Draws one small card picture.",
+"watch_out": ""
+},
+"libdeck:08f0ef00": {
+"name": "Thumbnail overlay",
+"what": "Draws marks over a thumbnail (NEW, duplicate outline).",
+"watch_out": ""
+},
+"libdeck:08f0dd90": {
+"name": "Picture index",
+"what": "Card id -> index of its small picture (0 = card back).",
+"watch_out": ""
+},
+"libdeck:08f0df04": {
+"name": "Draw number",
+"what": "Draws a number with digit sprites.",
+"watch_out": ""
+},
+"libdeck:08f0e0ac": {
+"name": "Draw small number",
+"what": "Number of card types.",
+"watch_out": ""
+},
+"libdeck:08f09760": {
+"name": "Open Sort",
+"what": "Opens the Sort menu.",
+"watch_out": ""
+},
+"libdeck:08f0a13c": {
+"name": "Sort menu item",
+"what": "Draws one sort menu row.",
+"watch_out": ""
+},
+"libdeck:08f0a1f0": {
+"name": "Sort icon",
+"what": "Draws the sort icon in the bottom bar.",
+"watch_out": ""
+},
+"libdeck:08f11aa8": {
+"name": "Sort value",
+"what": "Value used for sorting a card by key.",
+"watch_out": ""
+},
+"libdeck:08f11718": {
+"name": "Sort list",
+"what": "Sorts a list (quicksort).",
+"watch_out": ""
+},
+"libdeck:08f11de4": {
+"name": "Text Search",
+"what": "Opens Text Search.",
+"watch_out": ""
+},
+"libdeck:08f0a3c4": {
+"name": "Narrow Search",
+"what": "Opens Narrow Search.",
+"watch_out": ""
+},
+"libdeck:08f0bd54": {
+"name": "Card menu open",
+"what": "Sets up the Triangle card menu.",
+"watch_out": ""
+},
+"libdeck:08f0c388": {
+"name": "Card menu answer",
+"what": "Handles the card menu choice each frame.",
+"watch_out": ""
+},
+"libdeck:08f0d838": {
+"name": "Card menu draw",
+"what": "Draws the card menu.",
+"watch_out": ""
+},
+"libdeck:08f0f6e0": {
+"name": "Icon + text row",
+"what": "Draws a menu row with an icon and text.",
+"watch_out": ""
+},
+"libdeck:08f0d754": {
+"name": "Menu separator",
+"what": "Draws a menu separator line.",
+"watch_out": ""
+},
+"libdeck:08f0903c": {
+"name": "Menu item",
+"what": "One card-menu item.",
+"watch_out": ""
+},
+"libtitle:08effd94": {
+"name": "Logo sequence",
+"what": "Intro logos (set skip flag at state+0x3C).",
+"watch_out": ""
+},
+"libtitle:08f03b90": {
+"name": "Title screen",
+"what": "Title screen steps.",
+"watch_out": ""
+},
+"libduel_mgr:08efed88": {
+"name": "BGM/score routine",
+"what": "Picks duel music incl. pinch music.",
+"watch_out": ""
+},
+"libduel_mgr:08eff984": {
+"name": "Turn start",
+"what": "Runs at the start of every turn.",
+"watch_out": ""
+},
+"libduel_mgr:08f08534": {
+"name": "Duel reward",
+"what": "DP given at the end of a duel.",
+"watch_out": ""
+},
+"libduel_draw:09a17564": {
+"name": "Duel screen update",
+"what": "Per-frame duel screen logic.",
+"watch_out": "Never pause it (space background freezes)"
+},
+"libduel_draw:09a17ac4": {
+"name": "Duel render",
+"what": "Draws the duel. Draw after it to be on top.",
+"watch_out": ""
+},
+"libduel_draw:09a29578": {
+"name": "Card move message",
+"what": "Screen message that moves a card (e.g. deck -> hand).",
+"watch_out": ""
+},
+"libduel_draw:09a28ad8": {
+"name": "Draw phase",
+"what": "Draw phase on screen (Auto Draw or deck menu).",
+"watch_out": ""
+},
+"libduel_draw:09a322c0": {
+"name": "Build command menu",
+"what": "Builds the Summon/Set/Activate menu.",
+"watch_out": ""
+},
+"libduel_draw:09a328c4": {
+"name": "Command mask",
+"what": "Which commands a card/zone has (bit 0x1000 = Draw).",
+"watch_out": ""
+},
+"libduel_draw:09a7665c": {
+"name": "Card commands",
+"what": "Which commands a card has (bit 3 Activate, 0x800 OK in a selection).",
+"watch_out": "Only answer for hint icon / menu callers"
+},
+"libduel_draw:09a1ceb8": {
+"name": "Resync side",
+"what": "Rebuilds one side's hand/deck/graveyard from the engine.",
+"watch_out": ""
+},
+"libduel_draw:09a1bc34": {
+"name": "Zone position",
+"what": "Gives the 3D place and the turn of a card in a zone (zone table at 0x09A848D0). Every card on the field gets its place and turn here, so changing its answer for one zone (e.g. turning the deck) changes all cards there.",
+"watch_out": ""
+},
+"libduel_draw:09a17758": {
+"name": "Refocus camera",
+"what": "Points the camera/HUD at the turn player.",
+"watch_out": ""
+},
+"libduel_draw:09a74bf8": {
+"name": "Help hint shown?",
+"what": "Whether to show 'START ? Help'. Return 0 to hide.",
+"watch_out": ""
+},
+"libduel_eng:09eb14f4": {
+"name": "Duel start",
+"what": "Starts the duel (writes 8000 LP).",
+"watch_out": ""
+},
+"libduel_eng:09eb3bc4": {
+"name": "Engine step",
+"what": "One step of the rules engine.",
+"watch_out": ""
+},
+"libduel_eng:09eb30b8": {
+"name": "Random number",
+"what": "Game random number from 0 to n-1.",
+"watch_out": ""
+},
+"libduel_eng:09f626dc": {
+"name": "Set control type",
+"what": "Human or CPU for a player.",
+"watch_out": ""
+},
+"libduel_eng:09f62d88": {
+"name": "Engine event",
+"what": "Engine -> manager event (13 = LP).",
+"watch_out": ""
+},
+"libduel_eng:09f62dd0": {
+"name": "Event busy?",
+"what": "Is an event still being handled?",
+"watch_out": ""
+},
+"libduel_eng:09f56da8": {
+"name": "Monster stats",
+"what": "Current stats of a monster (ATK +20 DEF +24).",
+"watch_out": ""
+},
+"libduel_eng:09f5060c": {
+"name": "Can attack now?",
+"what": "Can this monster attack now?",
+"watch_out": ""
+},
+"libduel_eng:09f50194": {
+"name": "Already attacked?",
+"what": "0 = may still attack.",
+"watch_out": ""
+},
+"libduel_eng:09f50820": {
+"name": "Attack allowed",
+"what": "1 = nothing stops the attack.",
+"watch_out": ""
+},
+"libduel_eng:09f506d0": {
+"name": "Attacks left",
+"what": "How many attacks remain.",
+"watch_out": ""
+},
+"libduel_eng:09f524e0": {
+"name": "May attack directly?",
+"what": "Can it attack the player directly?",
+"watch_out": ""
+},
+"libduel_eng:09f39b24": {
+"name": "Attack a monster",
+"what": "Performs an attack on a monster.",
+"watch_out": ""
+},
+"libduel_eng:09f28de8": {
+"name": "Battle damage",
+"what": "Battle damage.",
+"watch_out": ""
+},
+"libduel_eng:09f28b88": {
+"name": "Lose life points",
+"what": "Makes a side lose LP.",
+"watch_out": ""
+},
+"libduel_eng:09f358c0": {
+"name": "Destroy by mask",
+"what": "Destroys cards by mask (bit = side*16+zone).",
+"watch_out": ""
+},
+"libduel_eng:09f35580": {
+"name": "Mass action",
+"what": "Tribute/destroy many cards (14,0x1000 = Tribute all).",
+"watch_out": ""
+},
+"libduel_eng:09f2c0c4": {
+"name": "Begin action",
+"what": "Starts an injected action.",
+"watch_out": "Leaves 09f78864 set: call 09eb98a0 each step until 0"
+},
+"libduel_eng:09f2c210": {
+"name": "End action",
+"what": "Ends an injected action.",
+"watch_out": ""
+},
+"libduel_eng:09eb98a0": {
+"name": "After effect cleanup",
+"what": "Clears the 'busy' flag after an effect.",
+"watch_out": ""
+},
+"libduel_eng:09e8edf4": {
+"name": "Summon check",
+"what": "Can this card be summoned?",
+"watch_out": ""
+},
+"libduel_eng:09e8ce1c": {
+"name": "Summon start",
+"what": "Starts a summon (r6 = zone).",
+"watch_out": ""
+},
+"libduel_eng:09e902bc": {
+"name": "Tribute OK?",
+"what": "Is this Tribute allowed?",
+"watch_out": ""
+},
+"libduel_eng:09f4e708": {
+"name": "May be Tributed?",
+"what": "May this monster be Tributed?",
+"watch_out": "Callers >= 09eb0000 are effects"
+},
+"libduel_eng:09e96594": {
+"name": "Action flow",
+"what": "Action flow control.",
+"watch_out": ""
+},
+"libduel_eng:09f5a690": {
+"name": "Field type check",
+"what": "Type check used by summons.",
+"watch_out": ""
+},
+"libduel_eng:09f53430": {
+"name": "Spell immune?",
+"what": "Is it unaffected by spells?",
+"watch_out": ""
+},
+"libduel_eng:09f536a4": {
+"name": "Trap immune?",
+"what": "Is it unaffected by traps?",
+"watch_out": ""
+},
+"libduel_eng:09f538ac": {
+"name": "May target?",
+"what": "May this card be targeted?",
+"watch_out": ""
+},
+"libduel_eng:09f5a284": {
+"name": "Rule applies?",
+"what": "Does a rule apply to this card?",
+"watch_out": ""
+},
+"libduel_eng:09eb4574": {
+"name": "Effect record",
+"what": "Finds a card's effect program by id (~765 cards have one).",
+"watch_out": ""
+},
+"libduel_eng:09ecf7e0": {
+"name": "Can activate?",
+"what": "May this card be activated now (gives the 'Activate?' prompt).",
+"watch_out": ""
+},
+"libduel_eng:09f15e98": {
+"name": "Chain scan",
+"what": "Looks for cards to chain.",
+"watch_out": ""
+},
+"libduel_eng:09f15ffc": {
+"name": "Chain scan 2",
+"what": "Second chain scan.",
+"watch_out": ""
+},
+"libduel_eng:09eb11cc": {
+"name": "Choice window",
+"what": "The native 'which effect?' window (like Enemy Controller).",
+"watch_out": "Answer at u32 09f7d4b4"
+},
+"libduel_eng:09ee3efc": {
+"name": "LP card amounts",
+"what": "LP change of LP-changing cards.",
+"watch_out": ""
+},
+"libduel_eng:09ee3b7c": {
+"name": "Dark Hole family",
+"what": "Destroy-all-monsters driver.",
+"watch_out": ""
+},
+"libduel_eng:09ebbbe8": {
+"name": "Dark Hole filter",
+"what": "Is this monster hit?",
+"watch_out": ""
+},
+"libduel_eng:09e998a0": {
+"name": "Coin animation",
+"what": "Queues the coin toss animation.",
+"watch_out": ""
+},
+"libduel_eng:09f243c8": {
+"name": "Candidate scan",
+"what": "Which cards an effect may pick.",
+"watch_out": ""
+},
+"libduel_eng:09e74f60": {
+"name": "Attack decision",
+"what": "CPU decides attacks.",
+"watch_out": ""
+},
+"libduel_eng:09e762e0": {
+"name": "Hand decision",
+"what": "CPU decides what to play from hand.",
+"watch_out": ""
+},
+"libduel_eng:09e76a14": {
+"name": "Spell decision",
+"what": "CPU decides spells.",
+"watch_out": ""
+},
+"libduel_eng:09e75258": {
+"name": "Plan",
+"what": "CPU makes a plan.",
+"watch_out": ""
+},
+"libduel_eng:09e6cff0": {
+"name": "Position decision",
+"what": "CPU picks attack/defence.",
+"watch_out": ""
+},
+"libduel_eng:09e6c4a0": {
+"name": "Set position",
+"what": "CPU sets the position.",
+"watch_out": ""
+},
+"libduel_eng:09e6bad4": {
+"name": "Play monster",
+"what": "CPU summons a monster.",
+"watch_out": ""
+},
+"libduel_eng:09e87760": {
+"name": "Execute action",
+"what": "CPU carries out its choice.",
+"watch_out": ""
+},
+"libduel_eng:09e8133c": {
+"name": "Simulate",
+"what": "CPU simulates an action.",
+"watch_out": ""
+},
+"libduel_eng:09e82bd4": {
+"name": "Predict Dark Hole",
+"what": "CPU predicts Dark Hole.",
+"watch_out": ""
+},
+"libduel_eng:09e75cc0": {
+"name": "Board score",
+"what": "Score of an imagined board.",
+"watch_out": ""
+},
+"libduel_eng:09e9ccb8": {
+"name": "Monster selection",
+"what": "Monster selection.",
+"watch_out": ""
+},
+"libduel_eng:09eb3540": {
+"name": "Duel end 1",
+"what": "Routine that ends the duel (win/lose).",
+"watch_out": "Win/lose is relative to the local player"
+},
+"libduel_eng:09eb321c": {
+"name": "Duel end 2",
+"what": "Routine that ends the duel.",
+"watch_out": ""
+},
+"libduel_eng:09e9ab34": {
+"name": "Duel end 3",
+"what": "Routine that ends the duel.",
+"watch_out": ""
+},
+"libduel_eng:09f385c4": {
+"name": "Duel end 4",
+"what": "Routine that ends the duel.",
+"watch_out": ""
+},
+"libshop:091c6550": {
+"name": "Shop loop",
+"what": "Shop main loop (every frame).",
+"watch_out": "libfield shares the address: check module_loaded"
+},
+"libshop:091c72d4": {
+"name": "Pack purchase animation",
+"what": "Pack buying animation.",
+"watch_out": ""
+},
+"libshop:091ca5a4": {
+"name": "DP change animation",
+"what": "DP counter animation.",
+"watch_out": ""
+},
+"libshop:091c5eb8": {
+"name": "Prepare purchase",
+"what": "Prepares a purchase.",
+"watch_out": ""
+},
+"libshop:091c8fb8": {
+"name": "After purchase",
+"what": "Reaction after buying.",
+"watch_out": ""
+},
+"libshop:091d52cc": {
+"name": "Create message window",
+"what": "Creates a message window.",
+"watch_out": ""
+},
+"libshop:091d5520": {
+"name": "Run message window",
+"what": "Runs the message window.",
+"watch_out": ""
+},
+"libtitle:08efd334": {
+"name": "Main Menu update",
+"what": "Runs the title's Main Menu each frame (Story Mode, Free Duel, Deck Menu...). Its Deck Menu entry calls 08efd644.",
+"watch_out": "Skipping it freezes the Main Menu (used to put a screen of our own over it)"
+},
+"libtitle:08efd644": {
+"name": "Open Deck submenu",
+"what": "Opens the small Deck Menu submenu (Deck Edit / Recipe Viewer) and switches the title to state 3.",
+"watch_out": "If you skip it, the Main Menu still remembers that Deck Menu was chosen and opens again: let it run"
+},
+"libtitle:08efda88": {
+"name": "Deck submenu update",
+"what": "Runs the Deck submenu each frame. Deck Edit goes to scene 20, Recipe Viewer to scene 21; Cancel goes back to the Main Menu. The title also comes back to this submenu after Deck Edit.",
+"watch_out": ""
+},
+"libtitle:08f01550": {
+"name": "Go to scene",
+"what": "Leaves the title for another screen: (1, scene, 0). Scene 20 = Deck Edit, 21 = Recipe Viewer, 5 = Story.",
+"watch_out": "The game calls 08f21ff4(600) first and adds 1 to the title's busy counter (0x09B29740)"
+},
+"libtitle:08f01f9c": {
+"name": "Close submenu",
+"what": "Closes the Deck submenu's window (part of its Cancel).",
+"watch_out": ""
+},
+"BOOT:0883895c": {
+"name": "Read the controller",
+"what": "Reads the PSP buttons each frame into the pad state at 0x08903DB4 (+0 held, +4 just pressed, +12 pressed or repeating). Hook it and add bits after it to \"press\" a button for the game.",
+"watch_out": "Writing the pad state at any other time is overwritten by this on the next frame"
+},
+"BOOT:0883deac": {
+"name": "Copies owned",
+"what": "Card id -> how many copies of that card you own in total (the copies in your duel deck count too). It reads the collection entry's second byte, lowest 7 bits.",
+"watch_out": "Works anywhere (also on the title screen); not libdeck's 08f18d84 which is only an import stub"
+},
+"libduel_draw:09a15a44": {
+"name": "Give a card its picture",
+"what": "Gives a card object on the field its picture: face up = its small picture from card\\cardm_e.cip (64x64 DXT1, the whole card squeezed square), face down = the card back.",
+"watch_out": ""
+},
+"libduel_draw:09a21638": {
+"name": "Zone card list",
+"what": "Side + zone -> that zone's list of card objects. The screen calls it just before (re)building each zone's cards, so it tells you whose cards are being built.",
+"watch_out": ""
+},
+"BOOT:08834df0": {
+"name": "Bind picture (inner)",
+"what": "Puts a picture (GIM) into a draw list; the usual bind (08834d34) and model building use it. Swapping its picture argument changes what that one thing shows.",
+"watch_out": ""
+},
+"libduel_draw:09a20700": {
+"name": "Build deck pile",
+"what": "Builds one deck / extra deck pile (a small 3D model with the stacked cards' edges, card_side.gim) once; the side is known from the zone call just before (09a21638).",
+"watch_out": ""
+},
+"libduel_draw:09a1a554": {
+"name": "Show card in duel panel",
+"what": "Tells the duel's card panel which card to show (an engine card handle; 0 = a hidden card, shown as the card back). From the cursor code (return 09a26b50 = hidden card) the cursor's side is still in register s5, zone in s4, index in s3.",
+"watch_out": ""
+},
+"BOOT:08853264": {
+"name": "Draw big card back",
+"what": "Draws the card panel's big card back, using the picture whose address is kept at 0x08bf07d0 (in duels: cil_0000.gim).",
+"watch_out": ""
+},
+"BOOT:08857954": {
+"name": "Card Details controls",
+"what": "Runs the Card Details screen each frame: Left/Right change page, Up/Down scroll, L/R change alternate art, Circle starts closing. Returns 1 once it has closed.",
+"watch_out": "Its open/close waits are 16-frame fades (counter 08bf0cd4, length 08bf0cd6): set the counter past the length to skip them"
+},
+"BOOT:088578ac": {
+"name": "Open Card Details",
+"what": "Opens the Card Details screen for a card.",
+"watch_out": ""
+},
+"libdeck:08f04588": {
+"name": "Deck Edit draw switch",
+"what": "Deck Edit's drawing each frame: if Card Details is open (bit 0 of 09ccaff8) it draws only that screen, otherwise the normal editor (08f06650).",
+"watch_out": ""
+},
+"libdeck:08f06650": {
+"name": "Draw Deck Edit",
+"what": "Draws the whole Deck Edit screen (layers 0, 4 and 5; its last layer ends at return address 08f067e4). Safe to call while Card Details is open to keep the editor visible behind it.",
+"watch_out": "It also draws open menus: hide them yourself if you do not want them"
+},
+"BOOT:0884b72c": {
+"name": "Monster type number",
+"what": "The monster's type as a number in Konami's order, the same order as Master Duel's type icons (1 Dragon, 3 Fiend, 10 Insect, 14 Aqua, 15 Warrior...).",
+"watch_out": "0884b6fc is NOT the type's name (it reads another word list)"
+},
+"BOOT:0884b7a0": {
+"name": "Spell/trap property",
+"what": "0 normal, 1 counter, 2 field, 3 equip, 4 continuous, 5 quick-play, 6 ritual (Master Duel's property icons 1-6 in the same order).",
+"watch_out": ""
+},
+"BOOT:08855538": {
+"name": "Card type line",
+"what": "Gives the type line, e.g. [Beast/Effect].",
+"watch_out": ""
+},
+"BOOT:0884b940": {
+"name": "Genre name",
+"what": "The name of search tag (genre) number N, e.g. Type or Increase/Decrease ATK/DEF.",
+"watch_out": ""
+},
+"BOOT:08859f20": {
+"name": "Pack name",
+"what": "The name of a booster pack from a TCG source entry (low 12 bits).",
+"watch_out": ""
+},
+"BOOT:0884055c": {
+"name": "Screen text",
+"what": "A text of the shared screens by number (16-19 Card Details page titles, 20 Spell Speed, 27 :Change).",
+"watch_out": ""
+},
+"libdeck:08f05ab8": {
+"name": "Save / Load Recipe runner",
+"what": "Runs Save Recipe or Load Recipe when asked (bits 5-6 of 09ccb166: 1 save, 2 load): fades out, loads the librecipe_viewer module, shows its recipe list, fades back. Skip it and clear the bits to put your own screen there.",
+"watch_out": "Uses the same step counter (09ccb162) as Card Details; it waits for its fade, so that fade must be drawn"
+},
+"BOOT:0883a084": {
+"name": "Set matrix",
+"what": "Puts a camera/position matrix into a draw list (0 = perspective, 1 = camera, 2 = object position). The duel's 3D, its background and its 2D layer all go through it.",
+"watch_out": ""
+},
+"BOOT:0882abec": {
+"name": "Look-at (background cameras)",
+"what": "Besides the field camera (return 09a1f610) the duel sets two background cameras each frame: return 09a18728 = the sky (eye 0, 0.3, 0.5 towards 0,0,0) and 09a18e70 = the clouds (eye about 2, 3.1, 6.1). Turn their eyes like the field's to keep the background in step with a changed field angle.",
+"watch_out": ""
+},
+"BOOT:08836228": {
+"name": "Perspective",
+"what": "Sets the 3D perspective (field of view, shape, near, far). The duel field uses fov from 09a7f8fc, near 100, far 10000.",
+"watch_out": "Its matrix lands on the stack at 0x08904000 only a little later: change it at the start of 09a69b20 (return 09a1f620), not right after this"
+},
+"BOOT:0883a3f8": {
+"name": "Viewport",
+"what": "Where the 3D picture goes on screen: (centre x, centre y, width, height). Normal is 2048, 2048, 480, 272. The duel field uses 2122, 2044, 960, 544, which pushes it 74 px to the right to leave room for the card panel.",
+"watch_out": "The same numbers are also typed straight into many of the duel's own 2D projections: shift the perspective matrix instead of changing these"
+},
+"libduel_draw:09a1f528": {
+"name": "Field camera",
+"what": "Sets the duel field's camera each frame: perspective, look-at, loads it (09a69b20), viewport.",
+"watch_out": ""
+},
+"libduel_draw:09a69b20": {
+"name": "Load duel camera",
+"what": "Loads one of the duel's camera matrices (from a table at 0x09E6AF40, 64 bytes each). At its start the field's perspective matrix is already at 0x08904000 (from return 09a1f620).",
+"watch_out": ""
+},
+"libduel_draw:09a22724": {
+"name": "Duel HUD",
+"what": "Draws Tag Force's duel HUD: LP bar, names, portraits (40x40 sprite from return 09a23e1c), turn number, START Help, in three draw lists (begun at return addresses 09a2276c, 09a227a0, 09a228b4, ended at 09a22794, 09a228a8, 09a22c10).",
+"watch_out": "Some of its parts carry logic: skipping them stalls the duel. Let it run and rewind its lists instead (End List with the list's starting address)"
+},
+"libduel_draw:09a22c30": {
+"name": "Phase bar",
+"what": "Draws the phase bar between the two fields (DP SP MP1 BP MP2 EP; a layout, pictures score-phase*.gim). Display only: choosing a phase is a separate window.",
+"watch_out": ""
+},
+"libduel_draw:09a1a1ac": {
+"name": "Card panel (duel)",
+"what": "Draws the duel's left card panel through BOOT 08852678 (return 09a1a21c).",
+"watch_out": ""
+},
+"libduel_draw:09a1e71c": {
+"name": "Lay out your hand",
+"what": "Puts your hand cards in a row (65 apart, squeezed into 400 when 8 or more) and lifts the one under the cursor. Each card's place and turn are ready when it calls 09a2652c (return 09a1eaa4): place at sp+224, turn at sp+208, card number in s3, card count in s0. Change them there and the game glides the cards to the new spot itself.",
+"watch_out": "Changing the card later (after it is compared with the card's target) makes the card restart its move every frame."
+},
+"libduel_draw:09a1edf8": {
+"name": "Lay out the opponent's hand",
+"what": "Same as 09a1e71c for the opponent's hand (top of the screen). The hook point is the call to 09a2652c from return 09a1f194; card number in s2, card count in s0.",
+"watch_out": ""
+},
+"BOOT:088529b8": {
+"name": "Two-card panel",
+"what": "The card panel's target-choosing version: the target on top (from the same state as the normal panel) and the activating card below. In duels called from return 09a1a23c with (cursor, 0, 0, 0x09e4d1a0). Returns the list cursor like 08852678.",
+"watch_out": ""
+},
+"BOOT:08852ed8": {
+"name": "Big card picture",
+"what": "Draws a whole card big on screen (frame, picture, ATK/DEF). The duel uses it for its card close-up when an effect activates (the card shown big at the right).",
+"watch_out": "Skip it (return the cursor unchanged) only when called from 09a2f924, or the card panels break too."
+},
+"BOOT:0883f9d0": {
+"name": "Character name",
+"what": "Gives the name of character number N (2 = Jaden Yuki, 3 = Syrus, 4 = Chumley, 5 = Alexis, 6 = Chazz, 7 = Bastion, 8 = Zane...; 1 = KONAMI; the player is type 1 in a duel slot).",
+"watch_out": ""
+},
+"libduel_draw:09a27938": {
+"name": "Hint icons",
+"what": "Draws Tag Force's small hint icons over the chosen card (which commands it has). Only draws: skip it by giving back the cursor it got (a0 in, v0 out).",
+"watch_out": ""
+},
+"libduel_draw:09a37c64": {
+"name": "Question card into off-screen picture",
+"what": "(list, card, mode; mode 1 = put away) Draws the big card of an opponent's summon / \"Check card details?\" into a 128 x 256 off-screen picture at 0x160000; another part of the game (not found yet) shows that picture at the right.",
+"watch_out": "Skipping it, or only the card inside (08852ed8 from 09a37ce0), leaves the picture uncleared: a black or striped box shows instead"
+},
+"libduel_eng:09f39ea4": {
+"name": "Direct attack",
+"what": "Performs a direct attack. Like the attack on a monster (09f39b24) its parameters are at 09f788C0 (attacking player in bit 15 of the first word, attacker zone, target zone, target player) and its step at 09F79050: step 0 = the attack is being declared (the moment to show an attack effect).",
+"watch_out": "The battle globals 09f77da0 / 09f77dbc change many times per attack (the CPU tries options with them): watch these hooks instead"
+},
+"libduel_draw:09a2083c": {
+"name": "Pile count digits",
+"what": "Draws the number of cards on top of the pile that was just built; it uses the position left behind by Build deck pile.",
+"watch_out": "If Build deck pile was skipped, the number appears on the previous pile instead."
+},
+"libduel_draw:09a26658": {
+"name": "Field cursor drawing",
+"what": "Draws the duel's cursor each frame (from the cursor's record at 0x09E64360). When a target is being chosen it uses 09a275f4, otherwise 09a27504 (which also draws the small hint icons).",
+"watch_out": "Tag Force only draws while the cursor is shown; it runs every other frame."
+},
+"libduel_draw:09a26e50": {
+"name": "Cursor box model",
+"what": "Draws the pink / blue box round the zone the cursor is on (a 3D model). Called only from the cursor drawing: from 09a27530 (normal) and 09a2760c (choosing a target).",
+"watch_out": "It ends the drawing list and starts a new one: to hide the box, skip it and give back the list it got."
+},
+"libduel_draw:09a27630": {
+"name": "Cursor box placing",
+"what": "Places and finishes the cursor box for a zone (called right after 09a26e50). Its second input is the cursor place word; the fourth is 1 while a target is being chosen, 3 otherwise.",
+"watch_out": ""
+},
+"libduel_draw:09a5ecbc": {
+"name": "Attack line drawing",
+"what": "Draws Tag Force's red line from an attacking monster to its target (a strip of 60 small pieces). The duel calls it through its table of effects while an attack is going on, also while the attack target is being chosen. It only draws (it begins and ends its own drawing list).",
+"watch_out": "Skip it (return at once) to hide the line; nothing else depends on it."
+},
+"libduel_draw:09a5e64c": {
+"name": "Attack sword drawing",
+"what": "Draws Tag Force's 3D sword stuck in the attacked card (picture 0x40005, model 0x1001c of the duel pack). Called through the duel's table of effects while an attack is going on. Only draws (begins and ends its own drawing list).",
+"watch_out": "Skip it (return at once) to hide the sword."
+},
+"libduel_draw:09a2afd0": {
+"name": "Card List drawing",
+"what": "Draws the Card List (choosing a card from the deck or Graveyard): the window 0x09E644D4 through BOOT DrawWindow (return 09a2aff4), then one of three extra windows depending on the word at 0x09E67134 (1, 2 or 3; 0 = none).",
+"watch_out": "The list's cards are part of the window: to draw your own list, send the game's drawing to a list you throw away."
+},
+"libduel_draw:09a2ca74": {
+"name": "Card List sorting",
+"what": "Sorts the Card List's order (its list of places into the card numbers, at 0x09E65920) by the chosen Sort Order.",
+"watch_out": ""
+},
+"libduel_draw:09a38e5c": {
+"name": "Sound at an animation moment",
+"what": "The duel's animations call this to play their sound once when their own clock reaches a set frame (sound number in the first input). The routine that called it tells which animation the sound belongs to.",
+"watch_out": "Hook it to learn the caller (return address) just before the sound plays."
+},
+"libduel_draw:09a4120c": {
+"name": "Activation close-up effect",
+"what": "Tag Force's animation when a card is activated: plays sound 25129 at its start and shows the card big at the right (its big card is drawn from 09a2f924). It runs before the \"Check card details?\" question, about 2.5 seconds before the card's chain link appears.",
+"watch_out": "Its sound comes long before the chain link: a mod animating the chain link should play the sound itself."
+},
+"libduel_draw:09a5f078": {
+"name": "Attack line",
+"what": "Tag Force's red attack line after an attack is declared (called every frame with its record: +72 a counter 0-63, +76 set while the duel waits for responses, +80 set once it fades out, 64 bytes from +0 the line's dots). Plays sound 25154 every 44 frames while it waits. When +76 clears, the duel has decided to go on to the damage: a destroyed monster leaves its zone ~8 frames later, Tag Force's damage display starts ~48 frames later.",
+"watch_out": "Shortening its fade does not bring the damage display sooner."
+},
+"libduel_draw:09a20df0": {
+"name": "Card slide sounds",
+"what": "Plays the card slide sounds 25149-25153 (from return 09a20f10) when card objects move between the piles, the hand and the field: several at once when the hand re-arranges.",
+"watch_out": ""
+},
+"libduel_draw:09a452dc": {
+"name": "Damage display",
+"what": "Tag Force's LP change number (e.g. -500) after a battle or an effect; its record: +0 its clock, +20 the LP change (negative = damage), +28 the number's height on screen (top = the opponent). The LP change itself comes ~40 frames into it; Master Duel Field hides it and shows the battle's damage itself at the blow.",
+"watch_out": "Its clock is compared with less-than only, but running it faster saves almost nothing: the wait is elsewhere."
+}
+}

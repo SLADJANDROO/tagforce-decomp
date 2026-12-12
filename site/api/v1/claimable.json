@@ -1,0 +1,3005 @@
+{
+"updated": "2026-12-12T20:02:44+00:00",
+"functions": [
+{
+"id": "BOOT:088048f0",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08809bac",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08810d14",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08818e64",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08818e6c",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08819c10",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:088231b4",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882aa90",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882c0c8",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882c758",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882cc94",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882cc9c",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882cddc",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882ce28",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882ec04",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882f80c",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882f914",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882f91c",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882fc8c",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:088309d0",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08833530",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08833538",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08834d34",
+"size": 8,
+"module": "BOOT",
+"name": "Bind texture"
+},
+{
+"id": "BOOT:08835dd4",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883cd5c",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883d70c",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883de34",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08840374",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0884037c",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08840384",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:088416a8",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08843d98",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0884b434",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0884e748",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0884e750",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0884e7ec",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0884ef9c",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0884f08c",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0885023c",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08850838",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08850bf8",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:088513c4",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08851428",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08856b08",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0885c10c",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0885ecf0",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0886324c",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:088632a0",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:088632e8",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:088632f0",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863370",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863378",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863380",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863388",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863390",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863398",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:088633a0",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:088633a8",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08867334",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:088674a8",
+"size": 8,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "libduel_draw:09a17528",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a1755c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a175ec",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a17644",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a17750",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a17794",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a17a74",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a17cd8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a17cf4",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a17ea8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a18370",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a18378",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a183b0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a18c80",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a1a084",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2271c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a24f78",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a24f80",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2578c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a258fc",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a25ba4",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a25dc0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a26650",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a28e60",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a28ea4",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a29338",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a29930",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a29a00",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2a134",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2aa70",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2ab78",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2abb0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2e4d8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2e4e0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2e5a8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2e6b8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2ed18",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2f300",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2f308",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2f93c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a30a84",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a30e68",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a30e70",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a31414",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a31800",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a32e28",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a34ca4",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a361b0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a361b8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a36480",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a373e0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a39784",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a3978c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a3a878",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a3cc08",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a5ecb4",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a65270",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6548c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a656b0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a65744",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a65960",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6871c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a69b74",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a69b7c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a69b84",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a69c60",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a69e7c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a69f10",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6a12c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6a1c0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6a8dc",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6a970",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6ab8c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6ac20",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6ae3c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6aed0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6b0ec",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6b180",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6b39c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6b43c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6b6b0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6ba34",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6bdac",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6be4c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6c054",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6c0e8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6c304",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6c398",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6c5b4",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6c648",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6c864",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6c8f8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6cb0c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6cba0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6cdbc",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6ce50",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6d0d0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6d164",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6d380",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6d414",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6d630",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6d6c4",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6d954",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6d9e8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6dc04",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6dc98",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6deb4",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6df48",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6e164",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6e1f8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6e3f8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6e4c0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6e6b8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6e74c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6e968",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6e9fc",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6ec10",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6eca4",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6eec0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6ef54",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6f170",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6f204",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6f420",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6f48c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6f494",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6f628",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6f6c8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a7098c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a70a20",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a70c3c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a70cd0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a70eec",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a72be8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a740ec",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a74688",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a74800",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a74824",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a7482c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a74bf0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a74d84",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a76404",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a7643c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a76444",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a7644c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a76618",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a76620",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a7669c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a766a4",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a76964",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a7696c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a76974",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a7697c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a76984",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a7698c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a76994",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a7699c",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a769ec",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a76a48",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a76a50",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a77338",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a77540",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a775d4",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a777f0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a77884",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a77aa0",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a79cdc",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a79db8",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a7a9e4",
+"size": 8,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_eng:09e6b800",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09e72798",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09e7e5c0",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09e8133c",
+"size": 8,
+"module": "libduel_eng",
+"name": "Simulate"
+},
+{
+"id": "libduel_eng:09e830ac",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09e9822c",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09eaa77c",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09eae3cc",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09eb1094",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09eb13fc",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09eb18a0",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09eb2b20",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09eb3ec4",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09eb4564",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09eb456c",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09eb49c8",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09ed2f9c",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09ee9df0",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09eecc10",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f21b2c",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f2a3fc",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f2a7ec",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f2a7f4",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f2d07c",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f2fa48",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f38d00",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f38d08",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f412ec",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f412f4",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f412fc",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f41304",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f4130c",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f41314",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f4abd8",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f4abe0",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f4abe8",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f4d2b0",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f4d758",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f4d838",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f5a690",
+"size": 8,
+"module": "libduel_eng",
+"name": "Field type check"
+},
+{
+"id": "libduel_eng:09f5afac",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f620a4",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f622b4",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f622bc",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f625e4",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f62bdc",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f62e50",
+"size": 8,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_mgr:08efd694",
+"size": 8,
+"module": "libduel_mgr",
+"name": ""
+},
+{
+"id": "libfield:091c497c",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091c4984",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091c4b2c",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091c5664",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091c59d8",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091ca000",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091ca008",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091cf8c4",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091d36fc",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091d4c80",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091d4f2c",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091d5634",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091d59b0",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091d6710",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091d80a4",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091d85e4",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091d9034",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091d92cc",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091d958c",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091d9594",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091d9e88",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091e8434",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091e8738",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091eb674",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libfield:091ec1fc",
+"size": 8,
+"module": "libfield",
+"name": ""
+},
+{
+"id": "libstory:08efcc58",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08efcc60",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08efcc68",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08efed04",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f00384",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f00c48",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f01d54",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f02ce4",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f02cec",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f030a0",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f030a8",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f032a4",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f038ec",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f08970",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f08a4c",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f08eb8",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f0911c",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f0cb3c",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f0fee4",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f0feec",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f103e4",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f10444",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libstory:08f1062c",
+"size": 8,
+"module": "libstory",
+"name": ""
+},
+{
+"id": "libtitle:08efcc28",
+"size": 8,
+"module": "libtitle",
+"name": ""
+},
+{
+"id": "libtitle:08efcd18",
+"size": 8,
+"module": "libtitle",
+"name": ""
+},
+{
+"id": "libtitle:08f020b0",
+"size": 8,
+"module": "libtitle",
+"name": ""
+},
+{
+"id": "libtitle:08f0be00",
+"size": 8,
+"module": "libtitle",
+"name": ""
+},
+{
+"id": "libtitle:08f11e88",
+"size": 8,
+"module": "libtitle",
+"name": ""
+},
+{
+"id": "libtitle:08f14b78",
+"size": 8,
+"module": "libtitle",
+"name": ""
+},
+{
+"id": "libtitle:08f14b80",
+"size": 8,
+"module": "libtitle",
+"name": ""
+},
+{
+"id": "libtitle:08f14b88",
+"size": 8,
+"module": "libtitle",
+"name": ""
+},
+{
+"id": "libtitle:08f14b90",
+"size": 8,
+"module": "libtitle",
+"name": ""
+},
+{
+"id": "libtitle:08f1874c",
+"size": 8,
+"module": "libtitle",
+"name": ""
+},
+{
+"id": "libtitle:08f1d9d8",
+"size": 8,
+"module": "libtitle",
+"name": ""
+},
+{
+"id": "libtitle:08f1d9e0",
+"size": 8,
+"module": "libtitle",
+"name": ""
+},
+{
+"id": "BOOT:08805e8c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0880a5b4",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0880cec4",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08820e14",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08820e20",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882abd4",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882abe0",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882b090",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882b318",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882c0bc",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882c7bc",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882d404",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882e9b4",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882f2cc",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882fcc8",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0882fd6c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:088340d4",
+"size": 12,
+"module": "BOOT",
+"name": "Timer"
+},
+{
+"id": "BOOT:088340e0",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08834c80",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:088357ac",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08835d34",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08836614",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08838b6c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08838d9c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:088391dc",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:088391e8",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08839214",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08839220",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883bf24",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883cc7c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883cd44",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883cd50",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883ce54",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883ce60",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883ce6c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883ce78",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883ce84",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883ce90",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883ce9c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883cea8",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883d64c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883d68c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0883d698",
+"size": 12,
+"module": "BOOT",
+"name": "Save base"
+},
+{
+"id": "BOOT:0883f4ec",
+"size": 12,
+"module": "BOOT",
+"name": "Duel settings block"
+},
+{
+"id": "BOOT:0883f814",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08843d8c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0884b4ac",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0884e758",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08850470",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08850a9c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0885141c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08851430",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08858a1c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0885c8d4",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863254",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863260",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863294",
+"size": 12,
+"module": "BOOT",
+"name": "Play sound effect"
+},
+{
+"id": "BOOT:088632f8",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863304",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863310",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0886331c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863328",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863334",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863340",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0886334c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863358",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08863364",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08867360",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0886736c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08867378",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0886749c",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:08867d20",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0886c168",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0886c284",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0886c3b4",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "BOOT:0886c3c0",
+"size": 12,
+"module": "BOOT",
+"name": ""
+},
+{
+"id": "libduel_draw:09a15a38",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a175e0",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a17cfc",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a17d08",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a17fb8",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a17fc4",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a18364",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a1e094",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a250dc",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a250e8",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a26644",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a28560",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2aa24",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2b4a8",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2c564",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2d040",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2d8dc",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2d9ec",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2ded4",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2e4c0",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2e4cc",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2e6c0",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2e9ec",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2ee10",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2ee2c",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a2ff40",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a302f8",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a30304",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a317ac",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a341f0",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a341fc",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a366b8",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a366c4",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a36718",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a368d8",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a368e4",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a368f0",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a368fc",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a36908",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a36970",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a36a7c",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a3cb50",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a3cb5c",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a4bd90",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a4bf4c",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a5697c",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a58274",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a5d87c",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a5dad0",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a5db98",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a5dbb4",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a5e0d0",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a686b0",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a6f630",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a71458",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a72050",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a7205c",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a720b8",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a74fb0",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_draw:09a7a9d8",
+"size": 12,
+"module": "libduel_draw",
+"name": ""
+},
+{
+"id": "libduel_eng:09e814b4",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09e8d3e4",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09e8ede8",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09e99ab4",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09eb2b28",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09eb2b8c",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f17920",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f358c0",
+"size": 12,
+"module": "libduel_eng",
+"name": "Destroy by mask"
+},
+{
+"id": "libduel_eng:09f35d28",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f35dfc",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f35e90",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f36234",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f41db4",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f5bc68",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f622c4",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f622d0",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f623e8",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f6240c",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f62600",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f6260c",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f62644",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f62664",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f62670",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f6267c",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f62688",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f62694",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f62768",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+},
+{
+"id": "libduel_eng:09f62774",
+"size": 12,
+"module": "libduel_eng",
+"name": ""
+}
+]
+}

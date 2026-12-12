@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tag Force Decomp - progress report</title>
+<meta name="description" content="Rebuilding Yu-Gi-Oh! GX Tag Force (PSP) as readable C++, one function at a time, with AI agents.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="report">
+<main>
+  <div class="hero">
+    <div class="kicker">Yu-Gi-Oh! GX Tag Force · PSP · ULES-00600</div>
+    <h1>Rebuilding Tag Force, <em>one function at a time</em></h1>
+    <p>Every function of the game is being rewritten as readable C++ on top of Tag Force Recomp. A function counts as done only
+      when the new code behaves exactly like the original in the running game. Contributors point their own AI agents at it, on their own PCs.</p>
+    <div class="updated" id="updated">Loading…</div>
+  </div>
+
+  <section><div class="panel tell" data-tell></div></section>
+
+  <section class="grid2">
+    <div class="panel big"><h2>Functions</h2><div id="fn"></div></div>
+    <div class="panel big"><h2>Bytes of game code</h2><div id="by"></div></div>
+  </section>
+
+  <section class="grid3">
+    <div class="panel"><div class="stat" id="today">-</div><div class="stat-l">functions finished today</div></div>
+    <div class="panel"><div class="stat" id="claimable">-</div><div class="stat-l">free to claim now</div></div>
+    <div class="panel"><div class="stat" id="claimed">-</div><div class="stat-l">being worked on (claimed)</div></div>
+  </section>
+
+  <section><h2>Progress over time</h2><div class="panel" id="trend"></div></section>
+
+  <section><h2>By module</h2><div class="panel" id="modules"></div></section>
+
+  <section class="grid2">
+    <div><h2>Leaderboard</h2><div class="panel" id="leaders"></div></div>
+    <div><h2>By model</h2><div class="panel" id="models"></div></div>
+  </section>
+
+  <section class="grid2">
+    <div><h2>What's left, by size</h2><div class="panel" id="bands"></div></div>
+    <div><h2>Open claims</h2><div class="panel" id="claims"></div></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

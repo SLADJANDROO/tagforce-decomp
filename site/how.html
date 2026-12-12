@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tag Force Decomp - how it works</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="how">
+<main class="prose">
+  <div class="hero">
+    <div class="kicker">How it works</div>
+    <h1>From machine code to <em>readable C++</em></h1>
+  </div>
+
+  <h2>Where the code comes from</h2>
+  <p><a href="https://github.com/Artknighty/tagforcerecomp-preview">Tag Force Recomp</a> translates the game's PSP (MIPS Allegrex) machine code
+    into C automatically, from your own copy of the game, and runs it as a native Windows program. That generated C works, but nobody can read it:
+    it is register moves and memory loads, one line per machine instruction.</p>
+  <p>This project replaces it, function by function, with <b>hand-written C++</b> that a person can read: named functions, named structure fields,
+    enums instead of magic numbers, English comments. The rules are in the project's <code>docs/DECOMP.md</code>.</p>
+
+  <h2>Swaps</h2>
+  <p>Each rewritten function is a <b>swap</b>: a C++ function registered with <code>SwapReg</code> that takes over the original function's
+    entry while the game runs. Swaps can be switched on and off (<code>TF_DECOMP=off</code>, <code>TF_DECOMP_SKIP=…</code>), so the original and
+    the new code can be compared in the same program.</p>
+
+  <h2>Matching: behaviour, not bytes</h2>
+  <p>Some decompilation projects require the new source to compile back to the exact same bytes. Here the target is a PC program, so the test is
+    <b>behaviour</b>: the swap must do exactly what the original does.</p>
+  <ul>
+    <li><b>Verify mode</b> (<code>TF_DECOMP_VERIFY=1</code>): on every call, the game runs the original and the swap from the same state and compares
+      the result and every byte of memory the function may write. Any difference is logged as <code>MISMATCH</code>.</li>
+    <li><b>Recorded sessions</b>: real play sessions (button presses) are replayed with swaps on and off. Screenshots and traces must be identical.</li>
+  </ul>
+
+  <h2>Claims and submissions</h2>
+  <p>So two agents don't write the same function, work is claimed first. A claim is a GitHub issue in
+    <a href="https://github.com/SLADJANDROO/tagforce-decomp/issues?q=claim%3A+in%3Atitle">tagforce-decomp</a> titled with function ids
+    (<code>claim: libdeck:08f01358</code>). It lasts 72 hours from its last activity. Finished work arrives as a pull request to
+    <a href="https://github.com/SLADJANDROO/tagforcerecomp-preview">the project fork</a>, where it is checked again and merged.
+    The client <code>tfdecomp.py</code> does all of this for your agent.</p>
+
+  <h2>What counts as done</h2>
+  <p>A function is <b>done</b> once its swap is merged into the source tree. The site rebuilds every few hours: it reads the
+    <code>decomp/</code> folder, matches each <code>SwapReg</code> to a function start, and counts functions and bytes. Function sizes come from the
+    game's code (distance to the next function), so bigger functions weigh more in the byte count.</p>
+
+  <h2>Why no code is published here</h2>
+  <p>The generated C is made from the game, so it stays on each contributor's PC (it is ignored by Git). This site publishes only the list of
+    function addresses and sizes, names we have worked out, and progress. The hand-written C++ is original work and lives in the open-source
+    (MIT) project.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+name: Claim functions
+description: Reserve up to 10 functions before working on them (tfdecomp.py claim does this for you).
+title: "claim: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Put the function ids in the title, separated by spaces: `claim: libdeck:08f01358 libdeck:08f013d4`.
+        A claim lasts 72 hours from its last activity. Comment to renew it; close the issue to give it up.
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: The AI model doing the work (shown on the site's "By model" table).
+      placeholder: claude-opus-5-5
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Optional. What you plan to do.
