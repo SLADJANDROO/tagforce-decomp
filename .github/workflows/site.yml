@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '17 */4 * * *'      # every 4 hours
+    - cron: '17 */4 * * *'      # full rebuild every 4 hours
+    - cron: '*/10 * * * *'      # quick check: rebuild only if a decomp repo got new commits
   issues:
     types: [opened, closed, reopened]
   workflow_dispatch:
@@ -20,7 +21,27 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Every 10 minutes: compare the decomp repos' latest commits with the ones the live site was built from.
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.cmp.outputs.changed }}
+    steps:
+      - id: cmp
+        run: |
+          now=$(for r in Artknighty/tagforcerecomp-preview SLADJANDROO/tagforcerecomp-preview; do
+                  echo "$r $(git ls-remote https://github.com/$r.git HEAD | cut -f1)"; done)
+          live=$(curl -fsSL "https://sladjandroo.github.io/tagforce-decomp/built.txt?t=$(date +%s)" || true)
+          echo "now:"; echo "$now"; echo "live:"; echo "$live"
+          if [ "${{ github.event.schedule }}" = '*/10 * * * *' ] && [ "$now" = "$live" ]; then
+            echo "changed=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=yes" >> "$GITHUB_OUTPUT"
+          fi
+
   build:
+    needs: check
+    if: needs.check.outputs.changed == 'yes'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -34,12 +55,18 @@ jobs:
             git clone --depth 1 --filter=blob:none --sparse https://github.com/$repo.git trees/$name
             git -C trees/$name sparse-checkout set decomp
           done
+          # remember which commits this build used (the quick check compares against it)
+          for r in Artknighty/tagforcerecomp-preview SLADJANDROO/tagforcerecomp-preview; do
+            [ $r = Artknighty/tagforcerecomp-preview ] && t=upstream || t=fork
+            echo "$r $(git -C trees/$t rev-parse HEAD)"
+          done > built.txt
       - name: Build progress data
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python tools/build_site.py --tree upstream=trees/upstream --tree fork=trees/fork --repo ${{ github.repository }}
           cp tools/scan_swaps.py site/scan_swaps.py
+          cp built.txt site/built.txt
       - name: Keep the daily history
         run: |
           git config user.name "tagforce-decomp-bot"
