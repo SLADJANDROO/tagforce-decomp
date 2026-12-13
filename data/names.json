@@ -1248,5 +1248,15 @@
 "name": "Damage display",
 "what": "Tag Force's LP change number (e.g. -500) after a battle or an effect; its record: +0 its clock, +20 the LP change (negative = damage), +28 the number's height on screen (top = the opponent). The LP change itself comes ~40 frames into it; Master Duel Field hides it and shows the battle's damage itself at the blow.",
 "watch_out": "Its clock is compared with less-than only, but running it faster saves almost nothing: the wait is elsewhere."
+},
+"libduel_eng:09f62600": {
+"name": "Get turn player",
+"what": "Tells whose turn it is (reads the Turn player spot 09f7d460). Part of the duel engine's public list that other screens use. The US version of the game calls it duel_turn_player_get.",
+"watch_out": ""
+},
+"libduel_eng:09f6260c": {
+"name": "Get phase",
+"what": "Tells which phase the duel is in (reads the Phase spot 09f7d46c). The US version calls it duel_phase_get. Research list of all US/EU matches: Desktop\\TagForceRecomp\\research\\us-eu.",
+"watch_out": ""
 }
 }

@@ -75,6 +75,12 @@ async function report() {
     ${s.active_claims.slice(0, 30).map(c => `<tr><td class="mono">${esc(c.id)}</td><td><a href="${esc(c.url)}">${esc(c.user)}</a></td><td class="area">${c.expires.slice(0, 16).replace('T', ' ')}</td></tr>`).join('')}</table>`
     : '<div class="empty">No open claims right now.</div>';
   trend(s.history, $('#trend'));
+  const next = await getJSON('claimable.json').catch(() => null);
+  if (next && $('#next')) $('#next').innerHTML = `<table><tr><th>#</th><th>Function</th><th class="n">Bytes</th><th>US reference</th></tr>
+    ${next.functions.slice(0, 15).map(r => `<tr><td class="mono">${r.rank ? fmt(r.rank) : '-'}</td>
+      <td><a class="mono" href="functions.html#${esc(r.module)}">${esc(r.id)}</a>${r.name ? ` <span class="area">${esc(r.name)}</span>` : ''}</td>
+      <td class="n">${fmt(r.size)}</td><td class="mono">${esc(r.us_name || '')}</td></tr>`).join('')}</table>
+    <div class="sub">Ranked by the <a href="https://github.com/SLADJANDROO/tagforce-decomp/blob/main/research/us-eu/08_priority_work_queue.md">US to EU work queue</a>: confirmed US match, small, many callers first.</div>`;
 }
 
 async function functions() {
@@ -87,13 +93,14 @@ async function functions() {
     const data = cache[mod] ||= await getJSON('functions/' + mod + '.json');
     const needle = q.value.trim().toLowerCase();
     const rows = data.functions.filter(r => (st.value === 'all' || r.status === st.value) &&
-      (!needle || [r.id, r.address, r.name, r.what, r.swap].some(v => v && String(v).toLowerCase().includes(needle))));
+      (!needle || [r.id, r.address, r.name, r.what, r.swap, r.us && r.us.name].some(v => v && String(v).toLowerCase().includes(needle))));
     cnt.textContent = `${fmt(rows.length)} of ${fmt(data.functions.length)} functions · ${data.file} · loaded at ${data.base}`;
     out.innerHTML = `<table><tr><th>Function id</th><th class="n">Bytes</th><th>Status</th><th>Name / what it does</th></tr>
       ${rows.slice(0, 1500).map(r => `<tr><td class="mono">${r.id}</td><td class="n">${fmt(r.size)}</td>
         <td><span class="pill ${r.status}">${r.status}</span></td>
         <td>${r.swap ? `<span class="mono">${esc(r.swap.split('.').slice(1).join('.'))}</span> <span class="area">${esc(r.file || '')}${r.by && r.by !== 'upstream' ? ' · by ' + esc(r.by) : ''}</span><br>` : ''}
         ${r.name ? `<b>${esc(r.name)}</b> <span class="area">${esc(r.what || '')}</span>` : ''}
+        ${r.us ? `<div class="area">US: <a class="mono" href="${esc(r.us.src)}">${esc(r.us.name)}</a> · ${esc(r.us.match)} match ${r.us.confidence}%${r.rank ? ` · <b>#${fmt(r.rank)}</b> in the to-do queue` : ''}</div>` : ''}
         ${r.claim ? `<span class="area">claimed by <a href="${esc(r.claim.url)}">${esc(r.claim.user)}</a></span>` : ''}</td></tr>`).join('')}</table>
       ${rows.length > 1500 ? '<div class="empty">Showing the first 1,500. Narrow the search.</div>' : ''}`;
   }

@@ -166,8 +166,9 @@ def cmd_next(a):
     rows = fetch('claimable.json')['functions']
     if a.module:
         rows = [r for r in fetch('functions/%s.json' % a.module)['functions'] if r['status'] == 'todo']
-        rows = [{'id': r['id'], 'size': r['size'], 'module': a.module, 'name': r.get('name', '')} for r in rows]
-        rows.sort(key=lambda r: r['size'])
+        rows = [{'id': r['id'], 'size': r['size'], 'module': a.module, 'name': r.get('name', ''),
+                 'us_name': (r.get('us') or {}).get('name', ''), 'rank': r.get('rank', 0)} for r in rows]
+        rows.sort(key=lambda r: (r['rank'] == 0, r['rank'], r['size']))
     if a.max_size:
         rows = [r for r in rows if r['size'] <= a.max_size]
     leaf = {}
@@ -181,11 +182,12 @@ def cmd_next(a):
                 body = function_bodies(text, data['runtime_name'], r['id'].split(':')[1])
                 if body:
                     leaf[r['id']] = len([c for c in local_calls(text, data['runtime_name'], body) if c in todo])
-        rows = sorted(rows[:200], key=lambda r: (leaf.get(r['id'], 99), r['size'])) + rows[200:]
-    out = ['id                      bytes  calls-todo  name']
+        rows = sorted(rows[:200], key=lambda r: (leaf.get(r['id'], 99) > 0, not r.get('rank'), r.get('rank') or 0, r['size'])) + rows[200:]
+    out = ['id                      bytes  calls-todo  queue  US reference / name']
     for r in rows[:a.n]:
-        out.append('%-22s %6d  %10s  %s' % (r['id'], r['size'], leaf.get(r['id'], '?'), r.get('name', '')))
-    out.append('\nclaim with: claim <id> [<id>...]   (small leaf functions first; finish what you claim)')
+        out.append('%-22s %6d  %10s  %5s  %s' % (r['id'], r['size'], leaf.get(r['id'], '?'), r.get('rank') or '-',
+                                                 ' / '.join(x for x in (r.get('us_name', ''), r.get('name', '')) if x)))
+    out.append('\nclaim with: claim <id> [<id>...]   (leaf functions first, then the US/EU work queue order; finish what you claim)')
     return '\n'.join(out)
 
 
@@ -197,6 +199,11 @@ def cmd_info(a):
     for k in ('name', 'what', 'watch_out', 'swap', 'file', 'by'):
         if r.get(k):
             out.append('%-10s %s' % (k + ':', r[k]))
+    if r.get('us'):
+        u = r['us']
+        out.append('US ref:    %s (%s match, %d%%) %s   [GPL-3.0: read to understand, never copy]' % (u['name'], u['match'], u['confidence'], u['src']))
+    if r.get('rank'):
+        out.append('queue:     #%d in the US/EU work queue' % r['rank'])
     if r.get('claim'):
         out.append('claimed by %s until %s (%s)' % (r['claim']['user'], r['claim']['expires'], r['claim']['url']))
     if cfg().get('source'):
@@ -227,6 +234,9 @@ def cmd_show(a):
             '// Rules: docs/DECOMP.md (no bare addresses or ids, named struct fields, English names). Read %sREADME.md if it exists.' % folder]
     if r.get('name'):
         head.append('// Known as: %s - %s' % (r['name'], r.get('what', '')))
+    if r.get('us'):
+        head.append('// US reference (GPL-3.0, read only, do not copy): %s, %s match %d%%, %s' % (
+            r['us']['name'], r['us']['match'], r['us']['confidence'], r['us']['src']))
     return '\n'.join(head) + '\n' + body
 
 

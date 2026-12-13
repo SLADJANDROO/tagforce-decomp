@@ -8,6 +8,7 @@ Usage:  python build_site.py --tree upstream=<path> --tree fork=<path> [--repo o
 Runs in GitHub Actions every few hours (see .github/workflows/site.yml); it also works offline (no claims).
 """
 import argparse
+import csv
 import datetime as dt
 import json
 import os
@@ -61,6 +62,30 @@ def load_claims(repo, token):
     return out
 
 
+US_GOOD = {'EXACT_LAYOUT': 'exact', 'STRONG_EQUIVALENT': 'strong', 'PROBABLE': 'probable'}
+
+
+def load_us_reference():
+    """US decomp partner of each EU function and its place in the ranked work queue, from research/us-eu (GPL-3.0 facts)."""
+    ref, rank = {}, {}
+    base = os.path.join(ROOT, 'research', 'us-eu')
+    cw = os.path.join(base, '04_function_crosswalk.csv')
+    if os.path.exists(cw):
+        for r in csv.DictReader(open(cw, encoding='utf-8')):
+            fid, cls = r['eu_function_id'], r['match_class']
+            if not fid or cls not in US_GOOD:
+                continue
+            conf = int(r['confidence'] or 0)
+            if fid not in ref or conf > ref[fid]['confidence']:
+                ref[fid] = {'name': r['us_name'], 'match': US_GOOD[cls], 'confidence': conf,
+                            'src': r['provenance'], 'file': r['us_source_file']}
+    q = os.path.join(base, '08_priority_work_queue.csv')
+    if os.path.exists(q):
+        for i, r in enumerate(csv.DictReader(open(q, encoding='utf-8'))):
+            rank.setdefault(r['eu_function_id'], i + 1)
+    return ref, rank
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--tree', action='append', default=[], help='label=path of a source tree with decomp/')
@@ -72,6 +97,7 @@ def main():
 
     idx = json.load(open(os.path.join(ROOT, 'data', 'functions_index.json')))
     names = json.load(open(os.path.join(ROOT, 'data', 'names.json'), encoding='utf-8'))
+    us_ref, rank = load_us_reference()
     variant_of = {}   # runtime/variant name -> module entry
     for m in idx['modules']:
         for v in m['variants']:
@@ -140,6 +166,10 @@ def main():
                 row['what'] = names[fid]['what']
                 if names[fid].get('watch_out'):
                     row['watch_out'] = names[fid]['watch_out']
+            if fid in us_ref:
+                row['us'] = us_ref[fid]
+            if status == 'todo' and fid in rank:
+                row['rank'] = rank[fid]
             rows.append(row)
             mt['functions'] += 1
             mt['bytes'] += size
@@ -153,7 +183,8 @@ def main():
                     b['total'] += 1
                     b['open'] += 0 if d else 1
             if status == 'todo':
-                claimable.append({'id': fid, 'size': size, 'module': m['module'], 'name': row.get('name', '')})
+                claimable.append({'id': fid, 'size': size, 'module': m['module'], 'name': row.get('name', ''),
+                                  'us_name': us_ref.get(fid, {}).get('name', ''), 'rank': rank.get(fid, 0)})
         with open(os.path.join(a.out, 'functions', m['module'] + '.json'), 'w') as f:
             json.dump({'module': m['module'], 'file': m['file'], 'area': m['area'], 'runtime_name': m['runtime_name'],
                        'base': '%08x' % base, 'functions': rows}, f, separators=(',', ':'))
@@ -176,7 +207,8 @@ def main():
 
     # what an agent should pick: small first, modules that already have work first (their data views exist)
     started = {m['module'] for m in modules_out if m['done']}
-    claimable.sort(key=lambda r: (r['module'] not in started, r['size']))
+    # ranked by the US/EU research work queue when a function is in it (most useful first), then the old rule
+    claimable.sort(key=lambda r: (r['rank'] == 0, r['rank'], r['module'] not in started, r['size']))
     status = {
         'project': 'Tag Force Decomp', 'game': idx['game'], 'cpu': idx['cpu'],
         'updated': now.isoformat(timespec='seconds'), 'claim_hours': CLAIM_HOURS,
