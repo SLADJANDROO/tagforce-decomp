@@ -338,6 +338,11 @@ def main():
         'models': [{'model': k, 'functions': v} for k, v in sorted(models.items(), key=lambda kv: -kv[1])],
         'active_claims': [{'id': k, **v} for k, v in sorted(active.items())],
         'module_claims': module_claims,
+        'recent_claims': [{'issue': c['number'], 'url': c['url'], 'user': c['user'], 'model': c['model'], 'now': c['now'],
+                           'what': ' '.join([t + ':*' for t in c['targets'][2]] + ['%s:%08x-%08x' % r for r in c['targets'][1]] + c['targets'][0]),
+                           'created': c['created'], 'updated': c['updated'],
+                           'state': c['state'] if c['state'] == 'closed' else ('open' if (now - dt.datetime.fromisoformat(c['updated'].replace('Z', '+00:00'))).total_seconds() / 3600 < CLAIM_HOURS else 'expired')}
+                          for c in sorted(claims, key=lambda c: c['created'], reverse=True)[:20]],
         'open_prs': sorted({r['pr'] for r in review.values()}),
         'history': history,
     }

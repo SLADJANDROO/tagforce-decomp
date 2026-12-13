@@ -93,6 +93,7 @@ async function report() {
     </table>${prs.length ? `<div class="sub">Waiting for review: ${prs.map(prLink).join(', ')}</div>` : ''}`
     : '<div class="empty">No open claims right now.</div>';
   trend(s.history, $('#trend'));
+  board(s).catch(() => {});
   const week = Object.entries(s.week || {}).sort((a, b) => b[1] - a[1]);
   $('#latest').innerHTML = (s.recent_prs || []).length ? `<table><tr><th>Merged</th><th>What</th><th>By</th><th class="n">Functions</th></tr>
     ${s.recent_prs.slice(0, 10).map(p => `<tr><td class="area" title="${esc(p.merged_at)}">${ago(p.merged_at)}</td>
@@ -110,6 +111,32 @@ async function report() {
       <td><a class="mono" href="functions.html#${esc(r.module)}">${esc(r.id)}</a>${r.name ? ` <span class="area">${esc(r.name)}</span>` : ''}</td>
       <td class="n">${fmt(r.size)}</td><td class="mono">${esc(r.us_name || '')}</td></tr>`).join('')}</table>
     <div class="sub">Ranked by the <a href="https://github.com/SLADJANDROO/tagforce-decomp/blob/main/research/us-eu/08_priority_work_queue.md">US to EU work queue</a>: confirmed US match, small, many callers first.</div>`;
+}
+
+// claim board: one card per open big claim (with a map of every function in it) and the latest claims
+async function board(s) {
+  const el = $('#board'); if (!el) return;
+  const wide = s.module_claims || [], recent = s.recent_claims || [];
+  const cards = await Promise.all(wide.map(async c => {
+    const mod = c.what.split(':')[0];
+    const data = await getJSON('functions/' + mod + '.json').catch(() => null);
+    const rows = (data ? data.functions : []).filter(r => r.status !== 'todo' || r.claim);
+    const n = k => rows.filter(r => r.status === k).length;
+    const total = data ? data.functions.length : 0;
+    return `<div class="ccard me"><div class="chead">${av(c.user)}<div><div class="t">${who(c.user, 'av hidden')}<span class="meta"> claimed </span><a class="mono" href="functions.html#${esc(mod)}">${esc(c.what)}</a></div>
+        <div class="meta">${c.model ? esc(c.model) + ' · ' : ''}since ${ago(c.since)} · <a href="${esc(c.url)}">claim #${c.issue}</a></div></div>
+        <div class="right"><div class="mono" style="font-size:20px;color:var(--text)">${fmt(n('done'))} <small style="color:var(--dim)">/ ${fmt(total)}</small></div>${pct(n('done'), total)} done · renews by ${c.expires.slice(0, 16).replace('T', ' ')}</div></div>
+      ${c.now ? `<div class="cnow"><b>NOW</b>${esc(c.now)}</div>` : ''}
+      <div class="cnums"><span class="d">done ${fmt(n('done'))}</span><span class="r">in review ${fmt(n('review'))}</span><span class="w">being written ${fmt(n('working'))}</span><span class="c">still to do ${fmt(n('claimed'))}</span></div>
+      <div class="fmap">${(data ? data.functions : []).map(r => `<i class="${r.status}" title="${esc(r.id)} · ${r.status}${r.swap ? ' · ' + esc(r.swap) : r.name ? ' · ' + esc(r.name) : ''}"></i>`).join('')}</div></div>`;
+  }));
+  const single = (s.active_claims || []).length ? `<div class="ccard"><div class="meta" style="margin-bottom:8px">Single-function claims</div>
+    ${s.active_claims.map(c => `<span class="pill claimed" style="margin:0 6px 6px 0;display:inline-block">${esc(c.id)}</span> ${who(c.user)}`).join('<br>')}</div>` : '';
+  const tl = recent.length ? `<div class="ccard"><div class="meta" style="margin-bottom:4px">Latest claims</div><ul class="timeline">
+    ${recent.slice(0, 10).map(c => `<li>${av(c.user)}<div><b>${who(c.user, 'av hidden')}</b> <span class="area">claimed</span> <span class="mono">${esc(c.what || '(nothing listed)')}</span>
+      <div class="area">${c.now ? esc(c.now) : ''}${c.model ? (c.now ? ' · ' : '') + esc(c.model) : ''}</div></div>
+      <div class="when"><span class="pill ${c.state}">${c.state}</span><br>${ago(c.created)} · <a href="${esc(c.url)}">#${c.issue}</a></div></li>`).join('')}</ul></div>` : '';
+  el.innerHTML = `<div class="board">${cards.join('') || '<div class="panel"><div class="empty">No big claims open right now.</div></div>'}${single}${tl}</div>`;
 }
 
 async function functions() {
