@@ -50,6 +50,8 @@ jobs:
           # another run may have pushed meanwhile: rebase and retry; never block publishing over the history file
           for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && exit 0; sleep 5; done
           echo "::warning::history not saved this run"
+      - name: Version the page files (browsers fetch the new app.js/style.css after every update)
+        run: sed -i -E "s/(app\.js|style\.css)\"/\1?v=${GITHUB_SHA::8}-${GITHUB_RUN_NUMBER}\"/" site/*.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
