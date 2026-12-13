@@ -133,7 +133,7 @@ def main():
                 credit[fid] = (c['user'], c['model'])
 
     os.makedirs(os.path.join(a.out, 'functions'), exist_ok=True)
-    totals = {'functions': 0, 'functions_done': 0, 'bytes': 0, 'bytes_done': 0, 'claimed': 0}
+    totals = {'functions': 0, 'functions_done': 0, 'bytes': 0, 'bytes_done': 0, 'claimed': 0, 'identified': 0, 'identified_todo': 0}
     bands = [{'band': b[2], 'total': 0, 'open': 0} for b in BANDS]
     modules_out, claimable, leaders, models = [], [], {}, {}
     for m in idx['modules']:
@@ -168,6 +168,9 @@ def main():
                     row['watch_out'] = names[fid]['watch_out']
             if fid in us_ref:
                 row['us'] = us_ref[fid]
+                if us_ref[fid]['match'] in ('exact', 'strong'):   # known from the US decomp (PROBABLE is only a lead)
+                    totals['identified'] += 1
+                    totals['identified_todo'] += 0 if d else 1
             if status == 'todo' and fid in rank:
                 row['rank'] = rank[fid]
             rows.append(row)

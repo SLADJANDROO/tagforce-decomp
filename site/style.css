@@ -88,3 +88,7 @@ td.n, th.n { text-align: right; font-family: var(--mono); font-size: 13px; }
 
 footer { border-top: 1px solid var(--line); color: var(--faint); font-size: 13px; }
 footer .in { max-width: 1120px; margin: 0 auto; padding: 22px 24px; }
+
+.ident { margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.06); }
+.bar .u, .mbar .u { background: var(--gold); opacity: .6; }
+.legend .lu::before { background: var(--gold); opacity: .6; }

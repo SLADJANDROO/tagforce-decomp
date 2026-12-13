@@ -47,7 +47,11 @@ async function report() {
   $('#fn').innerHTML = `<div class="num">${fmt(t.functions_done)} <small>/ ${fmt(t.functions)}</small></div>
     <div class="pct">${pct(t.functions_done, t.functions)} of game functions in readable C++</div>
     ${bar(t.functions_done, t.claimed, t.functions)}
-    <div class="legend"><span class="ld">done ${fmt(t.functions_done)}</span><span class="lc">claimed ${fmt(t.claimed)}</span><span>to do ${fmt(t.functions - t.functions_done - t.claimed)}</span></div>`;
+    <div class="legend"><span class="ld">done ${fmt(t.functions_done)}</span><span class="lc">claimed ${fmt(t.claimed)}</span><span>to do ${fmt(t.functions - t.functions_done - t.claimed)}</span></div>
+    ${t.identified ? `<div class="ident"><div class="pct">${fmt(t.identified)} identified from the US version (${pct(t.identified, t.functions)})</div>
+      <div class="bar"><i class="d" style="width:${100 * t.functions_done / t.functions}%"></i><i class="u" style="width:${100 * t.identified_todo / t.functions}%"></i></div>
+      <div class="legend"><span class="ld">done ${fmt(t.functions_done)}</span><span class="lu">known, C++ to write ${fmt(t.identified_todo)}</span></div>
+      <div class="sub">A close match in the <a href="https://github.com/SLADJANDROO/tagforce-decomp/tree/main/research/us-eu">US decompilation</a> tells us what the function does. It counts as done only once its EU C++ is written and checked.</div></div>` : ''}`;
   $('#by').innerHTML = `<div class="num">${kb(t.bytes_done)} <small>/ ${kb(t.bytes)}</small></div>
     <div class="pct">${pct(t.bytes_done, t.bytes, 2)} of the game's MIPS code</div>
     ${bar(t.bytes_done, 0, t.bytes)}
