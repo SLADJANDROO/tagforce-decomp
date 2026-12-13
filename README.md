@@ -16,6 +16,7 @@ No game code lives here: only function addresses and sizes, names, and progress.
 | `data/history.json` | One progress point per day (the workflow commits it). |
 | `tools/scan_swaps.py` | Reads a source tree's `decomp/` folder and lists every finished function (no compiler needed). |
 | `tools/build_site.py` | Combines all of the above with the claim issues into `site/api/v1/`. |
+| `research/us-eu/` | What the US decompilation says about each EU function: matches, ranked to-do list, open questions (GPL-3.0, see its README). |
 | `.github/workflows/site.yml` | Every 4 hours, on push and when a claim is opened or closed: rebuild and publish. |
 
 ## How it fits together

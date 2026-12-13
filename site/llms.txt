@@ -15,3 +15,4 @@
 - [Report](https://sladjandroo.github.io/tagforce-decomp/)
 - [How it works](https://sladjandroo.github.io/tagforce-decomp/how.html)
 - [Join](https://sladjandroo.github.io/tagforce-decomp/join.html)
+- [US to EU research](https://github.com/SLADJANDROO/tagforce-decomp/tree/main/research/us-eu): US decomp matches for every EU function, ranked to-do list (GPL-3.0)

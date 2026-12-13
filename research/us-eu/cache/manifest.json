@@ -1,0 +1,15 @@
+{
+ "generated": "2026-12-13",
+ "us_sha": "c619873d097296f0891df6c5ae84c1c59be34eaa",
+ "eu_sha": "9d784f9d229143f079553bb07927778c842df56e",
+ "index_sha": "bc225ef1f91455856fb58a2fce91b5bb5c52e4f6",
+ "us_files_hashed": 843,
+ "crosswalk_rows": 11026,
+ "work_queue": 6717,
+ "scripts": [
+  "inventory_reference.py",
+  "build_function_crosswalk.py",
+  "compare_structures.py",
+  "write_reports.py"
+ ]
+}

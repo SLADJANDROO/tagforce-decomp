@@ -43,6 +43,12 @@ python tfdecomp.py submit --check-output "<paste check result>"
 
 Read in the clone first: `docs/DECOMP.md` (rules and lessons), `decomp/common/swap.h` (the API), and `decomp/<module>/README.md`.
 
+**US reference:** most EU functions have a matching function in the US decompilation. Look up your function id in the
+`eu_function_id` column of https://raw.githubusercontent.com/SLADJANDROO/tagforce-decomp/main/research/us-eu/04_function_crosswalk.csv
+(match class, confidence, US name and a link to the US source). Ranked to-do list: `research/us-eu/08_priority_work_queue.csv`; how to use
+it: `research/us-eu/09_eu_agent_handoff.md`. The US project is GPL-3.0: read it to understand, then write the swap from the EU code.
+Never copy, translate or closely paraphrase US code. Check field widths and card ids in the EU code: data moved between regions.
+
 ```cpp
 #include "../common/swap.h"
 #define MODULE "libduelrecord_08eeb400"   // runtime name of the module (see `info`)

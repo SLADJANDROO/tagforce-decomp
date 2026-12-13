@@ -1,0 +1,117 @@
+{
+"BOOT": {
+"eu_base": "08804000",
+"eu_runtime_name": "BOOT",
+"us_base": "08804000"
+},
+"libcardalbum": {
+"eu_base": "08efca00",
+"eu_runtime_name": "libcardalbum",
+"us_base": "08804000"
+},
+"libcharalist": {
+"eu_base": "08eeb400",
+"eu_runtime_name": "libcharalist_08eeb400",
+"us_base": "08804000"
+},
+"libconv_machine": {
+"eu_base": "08efca00",
+"eu_runtime_name": "libconv_machine",
+"us_base": "08804000"
+},
+"libdeck": {
+"eu_base": "08efca00",
+"eu_runtime_name": "libdeck",
+"us_base": "08804000"
+},
+"libdeck_swap": {
+"eu_base": "08efca00",
+"eu_runtime_name": "libdeck_swap",
+"us_base": "08804000"
+},
+"libdeck_tutorial": {
+"eu_base": "08efca00",
+"eu_runtime_name": "libdeck_tutorial",
+"us_base": "08804000"
+},
+"libduel_draw": {
+"eu_base": "09a15300",
+"eu_runtime_name": "libduel_draw",
+"us_base": "08804000"
+},
+"libduel_eng": {
+"eu_base": "09e6b800",
+"eu_runtime_name": "libduel_eng",
+"us_base": "08804000"
+},
+"libduel_mgr": {
+"eu_base": "08efca00",
+"eu_runtime_name": "libduel_mgr",
+"us_base": "08804000"
+},
+"libduelrecord": {
+"eu_base": "08eeb400",
+"eu_runtime_name": "libduelrecord_08eeb400",
+"us_base": "08804000"
+},
+"libfield": {
+"eu_base": "091c4600",
+"eu_runtime_name": "libfield",
+"us_base": "08804000"
+},
+"libhtml_view": {
+"eu_base": "08efca00",
+"eu_runtime_name": "libhtml_view",
+"us_base": "08804000"
+},
+"liblabo": {
+"eu_base": "08efca00",
+"eu_runtime_name": "liblabo",
+"us_base": "08804000"
+},
+"liblimitlist": {
+"eu_base": "08efca00",
+"eu_runtime_name": "liblimitlist",
+"us_base": "08804000"
+},
+"libpassword": {
+"eu_base": "08efca00",
+"eu_runtime_name": "libpassword",
+"us_base": "08804000"
+},
+"librecipe_viewer": {
+"eu_base": "08efca00",
+"eu_runtime_name": "librecipe_viewer",
+"us_base": "08804000"
+},
+"libselect_card": {
+"eu_base": "08efca00",
+"eu_runtime_name": "libselect_card",
+"us_base": "08804000"
+},
+"libshop": {
+"eu_base": "091c4600",
+"eu_runtime_name": "libshop",
+"us_base": "08804000"
+},
+"libstory": {
+"eu_base": "08efca00",
+"eu_runtime_name": "libstory",
+"us_base": "08804000"
+},
+"libtitle": {
+"eu_base": "08efca00",
+"eu_runtime_name": "libtitle",
+"us_base": "08804000"
+},
+"libtutorial": {
+"eu_base": "08efca00",
+"eu_runtime_name": "libtutorial",
+"us_base": "08804000"
+},
+"libtutoriallist": {
+"eu_base": "08efca00",
+"eu_runtime_name": "libtutoriallist",
+"us_base": "08804000"
+}
+}

@@ -1,0 +1,348 @@
+{
+ "project": "Tag Force Decomp",
+ "game": "Yu-Gi-Oh! GX Tag Force (PSP, EU, ULES-00600 v1.01)",
+ "cpu": "MIPS Allegrex",
+ "updated": "2026-12-13T07:01:53+00:00",
+ "claim_hours": 72,
+ "claims_repo": "SLADJANDROO/tagforce-decomp",
+ "totals": {
+  "functions": 10851,
+  "functions_done": 723,
+  "bytes": 2969304,
+  "bytes_done": 188052,
+  "claimed": 0
+ },
+ "today": 32,
+ "claimable_now": 10128,
+ "modules": [
+  {
+   "module": "BOOT",
+   "area": "Resident engine (ehsys): text, graphics, windows, files, sound",
+   "file": "SYSDIR/BOOT.BIN",
+   "runtime_name": "BOOT",
+   "base": "08804000",
+   "functions": 2108,
+   "done": 26,
+   "bytes": 428364,
+   "bytes_done": 14612,
+   "claimed": 0
+  },
+  {
+   "module": "libcardalbum",
+   "area": "Card album (collection)",
+   "file": "USRDIR/gmodule/libcardalbum.prx",
+   "runtime_name": "libcardalbum",
+   "base": "08efca00",
+   "functions": 68,
+   "done": 0,
+   "bytes": 23472,
+   "bytes_done": 0,
+   "claimed": 0
+  },
+  {
+   "module": "libcharalist",
+   "area": "Story character selection",
+   "file": "USRDIR/gmodule/libcharalist.prx",
+   "runtime_name": "libcharalist_08eeb400",
+   "base": "08eeb400",
+   "functions": 50,
+   "done": 13,
+   "bytes": 25420,
+   "bytes_done": 4424,
+   "claimed": 0
+  },
+  {
+   "module": "libconv_machine",
+   "area": "Conversion machine",
+   "file": "USRDIR/gmodule/libconv_machine.prx",
+   "runtime_name": "libconv_machine",
+   "base": "08efca00",
+   "functions": 47,
+   "done": 0,
+   "bytes": 19128,
+   "bytes_done": 0,
+   "claimed": 0
+  },
+  {
+   "module": "libdeck",
+   "area": "Deck Edit",
+   "file": "USRDIR/gmodule/libdeck.prx",
+   "runtime_name": "libdeck",
+   "base": "08efca00",
+   "functions": 325,
+   "done": 0,
+   "bytes": 109004,
+   "bytes_done": 0,
+   "claimed": 0
+  },
+  {
+   "module": "libdeck_swap",
+   "area": "Partner deck swap",
+   "file": "USRDIR/gmodule/libdeck_swap.prx",
+   "runtime_name": "libdeck_swap",
+   "base": "08efca00",
+   "functions": 204,
+   "done": 0,
+   "bytes": 72420,
+   "bytes_done": 0,
+   "claimed": 0
+  },
+  {
+   "module": "libdeck_tutorial",
+   "area": "Deck building tutorial",
+   "file": "USRDIR/gmodule/libdeck_tutorial.prx",
+   "runtime_name": "libdeck_tutorial",
+   "base": "08efca00",
+   "functions": 293,
+   "done": 0,
+   "bytes": 103416,
+   "bytes_done": 0,
+   "claimed": 0
+  },
+  {
+   "module": "libduel_draw",
+   "area": "Duel presentation: field, cards, animations",
+   "file": "USRDIR/gmodule/libduel_draw.prx",
+   "runtime_name": "libduel_draw",
+   "base": "09a15300",
+   "functions": 1601,
+   "done": 9,
+   "bytes": 416336,
+   "bytes_done": 584,
+   "claimed": 0
+  },
+  {
+   "module": "libduel_eng",
+   "area": "Duel rules and card effects",
+   "file": "USRDIR/gmodule/libduel_eng.prx",
+   "runtime_name": "libduel_eng",
+   "base": "09e6b800",
+   "functions": 3348,
+   "done": 67,
+   "bytes": 1024536,
+   "bytes_done": 6500,
+   "claimed": 0
+  },
+  {
+   "module": "libduel_mgr",
+   "area": "Duel result screen",
+   "file": "USRDIR/gmodule/libduel_mgr.prx",
+   "runtime_name": "libduel_mgr",
+   "base": "08efca00",
+   "functions": 158,
+   "done": 41,
+   "bytes": 72188,
+   "bytes_done": 24500,
+   "claimed": 0
+  },
+  {
+   "module": "libduelrecord",
+   "area": "Duel ranking",
+   "file": "USRDIR/gmodule/libduelrecord.prx",
+   "runtime_name": "libduelrecord_08eeb400",
+   "base": "08eeb400",
+   "functions": 27,
+   "done": 27,
+   "bytes": 10820,
+   "bytes_done": 10820,
+   "claimed": 0
+  },
+  {
+   "module": "libfield",
+   "area": "Story map and 3D field",
+   "file": "USRDIR/gmodule/libfield.prx",
+   "runtime_name": "libfield",
+   "base": "091c4600",
+   "functions": 656,
+   "done": 201,
+   "bytes": 167744,
+   "bytes_done": 52832,
+   "claimed": 0
+  },
+  {
+   "module": "libhtml_view",
+   "area": "Help pages viewer",
+   "file": "USRDIR/gmodule/libhtml_view.prx",
+   "runtime_name": "libhtml_view",
+   "base": "08efca00",
+   "functions": 16,
+   "done": 0,
+   "bytes": 2036,
+   "bytes_done": 0,
+   "claimed": 0
+  },
+  {
+   "module": "liblabo",
+   "area": "Labo",
+   "file": "USRDIR/gmodule/liblabo.prx",
+   "runtime_name": "liblabo",
+   "base": "08efca00",
+   "functions": 13,
+   "done": 0,
+   "bytes": 5368,
+   "bytes_done": 0,
+   "claimed": 0
+  },
+  {
+   "module": "liblimitlist",
+   "area": "Forbidden/limited list",
+   "file": "USRDIR/gmodule/liblimitlist.prx",
+   "runtime_name": "liblimitlist",
+   "base": "08efca00",
+   "functions": 62,
+   "done": 0,
+   "bytes": 21980,
+   "bytes_done": 0,
+   "claimed": 0
+  },
+  {
+   "module": "libpassword",
+   "area": "Card password entry",
+   "file": "USRDIR/gmodule/libpassword.prx",
+   "runtime_name": "libpassword",
+   "base": "08efca00",
+   "functions": 33,
+   "done": 0,
+   "bytes": 14544,
+   "bytes_done": 0,
+   "claimed": 0
+  },
+  {
+   "module": "librecipe_viewer",
+   "area": "Deck recipe viewer",
+   "file": "USRDIR/gmodule/librecipe_viewer.prx",
+   "runtime_name": "librecipe_viewer",
+   "base": "08efca00",
+   "functions": 69,
+   "done": 0,
+   "bytes": 27180,
+   "bytes_done": 0,
+   "claimed": 0
+  },
+  {
+   "module": "libselect_card",
+   "area": "Card selection screens",
+   "file": "USRDIR/gmodule/libselect_card.prx",
+   "runtime_name": "libselect_card",
+   "base": "08efca00",
+   "functions": 207,
+   "done": 0,
+   "bytes": 77604,
+   "bytes_done": 0,
+   "claimed": 0
+  },
+  {
+   "module": "libshop",
+   "area": "Card shop",
+   "file": "USRDIR/gmodule/libshop.prx",
+   "runtime_name": "libshop",
+   "base": "091c4600",
+   "functions": 223,
+   "done": 0,
+   "bytes": 83512,
+   "bytes_done": 0,
+   "claimed": 0
+  },
+  {
+   "module": "libstory",
+   "area": "Story mode flow: calendar, partners, places",
+   "file": "USRDIR/gmodule/libstory.prx",
+   "runtime_name": "libstory",
+   "base": "08efca00",
+   "functions": 676,
+   "done": 141,
+   "bytes": 81496,
+   "bytes_done": 16404,
+   "claimed": 0
+  },
+  {
+   "module": "libtitle",
+   "area": "Logo, opening, title screen and main menus",
+   "file": "USRDIR/gmodule/libtitle.prx",
+   "runtime_name": "libtitle",
+   "base": "08efca00",
+   "functions": 439,
+   "done": 198,
+   "bytes": 143772,
+   "bytes_done": 57376,
+   "claimed": 0
+  },
+  {
+   "module": "libtutorial",
+   "area": "Duel tutorial",
+   "file": "USRDIR/gmodule/libtutorial.prx",
+   "runtime_name": "libtutorial",
+   "base": "08efca00",
+   "functions": 202,
+   "done": 0,
+   "bytes": 29316,
+   "bytes_done": 0,
+   "claimed": 0
+  },
+  {
+   "module": "libtutoriallist",
+   "area": "Tutorial list",
+   "file": "USRDIR/gmodule/libtutoriallist.prx",
+   "runtime_name": "libtutoriallist",
+   "base": "08efca00",
+   "functions": 26,
+   "done": 0,
+   "bytes": 9648,
+   "bytes_done": 0,
+   "claimed": 0
+  }
+ ],
+ "bands": [
+  {
+   "band": "under 32 B",
+   "total": 1335,
+   "open": 1196
+  },
+  {
+   "band": "32-200 B",
+   "total": 5226,
+   "open": 4930
+  },
+  {
+   "band": "200-600 B",
+   "total": 3211,
+   "open": 3003
+  },
+  {
+   "band": "600 B-2 KB",
+   "total": 951,
+   "open": 878
+  },
+  {
+   "band": "2 KB and up",
+   "total": 128,
+   "open": 121
+  }
+ ],
+ "leaderboard": [
+  {
+   "user": "upstream",
+   "functions": 691,
+   "bytes": 187132
+  },
+  {
+   "user": "fork",
+   "functions": 32,
+   "bytes": 920
+  }
+ ],
+ "models": [],
+ "active_claims": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "functions_done": 691,
+   "bytes_done": 187132
+  },
+  {
+   "date": "2026-12-13",
+   "functions_done": 723,
+   "bytes_done": 188052
+  }
+ ]
+}

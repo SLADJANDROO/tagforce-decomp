@@ -1,0 +1,24 @@
+module,us_file,us_functions,us_text_bytes,us_matched,eu_file,eu_runtime_name,eu_base,eu_functions,eu_text_bytes,eu_done,text_bytes_equal,size_sequence_equal_ratio,export_nid_matches,exact_layout,strong,probable,related,no_match,eu_unpaired,classification,call_graph_checked
+BOOT,SYSDIR/BOOT.BIN,2195,437548,2153,SYSDIR/BOOT.BIN,BOOT,08804000,2108,428364,26,False,0.825,1158,1379,206,463,23,124,38,partially shared,True
+libcardalbum,USRDIR/gmodule/libcardalbum.prx,68,23344,68,USRDIR/gmodule/libcardalbum.prx,libcardalbum,08efca00,68,23472,0,False,0.985,3,60,0,8,0,0,0,structurally shared,True
+libcharalist,USRDIR/gmodule/libcharalist.prx,50,25420,50,USRDIR/gmodule/libcharalist.prx,libcharalist_08eeb400,08eeb400,50,25420,13,True,1.0,7,46,0,4,0,0,0,structurally shared,True
+libconv_machine,USRDIR/gmodule/libconv_machine.prx,47,19000,47,USRDIR/gmodule/libconv_machine.prx,libconv_machine,08efca00,47,19128,0,False,0.979,3,40,0,7,0,0,0,structurally shared,True
+libdeck,USRDIR/gmodule/libdeck.prx,328,108656,328,USRDIR/gmodule/libdeck.prx,libdeck,08efca00,325,109004,0,False,0.942,0,252,9,63,0,4,1,structurally shared,True
+libdeck_swap,USRDIR/gmodule/libdeck_swap.prx,204,73428,204,USRDIR/gmodule/libdeck_swap.prx,libdeck_swap,08efca00,204,72420,0,False,0.667,3,97,34,55,1,17,17,partially shared,True
+libdeck_tutorial,USRDIR/gmodule/libdeck_tutorial.prx,293,103192,293,USRDIR/gmodule/libdeck_tutorial.prx,libdeck_tutorial,08efca00,293,103416,0,False,0.949,3,232,11,50,0,0,0,structurally shared,True
+libduel_draw,USRDIR/gmodule/libduel_draw.prx,1609,422492,1605,USRDIR/gmodule/libduel_draw.prx,libduel_draw,09a15300,1601,416336,9,False,0.85,38,1044,197,351,1,16,8,partially shared,True
+libduel_eng,USRDIR/gmodule/libduel_eng.prx,3429,1039264,3422,USRDIR/gmodule/libduel_eng.prx,libduel_eng,09e6b800,3348,1024536,67,False,0.726,143,2002,416,598,17,396,315,partially shared,True
+libduel_mgr,USRDIR/gmodule/libduel_mgr.prx,158,71816,158,USRDIR/gmodule/libduel_mgr.prx,libduel_mgr,08efca00,158,72188,41,False,0.759,0,108,31,19,0,0,0,partially shared,True
+libduelrecord,USRDIR/gmodule/libduelrecord.prx,27,10796,27,USRDIR/gmodule/libduelrecord.prx,libduelrecord_08eeb400,08eeb400,27,10820,27,False,0.926,3,21,1,5,0,0,0,structurally shared,True
+libfield,USRDIR/gmodule/libfield.prx,652,163456,652,USRDIR/gmodule/libfield.prx,libfield,091c4600,656,167744,201,False,0.959,6,467,5,171,1,8,12,structurally shared,True
+libhtml_view,USRDIR/gmodule/libhtml_view.prx,16,2036,16,USRDIR/gmodule/libhtml_view.prx,libhtml_view,08efca00,16,2036,0,True,1.0,0,14,0,2,0,0,0,structurally shared,True
+liblabo,USRDIR/gmodule/liblabo.prx,13,5368,12,USRDIR/gmodule/liblabo.prx,liblabo,08efca00,13,5368,0,True,1.0,0,10,0,3,0,0,0,structurally shared,True
+liblimitlist,USRDIR/gmodule/liblimitlist.prx,62,21816,62,USRDIR/gmodule/liblimitlist.prx,liblimitlist,08efca00,62,21980,0,False,0.968,3,49,0,13,0,0,0,structurally shared,True
+libpassword,USRDIR/gmodule/libpassword.prx,33,14544,33,USRDIR/gmodule/libpassword.prx,libpassword,08efca00,33,14544,0,True,1.0,3,28,0,5,0,0,0,structurally shared,True
+librecipe_viewer,USRDIR/gmodule/librecipe_viewer.prx,69,27036,69,USRDIR/gmodule/librecipe_viewer.prx,librecipe_viewer,08efca00,69,27180,0,False,0.957,3,54,1,14,0,0,0,structurally shared,True
+libselect_card,USRDIR/gmodule/libselect_card.prx,207,77268,207,USRDIR/gmodule/libselect_card.prx,libselect_card,08efca00,207,77604,0,False,0.928,4,166,10,31,0,0,0,structurally shared,True
+libshop,USRDIR/gmodule/libshop.prx,223,83284,223,USRDIR/gmodule/libshop.prx,libshop,091c4600,223,83512,0,False,0.969,5,185,5,33,0,0,0,structurally shared,True
+libstory,USRDIR/gmodule/libstory.prx,676,81508,675,USRDIR/gmodule/libstory.prx,libstory,08efca00,676,81496,141,False,0.999,0,393,1,282,0,0,0,structurally shared,True
+libtitle,USRDIR/gmodule/libtitle.prx,434,142220,434,USRDIR/gmodule/libtitle.prx,libtitle,08efca00,439,143772,198,False,0.918,0,358,24,52,0,0,5,structurally shared,True
+libtutorial,USRDIR/gmodule/libtutorial.prx,207,29316,207,USRDIR/gmodule/libtutorial.prx,libtutorial,08efca00,202,29316,0,True,0.971,7,143,0,58,0,6,1,structurally shared,True
+libtutoriallist,USRDIR/gmodule/libtutoriallist.prx,26,9648,26,USRDIR/gmodule/libtutoriallist.prx,libtutoriallist,08efca00,26,9648,0,True,1.0,4,23,0,3,0,0,0,structurally shared,True

@@ -1,0 +1,6841 @@
+[
+{
+"asm_marks": 0,
+"file": "src/BOOT/anim.c",
+"functions_defined": 7,
+"module": "BOOT",
+"ranges": [
+"0882D9F0-0882ECAC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/camera.c",
+"functions_defined": 18,
+"module": "BOOT",
+"ranges": [
+"0882AD90-0882B65C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/card_db.c",
+"functions_defined": 66,
+"module": "BOOT",
+"ranges": [
+"0884C8D0-0884EA38"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/card_groups.c",
+"functions_defined": 42,
+"module": "BOOT",
+"ranges": [
+"0884EA38-08850A70"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/cardinfo.c",
+"functions_defined": 26,
+"module": "BOOT",
+"ranges": [
+"08859DF0-0885C688"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/cardlist.c",
+"functions_defined": 58,
+"module": "BOOT",
+"ranges": [
+"08854920-08859044"
+]
+},
+{
+"asm_marks": 2,
+"file": "src/BOOT/ccc.c",
+"functions_defined": 3,
+"module": "BOOT",
+"ranges": [
+"08818E64-08819BEC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/ccc_gcc.c",
+"functions_defined": 26,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 2,
+"file": "src/BOOT/cfg.c",
+"functions_defined": 31,
+"module": "BOOT",
+"ranges": [
+"08840478-08840DC4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/cip.c",
+"functions_defined": 24,
+"module": "BOOT",
+"ranges": [
+"08853A2C-08854920"
+]
+},
+{
+"asm_marks": 1,
+"file": "src/BOOT/crt0.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": [
+"08804000-08804A0C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/crt0_gcc.c",
+"functions_defined": 28,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/deck.c",
+"functions_defined": 34,
+"module": "BOOT",
+"ranges": [
+"08840DC4-08841BD0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/dl.c",
+"functions_defined": 79,
+"module": "BOOT",
+"ranges": [
+"08839F50-0883CEB0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/draw.c",
+"functions_defined": 11,
+"module": "BOOT",
+"ranges": [
+"088370A4-08837B28"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/efs.c",
+"functions_defined": 26,
+"module": "BOOT",
+"ranges": [
+"0882923C-0882AD90"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/ehf.c",
+"functions_defined": 40,
+"module": "BOOT",
+"ranges": [
+"0882FC3C-08833420"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/ehf_args.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": [
+"08820ED4-08822F84"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/ehf_cam.c",
+"functions_defined": 5,
+"module": "BOOT",
+"ranges": [
+"0883D708-0883DD58"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/ehf_cmd.c",
+"functions_defined": 19,
+"module": "BOOT",
+"ranges": [
+"08822F84-08823BD0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/ehf_cmd2.c",
+"functions_defined": 7,
+"module": "BOOT",
+"ranges": [
+"08823BD0-08824040"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/ehf_cmd3.c",
+"functions_defined": 3,
+"module": "BOOT",
+"ranges": [
+"08824040-088243E4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/ehf_cmd4.c",
+"functions_defined": 15,
+"module": "BOOT",
+"ranges": [
+"088243E4-088253FC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/ehf_prim.c",
+"functions_defined": 12,
+"module": "BOOT",
+"ranges": [
+"088253FC-0882644C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/ehfile.c",
+"functions_defined": 8,
+"module": "BOOT",
+"ranges": [
+"0882ECAC-0882FC3C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/ehp.c",
+"functions_defined": 26,
+"module": "BOOT",
+"ranges": [
+"08833420-0883451C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/extdata.c",
+"functions_defined": 11,
+"module": "BOOT",
+"ranges": [
+"0886CF50-0886E0A4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/fade.c",
+"functions_defined": 9,
+"module": "BOOT",
+"ranges": [
+"08859824-08859DF0"
+]
+},
+{
+"asm_marks": 1,
+"file": "src/BOOT/font.c",
+"functions_defined": 69,
+"module": "BOOT",
+"ranges": [
+"08845AC0-0884A9B4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/fpbit.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"08817784-08817D70"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/fpbit_df.c",
+"functions_defined": 17,
+"module": "BOOT",
+"ranges": [
+"08817D70-08818E64"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/fpbit_pkd.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/fpbit_pkf.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/fpbit_sf.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/fpu.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"08819BEC-08819F0C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/fpu_gcc.c",
+"functions_defined": 36,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/gfx.c",
+"functions_defined": 17,
+"module": "BOOT",
+"ranges": [
+"0883451C-08835650"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/gim.c",
+"functions_defined": 9,
+"module": "BOOT",
+"ranges": [
+"08835650-08835F48"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/gzip.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": [
+"0881F6E4-0881FFB0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/gzip_gcc.c",
+"functions_defined": 6,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/heap.c",
+"functions_defined": 12,
+"module": "BOOT",
+"ranges": [
+"08837B28-088390C4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/inv.c",
+"functions_defined": 45,
+"module": "BOOT",
+"ranges": [
+"0883F340-08840478"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_malloc.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"0880CDD4-0880DC98"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_malloc_gcc.c",
+"functions_defined": 7,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 2,
+"file": "src/BOOT/libc_mem.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"0880DC98-0880E700"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_mem_gcc.c",
+"functions_defined": 3,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_memchr.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_memcmp.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_memset_gcc.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_misc.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"0880F60C-08810BA8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_misc_gcc.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_mprec.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"0880E700-0880F60C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_mprec_gcc.c",
+"functions_defined": 17,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_reent.c",
+"functions_defined": 4,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_stdio.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"0880C040-0880CDD4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_stdio_gcc.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 1,
+"file": "src/BOOT/libc_stdlib.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": [
+"0880A5C0-0880C040"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_stdlib_gcc.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_strcasecmp.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_strcat.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_strchr.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_strcmp_gcc.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_strcpy.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_string.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"08810BA8-088126F8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_strlen_gcc.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_strrchr.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libc_strstr.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libgcc.c",
+"functions_defined": 3,
+"module": "BOOT",
+"ranges": [
+"08816C3C-08817784"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libgu.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"08804A0C-08805EC4"
+]
+},
+{
+"asm_marks": 2,
+"file": "src/BOOT/libgu_ctx.c",
+"functions_defined": 7,
+"module": "BOOT",
+"ranges": [
+"08807070-088087F8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libgu_ctx_gcc.c",
+"functions_defined": 20,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libgu_gcc.c",
+"functions_defined": 43,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 1,
+"file": "src/BOOT/libgu_state.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": [
+"08805EC4-08807070"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libgu_state_gcc.c",
+"functions_defined": 56,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libm.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"088087F8-0880A5C0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libm_kf_cos.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libm_kf_rem_pio2.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libm_kf_sin.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libm_sf_fabs.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libm_sf_sin.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libm_wf_atan2.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libm_wf_sqrt.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libsas.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"08862D28-088634EC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libsas_gcc.c",
+"functions_defined": 24,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 2,
+"file": "src/BOOT/libwave.c",
+"functions_defined": 5,
+"module": "BOOT",
+"ranges": [
+"088634EC-08865260"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/libwave_gcc.c",
+"functions_defined": 26,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 1,
+"file": "src/BOOT/main.c",
+"functions_defined": 27,
+"module": "BOOT",
+"ranges": [
+"0883DD58-0883E670"
+]
+},
+{
+"asm_marks": 1,
+"file": "src/BOOT/menu.c",
+"functions_defined": 12,
+"module": "BOOT",
+"ranges": [
+"088433F0-08843D78"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/menu_draw.c",
+"functions_defined": 11,
+"module": "BOOT",
+"ranges": [
+"08843D78-08845AC0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/menu_widget.c",
+"functions_defined": 17,
+"module": "BOOT",
+"ranges": [
+"0884A9B4-0884C8D0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/model.c",
+"functions_defined": 20,
+"module": "BOOT",
+"ranges": [
+"0882C428-0882D208"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/modmgr.c",
+"functions_defined": 19,
+"module": "BOOT",
+"ranges": [
+"08859044-08859824"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/movie.c",
+"functions_defined": 70,
+"module": "BOOT",
+"ranges": [
+"0885133C-08853A2C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/msd.c",
+"functions_defined": 10,
+"module": "BOOT",
+"ranges": [
+"088668C0-08868DC8"
+]
+},
+{
+"asm_marks": 1,
+"file": "src/BOOT/msgbox.c",
+"functions_defined": 8,
+"module": "BOOT",
+"ranges": [
+"0886C904-0886CF50"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/mtx.c",
+"functions_defined": 30,
+"module": "BOOT",
+"ranges": [
+"088362E8-088370A4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/net_ctl.c",
+"functions_defined": 23,
+"module": "BOOT",
+"ranges": [
+"0886B654-0886C904"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/net_main.c",
+"functions_defined": 49,
+"module": "BOOT",
+"ranges": [
+"08868DC8-0886A6EC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/net_match.c",
+"functions_defined": 17,
+"module": "BOOT",
+"ranges": [
+"0886A6EC-0886B654"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/netsync.c",
+"functions_defined": 29,
+"module": "BOOT",
+"ranges": [
+"0886E0A4-0886ED2C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_abs.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_bsearch.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_callocr.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_dtoa.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_ef_asin.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_ef_atan2.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_ef_rem_pio2.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_ef_sqrt.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_errno.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_exit.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_fflush.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_findfp.c",
+"functions_defined": 6,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_fread.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_freer.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_fvwrite.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_fwalk.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_iswspace.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_makebuf.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_malign.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_malloc.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_mallocr.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_mbrtowc.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_mbtowc_r.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_memalignr.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_memcpy.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_printf.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_qsort.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_rand.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_reallocr.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_reent.c",
+"functions_defined": 4,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_refill.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_s_isinf.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_s_isnan.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_s_matherr.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_sf_atan.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_sf_copysign.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_sf_cos.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_sf_floor.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_sf_isnan.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_sf_scalbn.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_snprintf.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_sprintf.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_sscanf.c",
+"functions_defined": 3,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_stdio.c",
+"functions_defined": 4,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_strncmp.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_strncpy.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_strtod.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_ungetc.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_vfprintf.c",
+"functions_defined": 6,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_vfscanf.c",
+"functions_defined": 5,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_vsprintf.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_wcrtomb.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_wcsrtombs.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_wctomb_r.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_wf_asin.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/nl_wsetup.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/pad.c",
+"functions_defined": 8,
+"module": "BOOT",
+"ranges": [
+"08839A8C-08839F50"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/particle.c",
+"functions_defined": 8,
+"module": "BOOT",
+"ranges": [
+"0882644C-08827030"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/particle2.c",
+"functions_defined": 7,
+"module": "BOOT",
+"ranges": [
+"08827030-08827D98"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/particle3.c",
+"functions_defined": 10,
+"module": "BOOT",
+"ranges": [
+"08827D98-08828590"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/pmf_umd.c",
+"functions_defined": 22,
+"module": "BOOT",
+"ranges": [
+"08850A70-0885133C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/postfx.c",
+"functions_defined": 11,
+"module": "BOOT",
+"ranges": [
+"0881FFB0-08820ED4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/ptcl_draw.c",
+"functions_defined": 8,
+"module": "BOOT",
+"ranges": [
+"08828590-0882923C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/save.c",
+"functions_defined": 21,
+"module": "BOOT",
+"ranges": [
+"0883E670-0883F340"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/savedata.c",
+"functions_defined": 10,
+"module": "BOOT",
+"ranges": [
+"08866068-088668C0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/snd_alloc.c",
+"functions_defined": 3,
+"module": "BOOT",
+"ranges": [
+"0885F05C-0885FAA8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/snd_bank.c",
+"functions_defined": 33,
+"module": "BOOT",
+"ranges": [
+"0885DE90-0885E634"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/snd_core.c",
+"functions_defined": 19,
+"module": "BOOT",
+"ranges": [
+"08860DA4-088615D0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/snd_engine.c",
+"functions_defined": 5,
+"module": "BOOT",
+"ranges": [
+"0885E634-0885F05C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/snd_mix.c",
+"functions_defined": 10,
+"module": "BOOT",
+"ranges": [
+"0885C688-0885D948"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/snd_obj.c",
+"functions_defined": 27,
+"module": "BOOT",
+"ranges": [
+"088615D0-08862C5C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/snd_out.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": [
+"0885D948-0885DE90"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/snd_play.c",
+"functions_defined": 18,
+"module": "BOOT",
+"ranges": [
+"0885FAA8-08860DA4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/snd_rand.c",
+"functions_defined": 3,
+"module": "BOOT",
+"ranges": [
+"08862C5C-08862D28"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/sndapi.c",
+"functions_defined": 59,
+"module": "BOOT",
+"ranges": [
+"08865260-08866068"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/strtol.c",
+"functions_defined": 8,
+"module": "BOOT",
+"ranges": [
+"088126F8-08813108"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/sys.c",
+"functions_defined": 17,
+"module": "BOOT",
+"ranges": [
+"0883CEB0-0883D708"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/tms.c",
+"functions_defined": 12,
+"module": "BOOT",
+"ranges": [
+"0882B65C-0882C428"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/toon.c",
+"functions_defined": 4,
+"module": "BOOT",
+"ranges": [
+"0882D208-0882D9F0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/transform.c",
+"functions_defined": 4,
+"module": "BOOT",
+"ranges": [
+"088390C4-08839A8C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/ungetc.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"08813108-08813390"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfprintf.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"08813390-088151B8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_color.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"0881D214-0881D8A8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_color_gcc.c",
+"functions_defined": 38,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_mat.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"0881B974-0881C4E4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_mat4.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"0881C4E4-0881CD50"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_mat4_gcc.c",
+"functions_defined": 17,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_mat_gcc.c",
+"functions_defined": 36,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 2,
+"file": "src/BOOT/vfpu_math.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": [
+"08819F0C-0881AB1C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_math_gcc.c",
+"functions_defined": 39,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_mem.c",
+"functions_defined": 2,
+"module": "BOOT",
+"ranges": [
+"0881EB0C-0881F6E4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_mem_gcc.c",
+"functions_defined": 8,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_proj.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"0881D8A8-0881DE88"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_proj_gcc.c",
+"functions_defined": 9,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_quat.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"0881DE88-0881EB0C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_quat_gcc.c",
+"functions_defined": 23,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_scalar.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"0881CD50-0881D214"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_scalar_gcc.c",
+"functions_defined": 22,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_vec3.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"0881AB1C-0881B244"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_vec3_gcc.c",
+"functions_defined": 35,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_vec4.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"0881B244-0881B974"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfpu_vec4_gcc.c",
+"functions_defined": 47,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vfscanf.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"088151B8-0881635C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/vram.c",
+"functions_defined": 9,
+"module": "BOOT",
+"ranges": [
+"08835F48-088362E8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/wcrtomb.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"0881635C-08816B1C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/wcrtomb_gcc.c",
+"functions_defined": 1,
+"module": "BOOT",
+"ranges": []
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/wfmt.c",
+"functions_defined": 13,
+"module": "BOOT",
+"ranges": [
+"088420B4-088433F0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/wsetup.c",
+"functions_defined": 0,
+"module": "BOOT",
+"ranges": [
+"08816B1C-08816C3C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/BOOT/wstr.c",
+"functions_defined": 13,
+"module": "BOOT",
+"ranges": [
+"08841BD0-088420B4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libcardalbum/ca_draw.c",
+"functions_defined": 6,
+"module": "libcardalbum",
+"ranges": [
+"08805CA4-0880681C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libcardalbum/ca_gfx.c",
+"functions_defined": 11,
+"module": "libcardalbum",
+"ranges": [
+"08804D08-08805CA4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libcardalbum/ca_index.c",
+"functions_defined": 6,
+"module": "libcardalbum",
+"ranges": [
+"08808E5C-08809B30"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libcardalbum/ca_input.c",
+"functions_defined": 13,
+"module": "libcardalbum",
+"ranges": [
+"0880681C-08807CD0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libcardalbum/ca_list.c",
+"functions_defined": 15,
+"module": "libcardalbum",
+"ranges": [
+"08807CD0-08808E5C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libcardalbum/ca_main.c",
+"functions_defined": 4,
+"module": "libcardalbum",
+"ranges": [
+"08804000-08804408"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libcardalbum/ca_res.c",
+"functions_defined": 13,
+"module": "libcardalbum",
+"ranges": [
+"08804408-08804D08"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libcharalist/cl_draw.c",
+"functions_defined": 21,
+"module": "libcharalist",
+"ranges": [
+"08804F48-08807F68"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libcharalist/cl_list.c",
+"functions_defined": 10,
+"module": "libcharalist",
+"ranges": [
+"08807F68-0880A34C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libcharalist/cl_main.c",
+"functions_defined": 7,
+"module": "libcharalist",
+"ranges": [
+"08804810-08804F48"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libcharalist/cl_res.c",
+"functions_defined": 12,
+"module": "libcharalist",
+"ranges": [
+"08804000-08804810"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libconv_machine/cm_draw.c",
+"functions_defined": 10,
+"module": "libconv_machine",
+"ranges": [
+"08804B50-08805FF8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libconv_machine/cm_gfx.c",
+"functions_defined": 10,
+"module": "libconv_machine",
+"ranges": [
+"08805FF8-08806D4C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libconv_machine/cm_main.c",
+"functions_defined": 15,
+"module": "libconv_machine",
+"ranges": [
+"08804000-08804B50"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libconv_machine/cm_states.c",
+"functions_defined": 12,
+"module": "libconv_machine",
+"ranges": [
+"08806D4C-08808A38"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_action.c",
+"functions_defined": 26,
+"module": "libdeck",
+"ranges": [
+"08813268-08815280"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_cards.c",
+"functions_defined": 7,
+"module": "libdeck",
+"ranges": [
+"0880F1E4-088103A0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_draw.c",
+"functions_defined": 8,
+"module": "libdeck",
+"ranges": [
+"0880DBD0-0880E4D0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_filter.c",
+"functions_defined": 20,
+"module": "libdeck",
+"ranges": [
+"08817D18-088192C8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_fmenu.c",
+"functions_defined": 8,
+"module": "libdeck",
+"ranges": [
+"08812510-08813268"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_help.c",
+"functions_defined": 18,
+"module": "libdeck",
+"ranges": [
+"0881D918-0881E870"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_help_ui.c",
+"functions_defined": 74,
+"module": "libdeck",
+"ranges": [
+"0881AB64-0881D918"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_icons.c",
+"functions_defined": 8,
+"module": "libdeck",
+"ranges": [
+"088103A0-08810CD0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_input.c",
+"functions_defined": 12,
+"module": "libdeck",
+"ranges": [
+"0880931C-0880A694"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_lists.c",
+"functions_defined": 23,
+"module": "libdeck",
+"ranges": [
+"08804000-088060B0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_main.c",
+"functions_defined": 7,
+"module": "libdeck",
+"ranges": [
+"0880B874-0880BD30"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_mode.c",
+"functions_defined": 10,
+"module": "libdeck",
+"ranges": [
+"0880A694-0880B874"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_move.c",
+"functions_defined": 17,
+"module": "libdeck",
+"ranges": [
+"088060B0-0880931C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_osk.c",
+"functions_defined": 2,
+"module": "libdeck",
+"ranges": [
+"0881A69C-0881AB64"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_pane.c",
+"functions_defined": 10,
+"module": "libdeck",
+"ranges": [
+"0880BD30-0880C728"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_panes.c",
+"functions_defined": 6,
+"module": "libdeck",
+"ranges": [
+"0880E4D0-0880F1E4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_parts.c",
+"functions_defined": 28,
+"module": "libdeck",
+"ranges": [
+"08815280-08817D18"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_res.c",
+"functions_defined": 9,
+"module": "libdeck",
+"ranges": [
+"0880D6C0-0880DBD0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_scene.c",
+"functions_defined": 9,
+"module": "libdeck",
+"ranges": [
+"0880C728-0880D6C0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_sortmenu.c",
+"functions_defined": 15,
+"module": "libdeck",
+"ranges": [
+"08810CD0-08812510"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck/dk_word.c",
+"functions_defined": 11,
+"module": "libdeck",
+"ranges": [
+"088192C8-0881A69C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_action.c",
+"functions_defined": 20,
+"module": "libdeck_swap",
+"ranges": [
+"08810D64-08812510"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_anim.c",
+"functions_defined": 2,
+"module": "libdeck_swap",
+"ranges": [
+"08812510-08812880"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_bg.c",
+"functions_defined": 13,
+"module": "libdeck_swap",
+"ranges": [
+"08807828-08808A54"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_cards.c",
+"functions_defined": 6,
+"module": "libdeck_swap",
+"ranges": [
+"08808A54-08809804"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_draw.c",
+"functions_defined": 3,
+"module": "libdeck_swap",
+"ranges": [
+"08806654-08806F0C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_filter.c",
+"functions_defined": 14,
+"module": "libdeck_swap",
+"ranges": [
+"0880D23C-0880DFFC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_fmenu.c",
+"functions_defined": 14,
+"module": "libdeck_swap",
+"ranges": [
+"0880F3E0-08810D64"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_icons.c",
+"functions_defined": 8,
+"module": "libdeck_swap",
+"ranges": [
+"08806F0C-08807828"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_input.c",
+"functions_defined": 12,
+"module": "libdeck_swap",
+"ranges": [
+"08809804-0880AB28"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_lists.c",
+"functions_defined": 14,
+"module": "libdeck_swap",
+"ranges": [
+"08804E2C-08805E58"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_mode.c",
+"functions_defined": 7,
+"module": "libdeck_swap",
+"ranges": [
+"08805E58-08806654"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_move.c",
+"functions_defined": 11,
+"module": "libdeck_swap",
+"ranges": [
+"0880BE1C-0880D23C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_osk.c",
+"functions_defined": 2,
+"module": "libdeck_swap",
+"ranges": [
+"08815318-088157E0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_parts.c",
+"functions_defined": 28,
+"module": "libdeck_swap",
+"ranges": [
+"08812880-08815318"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_res.c",
+"functions_defined": 10,
+"module": "libdeck_swap",
+"ranges": [
+"08804000-08804608"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_scene.c",
+"functions_defined": 7,
+"module": "libdeck_swap",
+"ranges": [
+"088157E0-08815ED4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_sort.c",
+"functions_defined": 5,
+"module": "libdeck_swap",
+"ranges": [
+"0880B750-0880BE1C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_sortmenu.c",
+"functions_defined": 9,
+"module": "libdeck_swap",
+"ranges": [
+"0880AB28-0880B750"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_state.c",
+"functions_defined": 8,
+"module": "libdeck_swap",
+"ranges": [
+"08804608-08804E2C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_swap/ds_word.c",
+"functions_defined": 11,
+"module": "libdeck_swap",
+"ranges": [
+"0880DFFC-0880F3E0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_action.c",
+"functions_defined": 25,
+"module": "libdeck_tutorial",
+"ranges": [
+"08814D44-08816C34"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_edraw.c",
+"functions_defined": 29,
+"module": "libdeck_tutorial",
+"ranges": [
+"08805BE4-08808C6C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_eres.c",
+"functions_defined": 8,
+"module": "libdeck_tutorial",
+"ranges": [
+"088175FC-08817B78"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_filter.c",
+"functions_defined": 15,
+"module": "libdeck_tutorial",
+"ranges": [
+"088135A8-08814460"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_fmenu.c",
+"functions_defined": 14,
+"module": "libdeck_tutorial",
+"ranges": [
+"08811BB8-088135A8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_input.c",
+"functions_defined": 16,
+"module": "libdeck_tutorial",
+"ranges": [
+"088100AC-08811BB8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_lesson.c",
+"functions_defined": 37,
+"module": "libdeck_tutorial",
+"ranges": [
+"0881A20C-0881C0E8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_lists.c",
+"functions_defined": 19,
+"module": "libdeck_tutorial",
+"ranges": [
+"0880B704-0880CDC8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_main.c",
+"functions_defined": 14,
+"module": "libdeck_tutorial",
+"ranges": [
+"08804000-088058E0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_mode.c",
+"functions_defined": 6,
+"module": "libdeck_tutorial",
+"ranges": [
+"08814460-08814D44"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_move.c",
+"functions_defined": 17,
+"module": "libdeck_tutorial",
+"ranges": [
+"0880CDC8-088100AC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_pane.c",
+"functions_defined": 11,
+"module": "libdeck_tutorial",
+"ranges": [
+"08816C34-088175FC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_parts.c",
+"functions_defined": 28,
+"module": "libdeck_tutorial",
+"ranges": [
+"08808C6C-0880B704"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_res.c",
+"functions_defined": 7,
+"module": "libdeck_tutorial",
+"ranges": [
+"088058E0-08805BE4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_sort.c",
+"functions_defined": 14,
+"module": "libdeck_tutorial",
+"ranges": [
+"08817B78-08818E94"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_text.c",
+"functions_defined": 22,
+"module": "libdeck_tutorial",
+"ranges": [
+"0881C0E8-0881D318"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libdeck_tutorial/dt_word.c",
+"functions_defined": 11,
+"module": "libdeck_tutorial",
+"ranges": [
+"08818E94-0881A20C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_action_menu.c",
+"functions_defined": 32,
+"module": "libduel_draw",
+"ranges": [
+"08820F88-08822B0C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_api.c",
+"functions_defined": 26,
+"module": "libduel_draw",
+"ranges": [
+"08805BF4-08806434"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_arrow.c",
+"functions_defined": 22,
+"module": "libduel_draw",
+"ranges": [
+"0884E0F4-0884F3D0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_board.c",
+"functions_defined": 14,
+"module": "libduel_draw",
+"ranges": [
+"0880E45C-0880FCFC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_cache.c",
+"functions_defined": 26,
+"module": "libduel_draw",
+"ranges": [
+"08804788-08805BF4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_cam.c",
+"functions_defined": 27,
+"module": "libduel_draw",
+"ranges": [
+"08826E30-088279A4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_caption_box.c",
+"functions_defined": 5,
+"module": "libduel_draw",
+"ranges": [
+"088587EC-088589FC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_card_declare.c",
+"functions_defined": 9,
+"module": "libduel_draw",
+"ranges": [
+"08866074-088666D8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_card_fx.c",
+"functions_defined": 9,
+"module": "libduel_draw",
+"ranges": [
+"0881EBA0-0881F0A8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_card_fx2.c",
+"functions_defined": 28,
+"module": "libduel_draw",
+"ranges": [
+"0881F0A8-08820138"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_card_popup.c",
+"functions_defined": 7,
+"module": "libduel_draw",
+"ranges": [
+"08866EC8-088676D8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_card_quad.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"0882BF84-0882C214"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_card_select.c",
+"functions_defined": 43,
+"module": "libduel_draw",
+"ranges": [
+"08819C04-0881CA2C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_chain_menu.c",
+"functions_defined": 9,
+"module": "libduel_draw",
+"ranges": [
+"0882308C-08823674"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_chara.c",
+"functions_defined": 27,
+"module": "libduel_draw",
+"ranges": [
+"0884D65C-0884DF2C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_chara06.c",
+"functions_defined": 19,
+"module": "libduel_draw",
+"ranges": [
+"0885538C-08855B10"
+]
+},
+{
+"asm_marks": 1,
+"file": "src/libduel_draw/dd_chr.c",
+"functions_defined": 25,
+"module": "libduel_draw",
+"ranges": [
+"0881351C-088143A4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_chr_icon.c",
+"functions_defined": 1,
+"module": "libduel_draw",
+"ranges": [
+"08867EE0-088682AC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_chr_models.c",
+"functions_defined": 210,
+"module": "libduel_draw",
+"ranges": [
+"08859F18-0885F76C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_chr_models2.c",
+"functions_defined": 21,
+"module": "libduel_draw",
+"ranges": [
+"0885F980-08861238"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_chr_models3.c",
+"functions_defined": 21,
+"module": "libduel_draw",
+"ranges": [
+"088676D8-08867EE0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_chr_voice.c",
+"functions_defined": 11,
+"module": "libduel_draw",
+"ranges": [
+"08865060-08866074"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_cmove.c",
+"functions_defined": 10,
+"module": "libduel_draw",
+"ranges": [
+"0880FCFC-08810758"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_cobj.c",
+"functions_defined": 11,
+"module": "libduel_draw",
+"ranges": [
+"08809B1C-0880A8E0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_cobj2.c",
+"functions_defined": 26,
+"module": "libduel_draw",
+"ranges": [
+"0880C48C-0880D31C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_counter.c",
+"functions_defined": 7,
+"module": "libduel_draw",
+"ranges": [
+"08810758-08811718"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_cursor_model.c",
+"functions_defined": 18,
+"module": "libduel_draw",
+"ranges": [
+"08815678-08816FD0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_cutin.c",
+"functions_defined": 7,
+"module": "libduel_draw",
+"ranges": [
+"08816FD0-088175E4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_debug_menu.c",
+"functions_defined": 4,
+"module": "libduel_draw",
+"ranges": [
+"088589FC-08859CC0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_dice.c",
+"functions_defined": 11,
+"module": "libduel_draw",
+"ranges": [
+"0882A94C-0882BF00"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_disc_hook.c",
+"functions_defined": 19,
+"module": "libduel_draw",
+"ranges": [
+"088143A4-08814DFC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_duel_options.c",
+"functions_defined": 20,
+"module": "libduel_draw",
+"ranges": [
+"088682AC-0886A3F4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_duel_view.c",
+"functions_defined": 76,
+"module": "libduel_draw",
+"ranges": [
+"088666D8-08866EC8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_ease.c",
+"functions_defined": 17,
+"module": "libduel_draw",
+"ranges": [
+"088279A4-08827F68"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_event.c",
+"functions_defined": 5,
+"module": "libduel_draw",
+"ranges": [
+"088175E4-0881794C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_event_cmd.c",
+"functions_defined": 65,
+"module": "libduel_draw",
+"ranges": [
+"0881794C-08819A70"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_face.c",
+"functions_defined": 6,
+"module": "libduel_draw",
+"ranges": [
+"0881299C-0881351C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_field.c",
+"functions_defined": 14,
+"module": "libduel_draw",
+"ranges": [
+"0880720C-08807CD4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_field_browse.c",
+"functions_defined": 11,
+"module": "libduel_draw",
+"ranges": [
+"0885F76C-0885F980"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_field_cursor.c",
+"functions_defined": 7,
+"module": "libduel_draw",
+"ranges": [
+"08814DFC-08815678"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_field_events.c",
+"functions_defined": 28,
+"module": "libduel_draw",
+"ranges": [
+"08820138-08820F88"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_field_marks.c",
+"functions_defined": 5,
+"module": "libduel_draw",
+"ranges": [
+"08822B0C-0882308C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fieldcam.c",
+"functions_defined": 8,
+"module": "libduel_draw",
+"ranges": [
+"08807CD4-08808D10"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx32.c",
+"functions_defined": 24,
+"module": "libduel_draw",
+"ranges": [
+"0883B62C-08842824"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_aura.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"0884AE24-0884BA1C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_beam.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"08853674-088546C4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_bolt.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"088522F0-08853674"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_bubble.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"088546C4-08854C44"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_burst.c",
+"functions_defined": 7,
+"module": "libduel_draw",
+"ranges": [
+"08844024-08846348"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_card2d.c",
+"functions_defined": 4,
+"module": "libduel_draw",
+"ranges": [
+"08830468-08830AAC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_cardse.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"0884BDB0-0884D488"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_coinfly.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"08835364-088357B0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_counter.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"08832B54-08833340"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_eyes.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"0884A86C-0884AE24"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_fade.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"0884D488-0884D65C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_flare.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"08848B40-08849060"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_flipup.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"08831290-08831788"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_fusion.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"088357B0-08837098"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_glow.c",
+"functions_defined": 6,
+"module": "libduel_draw",
+"ranges": [
+"08849060-0884A86C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_halo.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"08843248-08844024"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_lines.c",
+"functions_defined": 4,
+"module": "libduel_draw",
+"ranges": [
+"08847D0C-08848B40"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_lpicon.c",
+"functions_defined": 4,
+"module": "libduel_draw",
+"ranges": [
+"088338C8-08834418"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_lpjump.c",
+"functions_defined": 4,
+"module": "libduel_draw",
+"ranges": [
+"08834418-08834AA0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_mark.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"08831C58-08832138"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_note.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"0884FD60-0885036C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_nsea.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"0884774C-08847D0C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_orb.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"08830AAC-08831290"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_orbs.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"08837098-08838068"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_petal.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"08854C44-0885538C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_pyre.c",
+"functions_defined": 4,
+"module": "libduel_draw",
+"ranges": [
+"08846348-0884774C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_rays.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"0882C214-0882C7A0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_ring.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"08838068-08838CDC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_ringglow.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"08831788-08831C58"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_ripple.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"08842824-08843248"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_rock.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"088513A4-088522F0"
+]
+},
+{
+"asm_marks": 1,
+"file": "src/libduel_draw/dd_fx_shatter.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"0882D994-0882ED38"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_slot.c",
+"functions_defined": 11,
+"module": "libduel_draw",
+"ranges": [
+"08838CDC-088395D4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_spin.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"08832138-0883264C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_spiral.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"0882ED38-0882F728"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_splash.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"0885036C-088513A4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_summon.c",
+"functions_defined": 5,
+"module": "libduel_draw",
+"ranges": [
+"0882C7A0-0882D994"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_swirl.c",
+"functions_defined": 5,
+"module": "libduel_draw",
+"ranges": [
+"0884F3D0-0884FD60"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_tally.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"08833340-088338C8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_times.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"0884BA1C-0884BDB0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_toss.c",
+"functions_defined": 6,
+"module": "libduel_draw",
+"ranges": [
+"08834AA0-08835364"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_trail.c",
+"functions_defined": 4,
+"module": "libduel_draw",
+"ranges": [
+"088395D4-0883AB6C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_tunnel.c",
+"functions_defined": 4,
+"module": "libduel_draw",
+"ranges": [
+"0883AB6C-0883B62C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_fx_twist.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"0882F728-08830468"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_hand.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"0880D31C-0880E45C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_help_index.c",
+"functions_defined": 16,
+"module": "libduel_draw",
+"ranges": [
+"088621A0-08862A60"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_help_launch.c",
+"functions_defined": 9,
+"module": "libduel_draw",
+"ranges": [
+"08864B80-08865060"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_help_scene.c",
+"functions_defined": 19,
+"module": "libduel_draw",
+"ranges": [
+"08863998-088649D4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_help_text.c",
+"functions_defined": 9,
+"module": "libduel_draw",
+"ranges": [
+"08862DCC-088632F4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_help_window.c",
+"functions_defined": 25,
+"module": "libduel_draw",
+"ranges": [
+"08861238-088621A0"
+]
+},
+{
+"asm_marks": 1,
+"file": "src/libduel_draw/dd_info.c",
+"functions_defined": 16,
+"module": "libduel_draw",
+"ranges": [
+"08808D10-08809B1C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_list_input.c",
+"functions_defined": 6,
+"module": "libduel_draw",
+"ranges": [
+"088649D4-08864B80"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_lp.c",
+"functions_defined": 17,
+"module": "libduel_draw",
+"ranges": [
+"08811718-0881299C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_lp_digits.c",
+"functions_defined": 12,
+"module": "libduel_draw",
+"ranges": [
+"08857100-08858224"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_lp_panel.c",
+"functions_defined": 12,
+"module": "libduel_draw",
+"ranges": [
+"08855B10-08857100"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_lp_show.c",
+"functions_defined": 7,
+"module": "libduel_draw",
+"ranges": [
+"08858224-088587EC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_menu_hooks.c",
+"functions_defined": 4,
+"module": "libduel_draw",
+"ranges": [
+"0882BF00-0882BF84"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_mon_anim.c",
+"functions_defined": 11,
+"module": "libduel_draw",
+"ranges": [
+"088282E4-08828DD0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_msg_win.c",
+"functions_defined": 32,
+"module": "libduel_draw",
+"ranges": [
+"08825088-08825DDC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_pad_guide.c",
+"functions_defined": 7,
+"module": "libduel_draw",
+"ranges": [
+"0886A3F4-0886AE68"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_pick.c",
+"functions_defined": 15,
+"module": "libduel_draw",
+"ranges": [
+"088299C8-0882A94C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_prompt_win.c",
+"functions_defined": 27,
+"module": "libduel_draw",
+"ranges": [
+"08823674-08825088"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_res.c",
+"functions_defined": 11,
+"module": "libduel_draw",
+"ranges": [
+"08804000-08804788"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_roll.c",
+"functions_defined": 2,
+"module": "libduel_draw",
+"ranges": [
+"0883264C-08832B54"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_rstate.c",
+"functions_defined": 7,
+"module": "libduel_draw",
+"ranges": [
+"088264DC-08826A64"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_ryusen.c",
+"functions_defined": 4,
+"module": "libduel_draw",
+"ranges": [
+"0884DF2C-0884E0F4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_scene.c",
+"functions_defined": 31,
+"module": "libduel_draw",
+"ranges": [
+"08806434-08807064"
+]
+},
+{
+"asm_marks": 2,
+"file": "src/libduel_draw/dd_scene_mode.c",
+"functions_defined": 56,
+"module": "libduel_draw",
+"ranges": [
+"0881CA2C-0881DF94"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_select_anim.c",
+"functions_defined": 8,
+"module": "libduel_draw",
+"ranges": [
+"0886AE68-0886B25C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_sfx.c",
+"functions_defined": 8,
+"module": "libduel_draw",
+"ranges": [
+"08827F68-088282E4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_slot.c",
+"functions_defined": 7,
+"module": "libduel_draw",
+"ranges": [
+"0880A8E0-0880C48C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_task.c",
+"functions_defined": 12,
+"module": "libduel_draw",
+"ranges": [
+"088260A4-088264DC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_task_list.c",
+"functions_defined": 19,
+"module": "libduel_draw",
+"ranges": [
+"0881DF94-0881EBA0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_tex.c",
+"functions_defined": 5,
+"module": "libduel_draw",
+"ranges": [
+"08826A64-08826E30"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_ui_panels.c",
+"functions_defined": 10,
+"module": "libduel_draw",
+"ranges": [
+"088632F4-08863998"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_ui_sprites.c",
+"functions_defined": 4,
+"module": "libduel_draw",
+"ranges": [
+"08862A60-08862DCC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_view.c",
+"functions_defined": 5,
+"module": "libduel_draw",
+"ranges": [
+"08807064-0880720C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_voice.c",
+"functions_defined": 7,
+"module": "libduel_draw",
+"ranges": [
+"08819A70-08819C04"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_wait_dots.c",
+"functions_defined": 3,
+"module": "libduel_draw",
+"ranges": [
+"08825DDC-088260A4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_wline.c",
+"functions_defined": 14,
+"module": "libduel_draw",
+"ranges": [
+"08828DD0-088299C8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_draw/dd_zone_cmd.c",
+"functions_defined": 8,
+"module": "libduel_draw",
+"ranges": [
+"08859CC0-08859F18"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/act_apply.c",
+"functions_defined": 30,
+"module": "libduel_eng",
+"ranges": [
+"088D13CC-088D1DF4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/act_cond.c",
+"functions_defined": 51,
+"module": "libduel_eng",
+"ranges": [
+"0886CB44-0886F23C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/act_cond2.c",
+"functions_defined": 429,
+"module": "libduel_eng",
+"ranges": [
+"0886F23C-0887DB24"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/act_target.c",
+"functions_defined": 7,
+"module": "libduel_eng",
+"ranges": [
+"088EF5EC-088EFEE4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08804000.c",
+"functions_defined": 22,
+"module": "libduel_eng",
+"ranges": [
+"08804000-088070A8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_088070A8.c",
+"functions_defined": 21,
+"module": "libduel_eng",
+"ranges": [
+"088070A8-08809B50"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0880B448.c",
+"functions_defined": 29,
+"module": "libduel_eng",
+"ranges": [
+"0880B448-0880FDF4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08811BDC.c",
+"functions_defined": 2,
+"module": "libduel_eng",
+"ranges": [
+"08811BDC-088137BC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08815E90.c",
+"functions_defined": 27,
+"module": "libduel_eng",
+"ranges": [
+"08815E90-08819F94"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08820618.c",
+"functions_defined": 40,
+"module": "libduel_eng",
+"ranges": [
+"08820618-08827618"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08827618.c",
+"functions_defined": 9,
+"module": "libduel_eng",
+"ranges": [
+"08827618-08827DA4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08827DA4.c",
+"functions_defined": 2,
+"module": "libduel_eng",
+"ranges": [
+"08827DA4-0882926C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0882926C.c",
+"functions_defined": 6,
+"module": "libduel_eng",
+"ranges": [
+"0882926C-0882A23C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0882A23C.c",
+"functions_defined": 10,
+"module": "libduel_eng",
+"ranges": [
+"0882A23C-0882AFA4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0882AFA4.c",
+"functions_defined": 11,
+"module": "libduel_eng",
+"ranges": [
+"0882AFA4-0882CAC0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0882CAC0.c",
+"functions_defined": 7,
+"module": "libduel_eng",
+"ranges": [
+"0882CAC0-0882D398"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0882D398.c",
+"functions_defined": 10,
+"module": "libduel_eng",
+"ranges": [
+"0882D398-0882EE74"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0882EE74.c",
+"functions_defined": 6,
+"module": "libduel_eng",
+"ranges": [
+"0882EE74-0882FF4C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0882FF4C.c",
+"functions_defined": 14,
+"module": "libduel_eng",
+"ranges": [
+"0882FF4C-08830E94"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08830E94.c",
+"functions_defined": 8,
+"module": "libduel_eng",
+"ranges": [
+"08830E94-088324F0"
+]
+},
+{
+"asm_marks": 1,
+"file": "src/libduel_eng/ai_08832B54.c",
+"functions_defined": 20,
+"module": "libduel_eng",
+"ranges": [
+"08832B54-08834734"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08834734.c",
+"functions_defined": 18,
+"module": "libduel_eng",
+"ranges": [
+"08834734-08835AEC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08835AEC.c",
+"functions_defined": 15,
+"module": "libduel_eng",
+"ranges": [
+"08835AEC-08836868"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08836868.c",
+"functions_defined": 9,
+"module": "libduel_eng",
+"ranges": [
+"08836868-08837500"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08837500.c",
+"functions_defined": 3,
+"module": "libduel_eng",
+"ranges": [
+"08837500-08838548"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08838548.c",
+"functions_defined": 4,
+"module": "libduel_eng",
+"ranges": [
+"08838548-08839360"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08839360.c",
+"functions_defined": 7,
+"module": "libduel_eng",
+"ranges": [
+"08839360-0883F0DC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0883F0DC.c",
+"functions_defined": 22,
+"module": "libduel_eng",
+"ranges": [
+"0883F0DC-088400B0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_088400B0.c",
+"functions_defined": 13,
+"module": "libduel_eng",
+"ranges": [
+"088400B0-08840B5C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08840B5C.c",
+"functions_defined": 29,
+"module": "libduel_eng",
+"ranges": [
+"08840B5C-088415C4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_088415C4.c",
+"functions_defined": 21,
+"module": "libduel_eng",
+"ranges": [
+"088415C4-088420F4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_088420F4.c",
+"functions_defined": 1,
+"module": "libduel_eng",
+"ranges": [
+"088420F4-08842C24"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08842C24.c",
+"functions_defined": 7,
+"module": "libduel_eng",
+"ranges": [
+"08842C24-08843858"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08843858.c",
+"functions_defined": 17,
+"module": "libduel_eng",
+"ranges": [
+"08843858-08844024"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08844024.c",
+"functions_defined": 27,
+"module": "libduel_eng",
+"ranges": [
+"08844024-0884451C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0884451C.c",
+"functions_defined": 21,
+"module": "libduel_eng",
+"ranges": [
+"0884451C-08844C2C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08844C2C.c",
+"functions_defined": 14,
+"module": "libduel_eng",
+"ranges": [
+"08844C2C-088451E8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_088451E8.c",
+"functions_defined": 1,
+"module": "libduel_eng",
+"ranges": [
+"088451E8-08846498"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08846498.c",
+"functions_defined": 1,
+"module": "libduel_eng",
+"ranges": [
+"08846498-08846584"
+]
+},
+{
+"asm_marks": 1,
+"file": "src/libduel_eng/ai_08846584.c",
+"functions_defined": 1,
+"module": "libduel_eng",
+"ranges": [
+"08846584-088480D0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_088480D0.c",
+"functions_defined": 2,
+"module": "libduel_eng",
+"ranges": [
+"088480D0-088482F8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0884F038.c",
+"functions_defined": 11,
+"module": "libduel_eng",
+"ranges": [
+"0884F038-08850164"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08850164.c",
+"functions_defined": 1,
+"module": "libduel_eng",
+"ranges": [
+"08850164-08850F44"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08853340.c",
+"functions_defined": 11,
+"module": "libduel_eng",
+"ranges": [
+"08853340-08853CE8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08853CE8.c",
+"functions_defined": 1,
+"module": "libduel_eng",
+"ranges": [
+"08853CE8-08854D4C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08854D4C.c",
+"functions_defined": 6,
+"module": "libduel_eng",
+"ranges": [
+"08854D4C-08855214"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08855214.c",
+"functions_defined": 1,
+"module": "libduel_eng",
+"ranges": [
+"08855214-08855908"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08855908.c",
+"functions_defined": 14,
+"module": "libduel_eng",
+"ranges": [
+"08855908-08856860"
+]
+},
+{
+"asm_marks": 1,
+"file": "src/libduel_eng/ai_08856860.c",
+"functions_defined": 1,
+"module": "libduel_eng",
+"ranges": [
+"08856860-08856EE0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08856EE0.c",
+"functions_defined": 13,
+"module": "libduel_eng",
+"ranges": [
+"08856EE0-08857B34"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08857B34.c",
+"functions_defined": 16,
+"module": "libduel_eng",
+"ranges": [
+"08857B34-08858A30"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08858A30.c",
+"functions_defined": 6,
+"module": "libduel_eng",
+"ranges": [
+"08858A30-088594D0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_088594D0.c",
+"functions_defined": 6,
+"module": "libduel_eng",
+"ranges": [
+"088594D0-08859AC8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08859AC8.c",
+"functions_defined": 21,
+"module": "libduel_eng",
+"ranges": [
+"08859AC8-0885B4B8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0885B4B8.c",
+"functions_defined": 17,
+"module": "libduel_eng",
+"ranges": [
+"0885B4B8-0885C594"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0885C594.c",
+"functions_defined": 19,
+"module": "libduel_eng",
+"ranges": [
+"0885C594-0885D4E4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0885D4E4.c",
+"functions_defined": 16,
+"module": "libduel_eng",
+"ranges": [
+"0885D4E4-0885E1DC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0885E1DC.c",
+"functions_defined": 18,
+"module": "libduel_eng",
+"ranges": [
+"0885E1DC-0885F2E4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0885F2E4.c",
+"functions_defined": 17,
+"module": "libduel_eng",
+"ranges": [
+"0885F2E4-088601AC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_088601AC.c",
+"functions_defined": 7,
+"module": "libduel_eng",
+"ranges": [
+"088601AC-08860A88"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08860A88.c",
+"functions_defined": 5,
+"module": "libduel_eng",
+"ranges": [
+"08860A88-0886191C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_0886191C.c",
+"functions_defined": 11,
+"module": "libduel_eng",
+"ranges": [
+"0886191C-08861E7C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08861E7C.c",
+"functions_defined": 9,
+"module": "libduel_eng",
+"ranges": [
+"08861E7C-08862E24"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08862E24.c",
+"functions_defined": 8,
+"module": "libduel_eng",
+"ranges": [
+"08862E24-08863284"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08863284.c",
+"functions_defined": 12,
+"module": "libduel_eng",
+"ranges": [
+"08863284-08864044"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_08864044.c",
+"functions_defined": 8,
+"module": "libduel_eng",
+"ranges": [
+"08864044-08864DF0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_cond.c",
+"functions_defined": 78,
+"module": "libduel_eng",
+"ranges": [
+"0881E0A0-08820618"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_cond0.c",
+"functions_defined": 25,
+"module": "libduel_eng",
+"ranges": [
+"0881D0D8-0881E0A0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_cond1.c",
+"functions_defined": 18,
+"module": "libduel_eng",
+"ranges": [
+"0881C118-0881D0D8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_cond2.c",
+"functions_defined": 63,
+"module": "libduel_eng",
+"ranges": [
+"08819F94-0881C118"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_cond3.c",
+"functions_defined": 11,
+"module": "libduel_eng",
+"ranges": [
+"0880FDF4-08810370"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_cond4.c",
+"functions_defined": 39,
+"module": "libduel_eng",
+"ranges": [
+"08810370-08811BDC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_cond5.c",
+"functions_defined": 32,
+"module": "libduel_eng",
+"ranges": [
+"088137BC-08814EC8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_cond6.c",
+"functions_defined": 12,
+"module": "libduel_eng",
+"ranges": [
+"08814EC8-08815E90"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/ai_util.c",
+"functions_defined": 27,
+"module": "libduel_eng",
+"ranges": [
+"08809B50-0880B448"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/attack.c",
+"functions_defined": 3,
+"module": "libduel_eng",
+"ranges": [
+"088EBF44-088EC5D8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/attack_check.c",
+"functions_defined": 1,
+"module": "libduel_eng",
+"ranges": [
+"088EC5D8-088ED2E0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/attack_target.c",
+"functions_defined": 2,
+"module": "libduel_eng",
+"ranges": [
+"088ED2E0-088EDE6C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/battle_088D1DF4.c",
+"functions_defined": 5,
+"module": "libduel_eng",
+"ranges": [
+"088D1DF4-088D28F8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/battle_calc.c",
+"functions_defined": 1,
+"module": "libduel_eng",
+"ranges": [
+"088482F8-0884ACD0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/card_desc.c",
+"functions_defined": 25,
+"module": "libduel_eng",
+"ranges": [
+"0884E228-0884F038"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/card_find.c",
+"functions_defined": 19,
+"module": "libduel_eng",
+"ranges": [
+"088E5F84-088E6998"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/card_place.c",
+"functions_defined": 14,
+"module": "libduel_eng",
+"ranges": [
+"088E5800-088E5F84"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/chain_prompt.c",
+"functions_defined": 3,
+"module": "libduel_eng",
+"ranges": [
+"088B08B8-088B153C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/chain_resolve.c",
+"functions_defined": 1,
+"module": "libduel_eng",
+"ranges": [
+"08850F44-08853340"
+]
+},
+{
+"asm_marks": 1,
+"file": "src/libduel_eng/control.c",
+"functions_defined": 4,
+"module": "libduel_eng",
+"ranges": [
+"088EE93C-088EF170"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/deck_setup.c",
+"functions_defined": 7,
+"module": "libduel_eng",
+"ranges": [
+"088E7518-088E80CC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/direct_attack.c",
+"functions_defined": 4,
+"module": "libduel_eng",
+"ranges": [
+"088EDE6C-088EE93C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_api.c",
+"functions_defined": 73,
+"module": "libduel_eng",
+"ranges": [
+"088FE638-088FF0DC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_checks.c",
+"functions_defined": 17,
+"module": "libduel_eng",
+"ranges": [
+"088C2F80-088C4448"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_cmds.c",
+"functions_defined": 15,
+"module": "libduel_eng",
+"ranges": [
+"088C77D4-088C7F18"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_counters.c",
+"functions_defined": 8,
+"module": "libduel_eng",
+"ranges": [
+"088CC178-088CC8EC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_dialog.c",
+"functions_defined": 19,
+"module": "libduel_eng",
+"ranges": [
+"0884ACD0-0884B094"
+]
+},
+{
+"asm_marks": 1,
+"file": "src/libduel_eng/duel_draws.c",
+"functions_defined": 19,
+"module": "libduel_eng",
+"ranges": [
+"088C4864-088C77D4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_end.c",
+"functions_defined": 19,
+"module": "libduel_eng",
+"ranges": [
+"0884D050-0884E228"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_event.c",
+"functions_defined": 32,
+"module": "libduel_eng",
+"ranges": [
+"088324F0-08832B54"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_finish.c",
+"functions_defined": 5,
+"module": "libduel_eng",
+"ranges": [
+"08900C94-08901BA0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_hand.c",
+"functions_defined": 9,
+"module": "libduel_eng",
+"ranges": [
+"088CA4E8-088CAF24"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_lp.c",
+"functions_defined": 9,
+"module": "libduel_eng",
+"ranges": [
+"088C4448-088C4864"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_moves.c",
+"functions_defined": 16,
+"module": "libduel_eng",
+"ranges": [
+"088CB400-088CC178"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_net.c",
+"functions_defined": 11,
+"module": "libduel_eng",
+"ranges": [
+"088FE160-088FE638"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_pick.c",
+"functions_defined": 22,
+"module": "libduel_eng",
+"ranges": [
+"0884C718-0884D050"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_reqs.c",
+"functions_defined": 17,
+"module": "libduel_eng",
+"ranges": [
+"088C87A8-088C936C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_reqs2.c",
+"functions_defined": 12,
+"module": "libduel_eng",
+"ranges": [
+"088C936C-088CA4E8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_result.c",
+"functions_defined": 7,
+"module": "libduel_eng",
+"ranges": [
+"088FF3FC-08900C94"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_start.c",
+"functions_defined": 11,
+"module": "libduel_eng",
+"ranges": [
+"0884B094-0884C718"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/duel_text.c",
+"functions_defined": 7,
+"module": "libduel_eng",
+"ranges": [
+"088FF0DC-088FF3FC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effect_list.c",
+"functions_defined": 26,
+"module": "libduel_eng",
+"ranges": [
+"088E1FE0-088E2964"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effect_live.c",
+"functions_defined": 11,
+"module": "libduel_eng",
+"ranges": [
+"088E2964-088E5800"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effect_mod.c",
+"functions_defined": 11,
+"module": "libduel_eng",
+"ranges": [
+"088DFFC0-088E0890"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effect_scan.c",
+"functions_defined": 26,
+"module": "libduel_eng",
+"ranges": [
+"088E0890-088E1FE0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_08865F2C.c",
+"functions_defined": 29,
+"module": "libduel_eng",
+"ranges": [
+"08865F2C-08867F54"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_08867F54.c",
+"functions_defined": 15,
+"module": "libduel_eng",
+"ranges": [
+"08867F54-08869190"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_08869190.c",
+"functions_defined": 12,
+"module": "libduel_eng",
+"ranges": [
+"08869190-0886AAB4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_0886AAB4.c",
+"functions_defined": 12,
+"module": "libduel_eng",
+"ranges": [
+"0886AAB4-0886CB44"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088966D8.c",
+"functions_defined": 24,
+"module": "libduel_eng",
+"ranges": [
+"088966D8-08898B10"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_08898B10.c",
+"functions_defined": 25,
+"module": "libduel_eng",
+"ranges": [
+"08898B10-0889A75C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_0889A75C.c",
+"functions_defined": 23,
+"module": "libduel_eng",
+"ranges": [
+"0889A75C-0889C150"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_0889C150.c",
+"functions_defined": 10,
+"module": "libduel_eng",
+"ranges": [
+"0889C150-0889CD38"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_0889CD38.c",
+"functions_defined": 64,
+"module": "libduel_eng",
+"ranges": [
+"0889CD38-088A1904"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088A1904.c",
+"functions_defined": 26,
+"module": "libduel_eng",
+"ranges": [
+"088A1904-088A3430"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088A3430.c",
+"functions_defined": 19,
+"module": "libduel_eng",
+"ranges": [
+"088A3430-088A49F8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088A49F8.c",
+"functions_defined": 26,
+"module": "libduel_eng",
+"ranges": [
+"088A49F8-088A6464"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088A6464.c",
+"functions_defined": 2,
+"module": "libduel_eng",
+"ranges": [
+"088A6464-088A67D8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088A67D8.c",
+"functions_defined": 14,
+"module": "libduel_eng",
+"ranges": [
+"088A67D8-088A8B94"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088A8B94.c",
+"functions_defined": 84,
+"module": "libduel_eng",
+"ranges": [
+"088A8B94-088AF390"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088AF390.c",
+"functions_defined": 11,
+"module": "libduel_eng",
+"ranges": [
+"088AF390-088AFD5C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088AFD5C.c",
+"functions_defined": 6,
+"module": "libduel_eng",
+"ranges": [
+"088AFD5C-088B08B8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088B153C.c",
+"functions_defined": 5,
+"module": "libduel_eng",
+"ranges": [
+"088B153C-088B1EAC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088B1EAC.c",
+"functions_defined": 7,
+"module": "libduel_eng",
+"ranges": [
+"088B1EAC-088B2D0C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088B2D0C.c",
+"functions_defined": 4,
+"module": "libduel_eng",
+"ranges": [
+"088B2D0C-088B3360"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088B3360.c",
+"functions_defined": 21,
+"module": "libduel_eng",
+"ranges": [
+"088B3360-088B4560"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088B4560.c",
+"functions_defined": 63,
+"module": "libduel_eng",
+"ranges": [
+"088B4560-088B7D94"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088B7D94.c",
+"functions_defined": 36,
+"module": "libduel_eng",
+"ranges": [
+"088B7D94-088B9CC8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088B9CC8.c",
+"functions_defined": 30,
+"module": "libduel_eng",
+"ranges": [
+"088B9CC8-088BB8C0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088BB8C0.c",
+"functions_defined": 18,
+"module": "libduel_eng",
+"ranges": [
+"088BB8C0-088BC9E0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088BC9E0.c",
+"functions_defined": 53,
+"module": "libduel_eng",
+"ranges": [
+"088BC9E0-088C004C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088C004C.c",
+"functions_defined": 12,
+"module": "libduel_eng",
+"ranges": [
+"088C004C-088C134C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_088C134C.c",
+"functions_defined": 21,
+"module": "libduel_eng",
+"ranges": [
+"088C134C-088C2F80"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_a.c",
+"functions_defined": 11,
+"module": "libduel_eng",
+"ranges": [
+"088F7EB4-088F85D4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_b.c",
+"functions_defined": 5,
+"module": "libduel_eng",
+"ranges": [
+"088F85D4-088F9024"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_c.c",
+"functions_defined": 3,
+"module": "libduel_eng",
+"ranges": [
+"088F9024-088F9668"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_d.c",
+"functions_defined": 6,
+"module": "libduel_eng",
+"ranges": [
+"088F9668-088F9C00"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_e.c",
+"functions_defined": 3,
+"module": "libduel_eng",
+"ranges": [
+"088F9C00-088FA288"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_f.c",
+"functions_defined": 5,
+"module": "libduel_eng",
+"ranges": [
+"088FA288-088FA920"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_g.c",
+"functions_defined": 4,
+"module": "libduel_eng",
+"ranges": [
+"088FA920-088FAEFC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_h.c",
+"functions_defined": 5,
+"module": "libduel_eng",
+"ranges": [
+"088FAEFC-088FB5E4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_i.c",
+"functions_defined": 5,
+"module": "libduel_eng",
+"ranges": [
+"088FB5E4-088FBAC8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_j.c",
+"functions_defined": 7,
+"module": "libduel_eng",
+"ranges": [
+"088FBAC8-088FC114"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_k.c",
+"functions_defined": 10,
+"module": "libduel_eng",
+"ranges": [
+"088FC114-088FCA90"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_l.c",
+"functions_defined": 6,
+"module": "libduel_eng",
+"ranges": [
+"088FCA90-088FD2DC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_m.c",
+"functions_defined": 3,
+"module": "libduel_eng",
+"ranges": [
+"088FD2DC-088FD690"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_n.c",
+"functions_defined": 7,
+"module": "libduel_eng",
+"ranges": [
+"088FD690-088FDE68"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_o.c",
+"functions_defined": 2,
+"module": "libduel_eng",
+"ranges": [
+"088FDE68-088FE160"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_p.c",
+"functions_defined": 28,
+"module": "libduel_eng",
+"ranges": [
+"0887DB24-0888146C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_q.c",
+"functions_defined": 29,
+"module": "libduel_eng",
+"ranges": [
+"08864DF0-08865F2C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_r.c",
+"functions_defined": 28,
+"module": "libduel_eng",
+"ranges": [
+"0888146C-08883114"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_s.c",
+"functions_defined": 12,
+"module": "libduel_eng",
+"ranges": [
+"08883114-08884118"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_t.c",
+"functions_defined": 13,
+"module": "libduel_eng",
+"ranges": [
+"08884118-08884F18"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_u.c",
+"functions_defined": 9,
+"module": "libduel_eng",
+"ranges": [
+"08884F18-08885B70"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_v.c",
+"functions_defined": 11,
+"module": "libduel_eng",
+"ranges": [
+"08885B70-08886984"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_w.c",
+"functions_defined": 18,
+"module": "libduel_eng",
+"ranges": [
+"08886984-08887618"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_x.c",
+"functions_defined": 20,
+"module": "libduel_eng",
+"ranges": [
+"08887618-08889BE4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_y.c",
+"functions_defined": 22,
+"module": "libduel_eng",
+"ranges": [
+"08889BE4-0888B904"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_z.c",
+"functions_defined": 10,
+"module": "libduel_eng",
+"ranges": [
+"0888B904-0888C1A8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_za.c",
+"functions_defined": 23,
+"module": "libduel_eng",
+"ranges": [
+"0888C1A8-0888E5D4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_zb.c",
+"functions_defined": 10,
+"module": "libduel_eng",
+"ranges": [
+"0888E5D4-0888F420"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_zc.c",
+"functions_defined": 5,
+"module": "libduel_eng",
+"ranges": [
+"0888F420-08890094"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_zd.c",
+"functions_defined": 6,
+"module": "libduel_eng",
+"ranges": [
+"08890094-08890820"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_ze.c",
+"functions_defined": 14,
+"module": "libduel_eng",
+"ranges": [
+"08890820-088917D4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_zf.c",
+"functions_defined": 10,
+"module": "libduel_eng",
+"ranges": [
+"088917D4-08892554"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_zg.c",
+"functions_defined": 27,
+"module": "libduel_eng",
+"ranges": [
+"08892554-08894158"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_zh.c",
+"functions_defined": 29,
+"module": "libduel_eng",
+"ranges": [
+"08894158-08895C8C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/effects_zi.c",
+"functions_defined": 8,
+"module": "libduel_eng",
+"ranges": [
+"08895C8C-088966D8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/field_active.c",
+"functions_defined": 10,
+"module": "libduel_eng",
+"ranges": [
+"088E80CC-088E8CF4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/field_bonus.c",
+"functions_defined": 3,
+"module": "libduel_eng",
+"ranges": [
+"088F1E5C-088F2D70"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/field_count.c",
+"functions_defined": 20,
+"module": "libduel_eng",
+"ranges": [
+"088E94E4-088EA23C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/field_find.c",
+"functions_defined": 10,
+"module": "libduel_eng",
+"ranges": [
+"088E8CF4-088E94E4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/field_props.c",
+"functions_defined": 7,
+"module": "libduel_eng",
+"ranges": [
+"088F6380-088F71D8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/field_st.c",
+"functions_defined": 17,
+"module": "libduel_eng",
+"ranges": [
+"088EAC0C-088EB710"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/field_stats.c",
+"functions_defined": 1,
+"module": "libduel_eng",
+"ranges": [
+"088F2D70-088F5D54"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/field_watch.c",
+"functions_defined": 2,
+"module": "libduel_eng",
+"ranges": [
+"088C7F18-088C87A8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/grave.c",
+"functions_defined": 22,
+"module": "libduel_eng",
+"ranges": [
+"088EFEE4-088F1190"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/hand.c",
+"functions_defined": 15,
+"module": "libduel_eng",
+"ranges": [
+"088F1190-088F1E5C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/hand_add.c",
+"functions_defined": 3,
+"module": "libduel_eng",
+"ranges": [
+"088CAF24-088CB400"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/immunity.c",
+"functions_defined": 5,
+"module": "libduel_eng",
+"ranges": [
+"088EF170-088EF5EC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/leave_field.c",
+"functions_defined": 7,
+"module": "libduel_eng",
+"ranges": [
+"088CC8EC-088D13CC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/msg.c",
+"functions_defined": 4,
+"module": "libduel_eng",
+"ranges": [
+"088F71D8-088F7EB4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/piles.c",
+"functions_defined": 17,
+"module": "libduel_eng",
+"ranges": [
+"088E6998-088E7518"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/protect.c",
+"functions_defined": 4,
+"module": "libduel_eng",
+"ranges": [
+"088EB710-088EBF44"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/req_088D28F8.c",
+"functions_defined": 38,
+"module": "libduel_eng",
+"ranges": [
+"088D28F8-088D6DE8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/req_effect.c",
+"functions_defined": 16,
+"module": "libduel_eng",
+"ranges": [
+"088D6DE8-088DA5EC"
+]
+},
+{
+"asm_marks": 1,
+"file": "src/libduel_eng/req_step.c",
+"functions_defined": 58,
+"module": "libduel_eng",
+"ranges": [
+"088DA5EC-088DEB2C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/rules_check.c",
+"functions_defined": 23,
+"module": "libduel_eng",
+"ranges": [
+"088DEB2C-088DFFC0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/stat_reason.c",
+"functions_defined": 6,
+"module": "libduel_eng",
+"ranges": [
+"088F5D54-088F6380"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_eng/tribute.c",
+"functions_defined": 9,
+"module": "libduel_eng",
+"ranges": [
+"088EA23C-088EAC0C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_mgr/dmgr_event.c",
+"functions_defined": 31,
+"module": "libduel_mgr",
+"ranges": [
+"08805FF8-08808A20"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_mgr/dmgr_janken.c",
+"functions_defined": 26,
+"module": "libduel_mgr",
+"ranges": [
+"08808A20-0880C8E8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_mgr/dmgr_main.c",
+"functions_defined": 23,
+"module": "libduel_mgr",
+"ranges": [
+"08804000-08805FF8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_mgr/dmgr_partner.c",
+"functions_defined": 38,
+"module": "libduel_mgr",
+"ranges": [
+"0880C8E8-0880F9C0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduel_mgr/dmgr_result.c",
+"functions_defined": 40,
+"module": "libduel_mgr",
+"ranges": [
+"0880F9C0-08815888"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduelrecord/drec_build.c",
+"functions_defined": 4,
+"module": "libduelrecord",
+"ranges": [
+"088060A4-08806A2C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduelrecord/drec_draw.c",
+"functions_defined": 10,
+"module": "libduelrecord",
+"ranges": [
+"08804690-088060A4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libduelrecord/drec_main.c",
+"functions_defined": 13,
+"module": "libduelrecord",
+"ranges": [
+"08804000-08804690"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_amb.c",
+"functions_defined": 3,
+"module": "libfield",
+"ranges": [
+"0882A918-0882ABD4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_bag.c",
+"functions_defined": 28,
+"module": "libfield",
+"ranges": [
+"0881CE68-0881EDC8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_bg.c",
+"functions_defined": 13,
+"module": "libfield",
+"ranges": [
+"08806FC4-08807844"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_bgdraw.c",
+"functions_defined": 20,
+"module": "libfield",
+"ranges": [
+"08808214-08809C40"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_bmap.c",
+"functions_defined": 31,
+"module": "libfield",
+"ranges": [
+"08818FFC-0881BA90"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_bustup.c",
+"functions_defined": 23,
+"module": "libfield",
+"ranges": [
+"088044D8-08805220"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_cal.c",
+"functions_defined": 11,
+"module": "libfield",
+"ranges": [
+"0881EDC8-0881FFEC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_cam.c",
+"functions_defined": 18,
+"module": "libfield",
+"ranges": [
+"08818724-08818FFC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_choice.c",
+"functions_defined": 8,
+"module": "libfield",
+"ranges": [
+"0882A3A8-0882A918"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_chr.c",
+"functions_defined": 16,
+"module": "libfield",
+"ranges": [
+"08805220-08805DF4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_chrdraw.c",
+"functions_defined": 12,
+"module": "libfield",
+"ranges": [
+"08805DF4-08806FC4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_clock.c",
+"functions_defined": 4,
+"module": "libfield",
+"ranges": [
+"08827C44-08827FE4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_date.c",
+"functions_defined": 10,
+"module": "libfield",
+"ranges": [
+"088274B4-08827C44"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_digits.c",
+"functions_defined": 7,
+"module": "libfield",
+"ranges": [
+"08814D94-08815FD8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_dlg.c",
+"functions_defined": 5,
+"module": "libfield",
+"ranges": [
+"0882B7C8-0882BE80"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_egg.c",
+"functions_defined": 14,
+"module": "libfield",
+"ranges": [
+"088290BC-08829F5C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_face.c",
+"functions_defined": 7,
+"module": "libfield",
+"ranges": [
+"0882ABD4-0882B238"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_fx.c",
+"functions_defined": 10,
+"module": "libfield",
+"ranges": [
+"08826BB0-088274B4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_get.c",
+"functions_defined": 15,
+"module": "libfield",
+"ranges": [
+"08825F7C-08826BB0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_hour.c",
+"functions_defined": 17,
+"module": "libfield",
+"ranges": [
+"08827FE4-088290BC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_hud.c",
+"functions_defined": 24,
+"module": "libfield",
+"ranges": [
+"08811BE0-08812FBC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_hud2.c",
+"functions_defined": 6,
+"module": "libfield",
+"ranges": [
+"08812FBC-08813308"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_hud3.c",
+"functions_defined": 22,
+"module": "libfield",
+"ranges": [
+"08813308-08814D94"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_item.c",
+"functions_defined": 21,
+"module": "libfield",
+"ranges": [
+"0880F228-0880FBB4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_main.c",
+"functions_defined": 10,
+"module": "libfield",
+"ranges": [
+"08804000-088044D8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_map.c",
+"functions_defined": 8,
+"module": "libfield",
+"ranges": [
+"08807844-08808214"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_mark.c",
+"functions_defined": 3,
+"module": "libfield",
+"ranges": [
+"0882B238-0882B7C8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_money.c",
+"functions_defined": 18,
+"module": "libfield",
+"ranges": [
+"08817AA4-08818724"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_msg.c",
+"functions_defined": 27,
+"module": "libfield",
+"ranges": [
+"08815FD8-08817218"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_npc.c",
+"functions_defined": 23,
+"module": "libfield",
+"ranges": [
+"08809C40-0880AC74"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_partner.c",
+"functions_defined": 11,
+"module": "libfield",
+"ranges": [
+"0881BA90-0881C240"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_pdamenu.c",
+"functions_defined": 22,
+"module": "libfield",
+"ranges": [
+"08824028-08825F7C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_pdapage.c",
+"functions_defined": 13,
+"module": "libfield",
+"ranges": [
+"0881FFEC-08822898"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_pdaparts.c",
+"functions_defined": 10,
+"module": "libfield",
+"ranges": [
+"08822898-08824028"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_pict.c",
+"functions_defined": 9,
+"module": "libfield",
+"ranges": [
+"08829F5C-0882A3A8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_player.c",
+"functions_defined": 19,
+"module": "libfield",
+"ranges": [
+"0880AC74-0880BB98"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_pool.c",
+"functions_defined": 16,
+"module": "libfield",
+"ranges": [
+"0880C1C4-0880CA9C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_req.c",
+"functions_defined": 20,
+"module": "libfield",
+"ranges": [
+"0880CA9C-0880D4F4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_res.c",
+"functions_defined": 13,
+"module": "libfield",
+"ranges": [
+"0880BB98-0880C1C4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_scene.c",
+"functions_defined": 24,
+"module": "libfield",
+"ranges": [
+"08810814-08811BE0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_shadow.c",
+"functions_defined": 15,
+"module": "libfield",
+"ranges": [
+"0881C240-0881CE68"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_sys.c",
+"functions_defined": 27,
+"module": "libfield",
+"ranges": [
+"0880FBB4-08810814"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_tab.c",
+"functions_defined": 5,
+"module": "libfield",
+"ranges": [
+"0880D4F4-0880F228"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libfield/f_talk.c",
+"functions_defined": 14,
+"module": "libfield",
+"ranges": [
+"08817218-08817AA4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libhtml_view/html_net.c",
+"functions_defined": 9,
+"module": "libhtml_view",
+"ranges": [
+"08804000-0880439C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libhtml_view/html_url.c",
+"functions_defined": 1,
+"module": "libhtml_view",
+"ranges": [
+"08804414-088044B8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libhtml_view/html_viewer.c",
+"functions_defined": 4,
+"module": "libhtml_view",
+"ranges": [
+"08804508-088047F4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libhtml_view/lang_remap.c",
+"functions_defined": 1,
+"module": "libhtml_view",
+"ranges": [
+"0880439C-08804414"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libhtml_view/save_path.c",
+"functions_defined": 1,
+"module": "libhtml_view",
+"ranges": [
+"088044B8-08804508"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/liblabo/labo_menu.c",
+"functions_defined": 6,
+"module": "liblabo",
+"ranges": [
+"08804000-08804AD0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/liblabo/voicetest.c",
+"functions_defined": 6,
+"module": "liblabo",
+"ranges": [
+"08804AD0-088054F8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/liblimitlist/ll_draw.c",
+"functions_defined": 14,
+"module": "liblimitlist",
+"ranges": [
+"08804128-08805948"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/liblimitlist/ll_list.c",
+"functions_defined": 13,
+"module": "liblimitlist",
+"ranges": [
+"0880740C-08808934"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/liblimitlist/ll_main.c",
+"functions_defined": 4,
+"module": "liblimitlist",
+"ranges": [
+"088060C4-08806490"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/liblimitlist/ll_menu.c",
+"functions_defined": 9,
+"module": "liblimitlist",
+"ranges": [
+"08808934-08809538"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/liblimitlist/ll_res.c",
+"functions_defined": 9,
+"module": "liblimitlist",
+"ranges": [
+"08805A00-088060C4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/liblimitlist/ll_screen.c",
+"functions_defined": 8,
+"module": "liblimitlist",
+"ranges": [
+"08806490-0880740C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/liblimitlist/ll_scroll.c",
+"functions_defined": 2,
+"module": "liblimitlist",
+"ranges": [
+"08805948-08805A00"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/liblimitlist/ll_util.c",
+"functions_defined": 3,
+"module": "liblimitlist",
+"ranges": [
+"08804000-08804128"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libpassword/draw.c",
+"functions_defined": 8,
+"module": "libpassword",
+"ranges": [
+"08804844-0880597C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libpassword/keypad.c",
+"functions_defined": 6,
+"module": "libpassword",
+"ranges": [
+"08807460-088078D0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libpassword/password_main.c",
+"functions_defined": 11,
+"module": "libpassword",
+"ranges": [
+"08804000-08804844"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libpassword/states.c",
+"functions_defined": 8,
+"module": "libpassword",
+"ranges": [
+"0880597C-08807460"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/librecipe_viewer/rv_draw.c",
+"functions_defined": 11,
+"module": "librecipe_viewer",
+"ranges": [
+"08804918-08805874"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/librecipe_viewer/rv_list.c",
+"functions_defined": 12,
+"module": "librecipe_viewer",
+"ranges": [
+"08807A44-08809274"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/librecipe_viewer/rv_main.c",
+"functions_defined": 4,
+"module": "librecipe_viewer",
+"ranges": [
+"0880A248-0880A99C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/librecipe_viewer/rv_menu.c",
+"functions_defined": 13,
+"module": "librecipe_viewer",
+"ranges": [
+"08809274-0880A248"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/librecipe_viewer/rv_res.c",
+"functions_defined": 9,
+"module": "librecipe_viewer",
+"ranges": [
+"08804000-08804778"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/librecipe_viewer/rv_screen.c",
+"functions_defined": 16,
+"module": "librecipe_viewer",
+"ranges": [
+"08805874-08807A44"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/librecipe_viewer/rv_util.c",
+"functions_defined": 4,
+"module": "librecipe_viewer",
+"ranges": [
+"08804778-08804918"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_action.c",
+"functions_defined": 22,
+"module": "libselect_card",
+"ranges": [
+"0880E64C-0880FFCC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_draw.c",
+"functions_defined": 8,
+"module": "libselect_card",
+"ranges": [
+"08807630-08808040"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_filter.c",
+"functions_defined": 13,
+"module": "libselect_card",
+"ranges": [
+"08810BF4-088119C8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_fmenu.c",
+"functions_defined": 15,
+"module": "libselect_card",
+"ranges": [
+"088121D0-08813CF4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_info.c",
+"functions_defined": 12,
+"module": "libselect_card",
+"ranges": [
+"0880D54C-0880E64C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_input.c",
+"functions_defined": 18,
+"module": "libselect_card",
+"ranges": [
+"0880AD2C-0880C940"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_lists.c",
+"functions_defined": 16,
+"module": "libselect_card",
+"ranges": [
+"088099CC-0880AD2C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_main.c",
+"functions_defined": 18,
+"module": "libselect_card",
+"ranges": [
+"08804000-08804D0C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_match.c",
+"functions_defined": 7,
+"module": "libselect_card",
+"ranges": [
+"088119C8-088121D0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_move.c",
+"functions_defined": 14,
+"module": "libselect_card",
+"ranges": [
+"08815168-08816DD4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_panes.c",
+"functions_defined": 9,
+"module": "libselect_card",
+"ranges": [
+"08808040-088099CC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_parts.c",
+"functions_defined": 24,
+"module": "libselect_card",
+"ranges": [
+"08804D0C-08807630"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_sort.c",
+"functions_defined": 9,
+"module": "libselect_card",
+"ranges": [
+"0880FFCC-08810BF4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_state.c",
+"functions_defined": 11,
+"module": "libselect_card",
+"ranges": [
+"0880C940-0880D54C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libselect_card/sc_word.c",
+"functions_defined": 11,
+"module": "libselect_card",
+"ranges": [
+"08813CF4-08815168"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_anim.c",
+"functions_defined": 6,
+"module": "libshop",
+"ranges": [
+"08812C60-08813808"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_clerk.c",
+"functions_defined": 13,
+"module": "libshop",
+"ranges": [
+"08807CAC-08808B44"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_detail.c",
+"functions_defined": 9,
+"module": "libshop",
+"ranges": [
+"08813808-08813FF4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_dialog.c",
+"functions_defined": 3,
+"module": "libshop",
+"ranges": [
+"08814BE8-08814F58"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_gfx.c",
+"functions_defined": 8,
+"module": "libshop",
+"ranges": [
+"088052F8-08805AB4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_glow.c",
+"functions_defined": 18,
+"module": "libshop",
+"ranges": [
+"08814F58-08817DD4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_list.c",
+"functions_defined": 13,
+"module": "libshop",
+"ranges": [
+"0880D298-0880EF74"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_lsort.c",
+"functions_defined": 5,
+"module": "libshop",
+"ranges": [
+"08817DD4-08818554"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_main.c",
+"functions_defined": 28,
+"module": "libshop",
+"ranges": [
+"08804000-088052F8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_msgwin.c",
+"functions_defined": 20,
+"module": "libshop",
+"ranges": [
+"08808B44-08809D2C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_open.c",
+"functions_defined": 12,
+"module": "libshop",
+"ranges": [
+"088117B8-08812C60"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_packs.c",
+"functions_defined": 14,
+"module": "libshop",
+"ranges": [
+"0880A960-0880C238"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_parts.c",
+"functions_defined": 26,
+"module": "libshop",
+"ranges": [
+"0880EF74-088117B8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_points.c",
+"functions_defined": 16,
+"module": "libshop",
+"ranges": [
+"08809D2C-0880A960"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_shelf.c",
+"functions_defined": 12,
+"module": "libshop",
+"ranges": [
+"0880C238-0880D298"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_sort.c",
+"functions_defined": 9,
+"module": "libshop",
+"ranges": [
+"08813FF4-08814BE8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libshop/shop_state.c",
+"functions_defined": 11,
+"module": "libshop",
+"ranges": [
+"08805AB4-08807CAC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_bu.c",
+"functions_defined": 4,
+"module": "libstory",
+"ranges": [
+"088177C4-08817930"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_cal.c",
+"functions_defined": 56,
+"module": "libstory",
+"ranges": [
+"0880B3E4-0880C728"
+]
+},
+{
+"asm_marks": 1,
+"file": "src/libstory/s_chr.c",
+"functions_defined": 105,
+"module": "libstory",
+"ranges": [
+"08804270-088062FC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_duel.c",
+"functions_defined": 31,
+"module": "libstory",
+"ranges": [
+"08815B54-088165F8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_ending.c",
+"functions_defined": 13,
+"module": "libstory",
+"ranges": [
+"08810520-08810AE4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_ev.c",
+"functions_defined": 31,
+"module": "libstory",
+"ranges": [
+"08816890-088171F4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_evlist.c",
+"functions_defined": 9,
+"module": "libstory",
+"ranges": [
+"088138AC-08813C84"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_fldset.c",
+"functions_defined": 11,
+"module": "libstory",
+"ranges": [
+"0880DE58-0880EC38"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_free.c",
+"functions_defined": 18,
+"module": "libstory",
+"ranges": [
+"088165F8-08816890"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_idmap.c",
+"functions_defined": 16,
+"module": "libstory",
+"ranges": [
+"08810D24-08812728"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_mail.c",
+"functions_defined": 13,
+"module": "libstory",
+"ranges": [
+"088132FC-088138AC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_main.c",
+"functions_defined": 7,
+"module": "libstory",
+"ranges": [
+"08804000-08804270"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_mod.c",
+"functions_defined": 8,
+"module": "libstory",
+"ranges": [
+"08817500-088177C4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_mode.c",
+"functions_defined": 10,
+"module": "libstory",
+"ranges": [
+"0880EC38-0880FBE4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_modtab.c",
+"functions_defined": 27,
+"module": "libstory",
+"ranges": [
+"0880FBE4-08810520"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_morning.c",
+"functions_defined": 18,
+"module": "libstory",
+"ranges": [
+"088171F4-08817500"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_msg.c",
+"functions_defined": 12,
+"module": "libstory",
+"ranges": [
+"08812728-088132FC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_pickup.c",
+"functions_defined": 10,
+"module": "libstory",
+"ranges": [
+"088156A4-08815B54"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_player.c",
+"functions_defined": 51,
+"module": "libstory",
+"ranges": [
+"088062FC-08806A18"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_res.c",
+"functions_defined": 7,
+"module": "libstory",
+"ranges": [
+"0880C728-0880C9E4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_snd.c",
+"functions_defined": 16,
+"module": "libstory",
+"ranges": [
+"08817930-08817E64"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_story.c",
+"functions_defined": 12,
+"module": "libstory",
+"ranges": [
+"0880C9E4-0880DE58"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_sv.c",
+"functions_defined": 23,
+"module": "libstory",
+"ranges": [
+"08810AE4-08810D24"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_talk.c",
+"functions_defined": 23,
+"module": "libstory",
+"ranges": [
+"08813C84-088156A4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_vm.c",
+"functions_defined": 12,
+"module": "libstory",
+"ranges": [
+"08806A18-088075F4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_vmcond.c",
+"functions_defined": 44,
+"module": "libstory",
+"ranges": [
+"088075F4-08808E68"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libstory/s_vmops.c",
+"functions_defined": 89,
+"module": "libstory",
+"ranges": [
+"08808E68-0880B3E4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_cfg.c",
+"functions_defined": 8,
+"module": "libtitle",
+"ranges": [
+"0880C998-0880D454"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_cfgdraw.c",
+"functions_defined": 8,
+"module": "libtitle",
+"ranges": [
+"0880D454-0880EB20"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_chr.c",
+"functions_defined": 5,
+"module": "libtitle",
+"ranges": [
+"0882647C-08826B8C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_deckpick.c",
+"functions_defined": 13,
+"module": "libtitle",
+"ranges": [
+"08824DA8-0882647C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_duel.c",
+"functions_defined": 39,
+"module": "libtitle",
+"ranges": [
+"08821D3C-08824DA8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_ext.c",
+"functions_defined": 8,
+"module": "libtitle",
+"ranges": [
+"08813088-08813AC4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_fdadhoc.c",
+"functions_defined": 10,
+"module": "libtitle",
+"ranges": [
+"088195B4-0881BA64"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_fddraw.c",
+"functions_defined": 10,
+"module": "libtitle",
+"ranges": [
+"0881E0CC-0881F02C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_fdduelist.c",
+"functions_defined": 6,
+"module": "libtitle",
+"ranges": [
+"08818A88-088195B4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_fdlobby.c",
+"functions_defined": 32,
+"module": "libtitle",
+"ranges": [
+"0881BA64-0881E0CC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_fdnet.c",
+"functions_defined": 8,
+"module": "libtitle",
+"ranges": [
+"0881494C-088162CC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_fdvscpu.c",
+"functions_defined": 24,
+"module": "libtitle",
+"ranges": [
+"088162CC-08818A88"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_freeduel.c",
+"functions_defined": 8,
+"module": "libtitle",
+"ranges": [
+"08813AC4-0881494C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_gfx.c",
+"functions_defined": 33,
+"module": "libtitle",
+"ranges": [
+"08807C98-08808D48"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_lang.c",
+"functions_defined": 6,
+"module": "libtitle",
+"ranges": [
+"0880EB20-0880F438"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_main.c",
+"functions_defined": 6,
+"module": "libtitle",
+"ranges": [
+"08804000-08804348"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_menu.c",
+"functions_defined": 16,
+"module": "libtitle",
+"ranges": [
+"08804348-088056EC"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_msg.c",
+"functions_defined": 12,
+"module": "libtitle",
+"ranges": [
+"0880C0F0-0880C998"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_name.c",
+"functions_defined": 14,
+"module": "libtitle",
+"ranges": [
+"0880F900-088106D8"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_osk.c",
+"functions_defined": 2,
+"module": "libtitle",
+"ranges": [
+"0880F438-0880F900"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_panel.c",
+"functions_defined": 27,
+"module": "libtitle",
+"ranges": [
+"088106D8-08813088"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_partner.c",
+"functions_defined": 39,
+"module": "libtitle",
+"ranges": [
+"0881F02C-08821D3C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_res.c",
+"functions_defined": 16,
+"module": "libtitle",
+"ranges": [
+"0880A41C-0880AFA0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_scene.c",
+"functions_defined": 6,
+"module": "libtitle",
+"ranges": [
+"08809DC4-0880A41C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_screen.c",
+"functions_defined": 7,
+"module": "libtitle",
+"ranges": [
+"0880AFA0-0880B7D0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_screen2.c",
+"functions_defined": 11,
+"module": "libtitle",
+"ranges": [
+"0880B7D0-0880C0F0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_state.c",
+"functions_defined": 13,
+"module": "libtitle",
+"ranges": [
+"088062B4-08806EF0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_sub.c",
+"functions_defined": 27,
+"module": "libtitle",
+"ranges": [
+"088056EC-088062B4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_tmenu.c",
+"functions_defined": 10,
+"module": "libtitle",
+"ranges": [
+"08808D48-08809DC4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtitle/t_update.c",
+"functions_defined": 10,
+"module": "libtitle",
+"ranges": [
+"08806EF0-08807C98"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtutorial/tut_arrow.c",
+"functions_defined": 8,
+"module": "libtutorial",
+"ranges": [
+"08807A10-08807E24"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtutorial/tut_cmd.c",
+"functions_defined": 30,
+"module": "libtutorial",
+"ranges": [
+"088046B4-08805034"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtutorial/tut_face.c",
+"functions_defined": 6,
+"module": "libtutorial",
+"ranges": [
+"0880AC6C-0880B284"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtutorial/tut_main.c",
+"functions_defined": 15,
+"module": "libtutorial",
+"ranges": [
+"08804000-088046B4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtutorial/tut_res.c",
+"functions_defined": 24,
+"module": "libtutorial",
+"ranges": [
+"08805034-088056E0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtutorial/tut_script.c",
+"functions_defined": 50,
+"module": "libtutorial",
+"ranges": [
+"08807E24-08809A5C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtutorial/tut_sprite.c",
+"functions_defined": 26,
+"module": "libtutorial",
+"ranges": [
+"08806BC0-08807A10"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtutorial/tut_text.c",
+"functions_defined": 23,
+"module": "libtutorial",
+"ranges": [
+"08809A5C-0880AC6C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtutorial/tut_window.c",
+"functions_defined": 25,
+"module": "libtutorial",
+"ranges": [
+"088056E0-08806BC0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtutoriallist/tlist_draw.c",
+"functions_defined": 10,
+"module": "libtutoriallist",
+"ranges": [
+"088042F4-08805B0C"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtutoriallist/tlist_list.c",
+"functions_defined": 2,
+"module": "libtutoriallist",
+"ranges": [
+"08805F10-088065B0"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtutoriallist/tlist_main.c",
+"functions_defined": 5,
+"module": "libtutoriallist",
+"ranges": [
+"08804000-088042F4"
+]
+},
+{
+"asm_marks": 0,
+"file": "src/libtutoriallist/tlist_res.c",
+"functions_defined": 9,
+"module": "libtutoriallist",
+"ranges": [
+"08805B0C-08805F10"
+]
+}
+]

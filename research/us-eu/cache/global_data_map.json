@@ -1,0 +1,222 @@
+{
+"delta_us_minus_eu_module_offset": 14704,
+"anchor": "DuelPlayer table",
+"entries": [
+{
+"eu_name": "kFieldCardSlots",
+"eu_address": "09f79d1c",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08915e8c",
+"us_symbol": "",
+"us_nearby": "duel+0x30"
+},
+{
+"eu_name": "kDuelPlayerRecords",
+"eu_address": "09f79cec",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08915e5c",
+"us_symbol": "duel",
+"us_nearby": ""
+},
+{
+"eu_name": "kCardEffectEntries",
+"eu_address": "09f7c458",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "089185c8",
+"us_symbol": "duel_effects",
+"us_nearby": ""
+},
+{
+"eu_name": "kFieldCardSuppressionMask",
+"eu_address": "09f7bc48",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08917db8",
+"us_symbol": "duel_w_08917DB8",
+"us_nearby": ""
+},
+{
+"eu_name": "kTargetOverrideEnabled",
+"eu_address": "09f7bc44",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08917db4",
+"us_symbol": "duel_w_08917DB4",
+"us_nearby": ""
+},
+{
+"eu_name": "kTargetOverridePlayerA",
+"eu_address": "09f77da0",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08913f10",
+"us_symbol": "duel_special_save",
+"us_nearby": ""
+},
+{
+"eu_name": "kTargetOverrideZoneA",
+"eu_address": "09f77dbc",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08913f2c",
+"us_symbol": "duel_atk_zone",
+"us_nearby": ""
+},
+{
+"eu_name": "kTargetOverrideCardA",
+"eu_address": "09f77e64",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08913fd4",
+"us_symbol": "",
+"us_nearby": ""
+},
+{
+"eu_name": "kTargetOverridePlayerB",
+"eu_address": "09f77da4",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08913f14",
+"us_symbol": "duel_atk_tp",
+"us_nearby": ""
+},
+{
+"eu_name": "kTargetOverrideZoneB",
+"eu_address": "09f77dc0",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08913f30",
+"us_symbol": "duel_atk_tz",
+"us_nearby": ""
+},
+{
+"eu_name": "kTargetOverrideCardB",
+"eu_address": "09f77e78",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08913fe8",
+"us_symbol": "",
+"us_nearby": ""
+},
+{
+"eu_name": "kMonsterZonePriorityOrder",
+"eu_address": "09f75c30",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08911da0",
+"us_symbol": "duel_zone_order",
+"us_nearby": ""
+},
+{
+"eu_name": "kDuelGlobal7D4C8",
+"eu_address": "09f7d4c8",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08919638",
+"us_symbol": "duel_w_08919638",
+"us_nearby": ""
+},
+{
+"eu_name": "kDuelGlobal7D4D0",
+"eu_address": "09f7d4d0",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08919640",
+"us_symbol": "duel_w_08919640",
+"us_nearby": ""
+},
+{
+"eu_name": "kDuelGlobal7D460",
+"eu_address": "09f7d460",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "089195d0",
+"us_symbol": "duel_turn_player",
+"us_nearby": ""
+},
+{
+"eu_name": "kDuelGlobal7D46C",
+"eu_address": "09f7d46c",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "089195dc",
+"us_symbol": "duel_phase",
+"us_nearby": ""
+},
+{
+"eu_name": "kDuelGlobal7D4A8",
+"eu_address": "09f7d4a8",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08919618",
+"us_symbol": "duel_w_08919618",
+"us_nearby": ""
+},
+{
+"eu_name": "kCursorCounter",
+"eu_address": "09f7e008",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "0891a178",
+"us_symbol": "duel_log_n",
+"us_nearby": ""
+},
+{
+"eu_name": "kCursorList",
+"eu_address": "09f7e00c",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "0891a17c",
+"us_symbol": "duel_log_buf",
+"us_nearby": ""
+},
+{
+"eu_name": "kDuelTurnNumber",
+"eu_address": "09f7d464",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "089195d4",
+"us_symbol": "duel_turn",
+"us_nearby": ""
+},
+{
+"eu_name": "kDuelGlobal7D478",
+"eu_address": "09f7d478",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "089195e8",
+"us_symbol": "duel_w_089195E8",
+"us_nearby": ""
+},
+{
+"eu_name": "kDuelGlobal7D47C",
+"eu_address": "09f7d47c",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "089195ec",
+"us_symbol": "duel_w_089195EC",
+"us_nearby": ""
+},
+{
+"eu_name": "kDuelGlobal77880",
+"eu_address": "09f77880",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "089139f0",
+"us_symbol": "duel_setup",
+"us_nearby": ""
+},
+{
+"eu_name": "kLocalPlayer",
+"eu_address": "09f77884",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "089139f4",
+"us_symbol": "duel_view_player",
+"us_nearby": ""
+},
+{
+"eu_name": "kPlayerControlTypes",
+"eu_address": "09f77888",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "089139f8",
+"us_symbol": "duel_player_type",
+"us_nearby": ""
+},
+{
+"eu_name": "kChainRecords",
+"eu_address": "09f781e0",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08914350",
+"us_symbol": "duel_chain",
+"us_nearby": ""
+},
+{
+"eu_name": "kCardIdList",
+"eu_address": "09f7bc58",
+"eu_file": "decomp/libduel_eng/duel_data.h",
+"us_predicted": "08917dc8",
+"us_symbol": "duel_cards",
+"us_nearby": ""
+}
+]
+}

@@ -42,6 +42,14 @@
     <a href="https://github.com/SLADJANDROO/tagforcerecomp-preview">the project fork</a>, where it is checked again and merged.
     The client <code>tfdecomp.py</code> does all of this for your agent.</p>
 
+  <h2>Help from the US version</h2>
+  <p>The US release of Tag Force has an almost complete decompilation
+    (<a href="https://github.com/thiago-cipitelli/tagforce-decomp">thiago-cipitelli/tagforce-decomp</a>, GPL-3.0). The two releases are the
+    same program with small regional changes: about 8,100 US functions match an EU function closely. The
+    <a href="https://github.com/SLADJANDROO/tagforce-decomp/tree/main/research/us-eu">US to EU research</a> lists every match, a ranked
+    to-do list and the open questions. Use it to understand a function, then write the EU swap from the EU code: US code is not copied
+    into the MIT project.</p>
+
   <h2>What counts as done</h2>
   <p>A function is <b>done</b> once its swap is merged into the source tree. The site rebuilds every few hours: it reads the
     <code>decomp/</code> folder, matches each <code>SwapReg</code> to a function start, and counts functions and bytes. Function sizes come from the
