@@ -1,100 +1,161 @@
-# Rebuilds the progress data from the source trees and the claim issues, then publishes site/ to GitHub Pages.
+# Rebuilds the progress data from the source trees, the claim issues and the open pull requests.
+#
+#  data   every change: builds api/v1/*.json and publishes it to the 'live' branch (the pages read it from there,
+#         so new claims and work show within minutes, even when GitHub Pages is slow to publish).
+#         The daily history and when each function was first seen are kept on that branch too.
+#  pages  the website itself (with a copy of the data as a fallback): on pushes to main, by hand, and every 2 hours.
+#
+# What starts it: pushes, claim issues and their comments, and the 'watch' workflow (watch.yml), which looks at the
+# decomp repos every 2 minutes and starts this one when anything changed. GitHub's own timer is only a backup:
+# it often skips runs.
 name: site
 on:
   push:
     branches: [main]
   schedule:
-    - cron: '17 */4 * * *'      # full rebuild every 4 hours
-    - cron: '*/10 * * * *'      # quick check: rebuild only if a decomp repo got new commits
+    - cron: '7,27,47 * * * *'    # data check (skipped when nothing changed)
+    - cron: '41 */2 * * *'       # republish the pages
   issues:
-    types: [opened, edited, closed, reopened]   # 'edited': a claim's 'Working on:' line changed
+    types: [opened, edited, closed, reopened, deleted, labeled, unlabeled]
+  issue_comment:
+    types: [created, edited, deleted]
   workflow_dispatch:
+    inputs:
+      pages:
+        description: 'Also republish the website pages'
+        type: boolean
+        default: true
 
 permissions:
-  contents: write      # commit data/history.json
+  contents: write      # the 'live' data branch
   pages: write
   id-token: write
   issues: read
+  pull-requests: read
+  actions: write       # start the watcher when it is not running
 
-concurrency:
-  group: site
-  cancel-in-progress: false
+env:
+  UPSTREAM: Artknighty/tagforcerecomp-preview
+  FORK: SLADJANDROO/tagforcerecomp-preview
 
 jobs:
-  # Every 10 minutes: compare the decomp repos' latest commits with the ones the live site was built from.
-  check:
+  data:
     runs-on: ubuntu-latest
-    outputs:
-      changed: ${{ steps.cmp.outputs.changed }}
+    timeout-minutes: 20
+    concurrency:
+      group: site-data
+      cancel-in-progress: false
     steps:
-      - id: cmp
+      - uses: actions/checkout@v4
+
+      - name: Get the last data (history, first-seen dates, last good claims) from the live branch
         run: |
-          now=$( (for r in Artknighty/tagforcerecomp-preview SLADJANDROO/tagforcerecomp-preview; do
-                  echo "$r $(git ls-remote https://github.com/$r.git HEAD | cut -f1)"; done
-                  git ls-remote https://github.com/SLADJANDROO/tagforcerecomp-preview.git 'refs/pull/*/head' | awk '{print $2" "$1}' | sort) )
-          live=$(curl -fsSL "https://sladjandroo.github.io/tagforce-decomp/built.txt?t=$(date +%s)" || true)
-          echo "now:"; echo "$now"; echo "live:"; echo "$live"
-          if [ "${{ github.event.schedule }}" = '*/10 * * * *' ] && [ "$now" = "$live" ]; then
-            echo "changed=no" >> "$GITHUB_OUTPUT"
+          git clone -q --depth 1 --branch live "https://github.com/${{ github.repository }}.git" "$RUNNER_TEMP/live" || mkdir -p "$RUNNER_TEMP/live"
+          for f in history.json first_seen.json github_cache.json; do
+            if [ -f "$RUNNER_TEMP/live/data/$f" ]; then cp "$RUNNER_TEMP/live/data/$f" "data/$f"; fi
+          done
+
+      - name: Anything new? (timer runs only; every other trigger always rebuilds)
+        id: cmp
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          bash tools/fingerprint.sh > fingerprint.txt
+          cat fingerprint.txt
+          if [ "${{ github.event_name }}" = schedule ] && cmp -s fingerprint.txt "$RUNNER_TEMP/live/fingerprint.txt"; then
+            echo "build=no" >> "$GITHUB_OUTPUT"; echo "Nothing changed."
           else
-            echo "changed=yes" >> "$GITHUB_OUTPUT"
+            echo "build=yes" >> "$GITHUB_OUTPUT"
           fi
 
-  build:
-    needs: check
-    if: needs.check.outputs.changed == 'yes'
+      - name: Get the decomp/ folders (upstream project and our fork) and the open pull requests
+        if: steps.cmp.outputs.build == 'yes'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          clone() {   # clone <repo> <dir> [pull number]: sparse (decomp/ only), retried
+            for i in 1 2 3; do
+              rm -rf "$2"
+              if git clone -q --depth 1 --filter=blob:none --sparse "https://github.com/$1.git" "$2" &&
+                 git -C "$2" sparse-checkout set decomp &&
+                 { [ -z "$3" ] || { git -C "$2" fetch -q --depth 1 origin "pull/$3/head" && git -C "$2" checkout -q FETCH_HEAD; }; }; then
+                return 0
+              fi
+              sleep $((i * 10))
+            done
+            return 1
+          }
+          clone "$UPSTREAM" trees/upstream
+          clone "$FORK" trees/fork
+          mkdir -p prs
+          for n in $(gh pr list --repo "$FORK" --state open --limit 100 --json number --jq '.[].number'); do
+            clone "$FORK" "prs/$n" "$n" || { echo "::warning::pull request $n not scanned"; rm -rf "prs/$n"; }
+          done
+
+      - name: Build progress data
+        if: steps.cmp.outputs.build == 'yes'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python tools/build_site.py --tree upstream=trees/upstream --tree fork=trees/fork \
+            $(for d in prs/*/; do [ -d "$d" ] && echo "--pr $(basename "$d")=$d"; done) --repo ${{ github.repository }}
+
+      - name: Publish the data to the live branch
+        if: steps.cmp.outputs.build == 'yes'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          pub="$RUNNER_TEMP/pub"; rm -rf "$pub"; mkdir -p "$pub/api" "$pub/data"
+          cp -r site/api/v1 "$pub/api/"
+          for f in history.json first_seen.json github_cache.json; do [ -f "data/$f" ] && cp "data/$f" "$pub/data/"; done
+          cp fingerprint.txt "$pub/"
+          printf 'Live data of the Tag Force Decomp site, rebuilt by the site workflow on every change. Do not edit.\n' > "$pub/README.md"
+          cd "$pub"
+          git init -q -b live
+          git add -A
+          git -c user.name=tagforce-decomp-bot -c "user.email=41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "data $(date -u +%FT%TZ)"
+          for i in 1 2 3 4; do
+            git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" live && exit 0
+            sleep $((i * 5))
+          done
+          echo "::error::could not publish the data"; exit 1
+
+      - name: Keep the watcher running
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          n=$(gh run list -R ${{ github.repository }} --workflow watch.yml --limit 20 --json status --jq '[.[] | select(.status != "completed")] | length' || echo 1)
+          if [ "$n" = 0 ]; then gh workflow run watch.yml -R ${{ github.repository }} && echo "watcher started" || true; fi
+
+  pages:
+    needs: data
+    if: ${{ !cancelled() && (github.event_name == 'push' || github.event.schedule == '41 */2 * * *' || (github.event_name == 'workflow_dispatch' && inputs.pages)) }}
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: site-pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Get the decomp/ folders (upstream project and our fork)
+      - name: Put the newest data next to the pages (a fallback; the pages read the live branch first)
         run: |
-          for spec in upstream=Artknighty/tagforcerecomp-preview fork=SLADJANDROO/tagforcerecomp-preview; do
-            name=${spec%%=*}; repo=${spec#*=}
-            git clone --depth 1 --filter=blob:none --sparse https://github.com/$repo.git trees/$name
-            git -C trees/$name sparse-checkout set decomp
-          done
-          # remember which commits this build used (the quick check compares against it)
-          (for r in Artknighty/tagforcerecomp-preview SLADJANDROO/tagforcerecomp-preview; do
-            [ $r = Artknighty/tagforcerecomp-preview ] && t=upstream || t=fork
-            echo "$r $(git -C trees/$t rev-parse HEAD)"
-          done
-          git ls-remote https://github.com/SLADJANDROO/tagforcerecomp-preview.git 'refs/pull/*/head' | awk '{print $2" "$1}' | sort) > built.txt
-      - name: Get the open pull requests of the fork (their swaps show as "in review")
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          mkdir -p prs
-          for n in $(gh pr list --repo SLADJANDROO/tagforcerecomp-preview --state open --json number --jq '.[].number'); do
-            git clone -q --depth 1 --filter=blob:none --sparse https://github.com/SLADJANDROO/tagforcerecomp-preview.git prs/$n
-            git -C prs/$n sparse-checkout set decomp
-            git -C prs/$n fetch -q --depth 1 origin pull/$n/head && git -C prs/$n checkout -q FETCH_HEAD || rm -rf prs/$n
-          done
-      - name: Build progress data
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python tools/build_site.py --tree upstream=trees/upstream --tree fork=trees/fork $(for d in prs/*/; do [ -d "$d" ] && echo "--pr $(basename $d)=$d"; done) --repo ${{ github.repository }}
+          for i in 1 2 3; do git clone -q --depth 1 --branch live "https://github.com/${{ github.repository }}.git" "$RUNNER_TEMP/live" && break; sleep 10; done
+          if [ -d "$RUNNER_TEMP/live/api/v1" ]; then rm -rf site/api/v1 && cp -r "$RUNNER_TEMP/live/api/v1" site/api/; fi
           cp tools/scan_swaps.py site/scan_swaps.py
           cp site/agents.md site/agents.txt   # same guide as plain text, for tools that will not open .md
-          cp built.txt site/built.txt
-      - name: Keep the daily history and when each function was finished
-        run: |
-          git config user.name "tagforce-decomp-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/history.json data/first_seen.json
-          git diff --cached --quiet && exit 0
-          git commit -m "history: $(date -u +%F)"
-          # another run may have pushed meanwhile: rebase and retry; never block publishing over the history file
-          for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && exit 0; sleep 5; done
-          echo "::warning::history not saved this run"
       - name: Version the page files (browsers fetch the new app.js/style.css after every update)
-        run: sed -i -E "s/(app\.js|style\.css|favicon\.png)\"/\1?v=${GITHUB_SHA::8}-${GITHUB_RUN_NUMBER}\"/" site/*.html
+        run: sed -i -E "s/(app\.js|style\.css|favicon\.png)\"/\1?v=${GITHUB_SHA::8}-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}\"/" site/*.html
       - uses: actions/configure-pages@v5
+      # one artifact name per attempt: a re-run would otherwise find two 'github-pages' artifacts and fail
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+          name: github-pages-${{ github.run_attempt }}
       - id: deploy
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

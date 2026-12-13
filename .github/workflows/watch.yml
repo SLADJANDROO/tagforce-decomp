@@ -1,0 +1,49 @@
+# Watches for new work and starts the site workflow when anything changed.
+# GitHub's own timer ('schedule') often skips runs, and changes in the decomp repos (merged pull requests, new pull
+# requests) cannot start a workflow in this repo. So one watcher job runs at a time: every 2 minutes it compares
+# tools/fingerprint.sh with the last value, starts site.yml when it differs, and after about 5.5 hours hands over to
+# a fresh watcher. The site workflow restarts the watcher if it ever stops.
+name: watch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */3 * * *'   # backup start, in case the chain broke
+
+permissions:
+  contents: read
+  actions: write      # start site.yml and the next watcher
+  issues: read
+  pull-requests: read
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - name: Watch (every 2 minutes, about 5.5 hours)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          live=$(curl -fsSL "https://raw.githubusercontent.com/${{ github.repository }}/live/fingerprint.txt" || true)
+          last=$live
+          end=$((SECONDS + 19800))
+          while [ $SECONDS -lt $end ]; do
+            now=$(bash tools/fingerprint.sh)
+            if [ -n "$now" ] && [ "$now" != "$last" ]; then
+              echo "$(date -u +%T) changed:"; diff <(echo "$last") <(echo "$now") | grep '^>' || true
+              gh workflow run site.yml -R ${{ github.repository }} -f pages=false && last=$now
+            fi
+            sleep 120
+          done
+      - name: Hand over to a fresh watcher
+        if: success() || failure()   # not when cancelled by hand: that stops the chain
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run watch.yml -R ${{ github.repository }}

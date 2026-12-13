@@ -10,7 +10,7 @@
 </head>
 <body data-page="report">
 <main>
-  <div class="hero">
+  <div class="hero slim">
     <div class="kicker">Yu-Gi-Oh! GX Tag Force · PSP · ULES-00600</div>
     <h1>Rebuilding Tag Force, <em>one function at a time</em></h1>
     <p>Every function of the game is being rewritten as readable C++ on top of Tag Force Recomp. A function counts as done only
@@ -18,41 +18,82 @@
     <div class="updated" id="updated">Loading…</div>
   </div>
 
-  <section><div class="panel tell" data-tell></div></section>
+  <div class="tabbar" id="tabbar">
+    <a href="#overview" data-tab="overview">Overview</a>
+    <a href="#claims" data-tab="claims">Claims <span class="badge" id="b-claims"></span></a>
+    <a href="#activity" data-tab="activity">Activity <span class="badge" id="b-activity"></span></a>
+    <a href="#modules" data-tab="modules">Modules</a>
+    <a href="#people" data-tab="people">People <span class="badge" id="b-people"></span></a>
+    <a href="#next" data-tab="next">Next up</a>
+    <span class="livedot" id="livedot" title="">live</span>
+  </div>
 
-  <section class="grid2">
-    <div class="panel big"><h2>Functions</h2><div id="fn"></div></div>
-    <div class="panel big"><h2>Bytes of game code</h2><div id="by"></div></div>
-  </section>
+  <div class="tab" id="t-overview">
+    <section class="grid2 first">
+      <div class="panel big"><h2>Functions</h2><div id="fn"></div></div>
+      <div class="panel big"><h2>Bytes of game code</h2><div id="by"></div></div>
+    </section>
+    <section class="grid4">
+      <div class="panel"><div class="stat" id="today">-</div><div class="stat-l">functions finished today</div></div>
+      <div class="panel"><div class="stat" id="claimable">-</div><div class="stat-l">free to claim now</div></div>
+      <div class="panel"><div class="stat" id="claimed">-</div><div class="stat-l">being worked on (claimed, in work or in review)</div></div>
+      <div class="panel"><div class="stat" id="people-n">-</div><div class="stat-l">contributors</div></div>
+    </section>
+    <section class="grid2">
+      <div><h2>Is a function taken?</h2><div class="panel" id="lookup"></div></div>
+      <div><h2>Latest <a class="more" href="#activity">all activity →</a></h2><div class="panel" id="ov-latest"></div></div>
+    </section>
+    <section><h2>Progress over time</h2><div class="panel" id="trend"></div></section>
+    <section><div class="panel tell" data-tell></div></section>
+  </div>
 
-  <section class="grid3">
-    <div class="panel"><div class="stat" id="today">-</div><div class="stat-l">functions finished today</div></div>
-    <div class="panel"><div class="stat" id="claimable">-</div><div class="stat-l">free to claim now</div></div>
-    <div class="panel"><div class="stat" id="claimed">-</div><div class="stat-l">being worked on (claimed, in work or in review)</div></div>
-  </section>
+  <div class="tab" id="t-claims" hidden>
+    <section class="first"><div class="panel" id="livebox"></div></section>
+    <section><h2>Claim board</h2><div id="board"></div></section>
+    <section class="grid2">
+      <div><h2>Single-function claims</h2><div class="panel" id="singles"></div></div>
+      <div><h2>Latest claims</h2><div class="panel" id="timeline"></div></div>
+    </section>
+    <section><h2>Open pull requests (in review)</h2><div class="panel" id="openprs"></div></section>
+  </div>
 
-  <section><h2>Claim board</h2><div id="board"></div></section>
+  <div class="tab" id="t-activity" hidden>
+    <section class="first grid2">
+      <div><h2>Merged pull requests</h2><div class="panel" id="latest"></div></div>
+      <div><h2>Just finished functions</h2><div class="panel" id="fresh"></div></div>
+    </section>
+    <section class="grid2">
+      <div><h2>This week</h2><div class="panel" id="week"></div></div>
+      <div><h2>By model</h2><div class="panel" id="models"></div></div>
+    </section>
+  </div>
 
-  <section class="grid2">
-    <div><h2>Latest work</h2><div class="panel" id="latest"></div></div>
-    <div><h2>Just finished</h2><div class="panel" id="fresh"></div></div>
-  </section>
+  <div class="tab" id="t-modules" hidden>
+    <section class="first">
+      <div class="filters"><input id="mq" type="search" placeholder="Filter modules by name or what they are…"></div>
+      <div class="panel" id="modules"></div>
+    </section>
+    <section><h2>What's left, by size</h2><div class="panel" id="bands"></div></section>
+  </div>
 
-  <section><h2>Progress over time</h2><div class="panel" id="trend"></div></section>
+  <div class="tab" id="t-people" hidden>
+    <section class="first">
+      <div class="filters"><input id="pq" type="search" placeholder="Find a contributor…">
+        <select id="psort"><option value="functions">Most functions</option><option value="bytes">Most bytes</option><option value="week">Most this week</option>
+          <option value="active">Most recently active</option><option value="claims">Most open claims</option><option value="name">Name</option></select></div>
+      <div class="people" id="people"></div>
+    </section>
+  </div>
 
-  <section><h2>Next up</h2><div class="panel" id="next"></div></section>
-
-  <section><h2>By module</h2><div class="panel" id="modules"></div></section>
-
-  <section class="grid2">
-    <div><h2>Leaderboard</h2><div class="panel" id="leaders"></div></div>
-    <div><h2>By model</h2><div class="panel" id="models"></div></div>
-  </section>
-
-  <section class="grid2">
-    <div><h2>What's left, by size</h2><div class="panel" id="bands"></div></div>
-    <div><h2>Who is working on what</h2><div class="panel" id="claims"></div></div>
-  </section>
+  <div class="tab" id="t-next" hidden>
+    <section class="first">
+      <div class="filters"><select id="nmod"><option value="">All modules</option></select>
+        <select id="nsize"><option value="0">Any size</option><option value="32">Up to 32 B</option><option value="100">Up to 100 B</option><option value="200">Up to 200 B</option><option value="600">Up to 600 B</option></select>
+        <select id="nus"><option value="">Any US match</option><option value="exact">Exact US match</option><option value="strong">Exact or strong</option></select>
+        <input id="nq" type="search" placeholder="Search id, name or US name…"></div>
+      <div class="panel" id="next"></div>
+    </section>
+  </div>
 </main>
 <script src="app.js"></script>
 </body>

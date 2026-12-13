@@ -30,11 +30,44 @@ RANGE_RE = re.compile(r'\b([A-Za-z_]\w*):(?:0x)?([0-9a-fA-F]{8})-(?:0x)?([0-9a-f
 MODULE_RE = re.compile(r'\b([A-Za-z_]\w*):\*')
 
 
-def parse_targets(text):
-    """'BOOT:08804000' (one function), 'BOOT:08804000-0880a000' (a range, both ends included) or 'BOOT:*' (a whole module)."""
-    ids = ['%s:%s' % (m.group(1), m.group(2).lower()) for m in ID_RE.finditer(text)]
-    ranges = [(m.group(1), int(m.group(2), 16), int(m.group(3), 16)) for m in RANGE_RE.finditer(text)]
-    modules = [m.group(1) for m in MODULE_RE.finditer(text)]
+# other ways people write the same function: the generated C name (libdeck_f_08f01358, libcharalist_08eeb400_f_08efca00),
+# 'libdeck 0x08f01358', 'libdeck @ 08f01358', 'libdeck/08f01358'
+GEN_RE = re.compile(r'\b([A-Za-z_]\w*?)_f_([0-9a-fA-F]{8})\b')
+LOOSE_RE = re.compile(r'\b([A-Za-z_]\w*)\s*(?:@|/|\s)\s*(?:0x)?([0-9a-fA-F]{8})\b')
+# an issue is a claim when its title says so; tfdecomp always writes 'claim: <ids>'
+CLAIM_TITLE_RE = re.compile(r'^\W*(claim|claiming|claimed|taking|take|reserv\w*|working on|wip|decomp\w*)\b', re.I)
+MODULES = {}   # lower-case module or variant/runtime name -> module name (filled in main)
+
+
+def norm_module(name):
+    return MODULES.get(name.lower()) if MODULES else name
+
+
+def parse_targets(text, loose=False):
+    """'BOOT:08804000' (one function), 'BOOT:08804000-0880a000' (a range, both ends included) or 'BOOT:*' (a whole module).
+    Module names are matched without case and through their variant names; unknown modules are dropped.
+    loose=True also reads the generated C name and 'module 0xaddress' (for issue and pull request text)."""
+    ids, ranges, modules = [], [], []
+    for m in RANGE_RE.finditer(text):
+        mod = norm_module(m.group(1))
+        if mod:
+            lo, hi = sorted((int(m.group(2), 16), int(m.group(3), 16)))
+            ranges.append((mod, lo, hi))
+    spans = [m.span() for m in RANGE_RE.finditer(text)]
+    pats = [ID_RE] + ([GEN_RE, LOOSE_RE] if loose else [])
+    for pat in pats:
+        for m in pat.finditer(text):
+            if any(a <= m.start() < b for a, b in spans):
+                continue
+            mod = norm_module(m.group(1))
+            if mod:
+                fid = '%s:%s' % (mod, m.group(2).lower())
+                if fid not in ids:
+                    ids.append(fid)
+    for m in MODULE_RE.finditer(text):
+        mod = norm_module(m.group(1))
+        if mod and mod not in modules:
+            modules.append(mod)
     return ids, ranges, modules
 
 
@@ -43,22 +76,50 @@ def matches(targets, module, addr, fid):
     return fid in ids or module in modules or any(module == m and lo <= addr <= hi for m, lo, hi in ranges)
 
 
-def github(path, token):
-    url = 'https://api.github.com' + path
+def github(path, token, tries=4):
+    """GET every page of a GitHub API list; retried on network errors, server errors and rate limits."""
+    import time
+    url = path if path.startswith('http') else 'https://api.github.com' + path
     out = []
     while url:
         req = urllib.request.Request(url, headers={'Accept': 'application/vnd.github+json', 'User-Agent': 'tagforce-decomp-site'})
         if token:
             req.add_header('Authorization', 'Bearer ' + token)
-        with urllib.request.urlopen(req, timeout=30) as r:
-            out += json.load(r)
-            m = re.search(r'<([^>]+)>;\s*rel="next"', r.headers.get('Link', ''))
-            url = m.group(1) if m else None
+        for attempt in range(tries):
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    page = json.load(r)
+                    link = r.headers.get('Link', '')
+                break
+            except Exception as e:
+                code = getattr(e, 'code', 0)
+                if attempt == tries - 1 or code in (401, 404, 410, 422):
+                    raise
+                time.sleep(3 * (attempt + 1) ** 2)
+        out += page if isinstance(page, list) else [page]
+        m = re.search(r'<([^>]+)>;\s*rel="next"', link)
+        url = m.group(1) if m else None
     return out
 
 
+def is_claim(issue):
+    """Claim issues: title starting 'claim:' (what tfdecomp writes) or similar words, or a 'claim' label."""
+    return bool(CLAIM_TITLE_RE.match(issue['title'])) or any(l['name'].lower().startswith('claim') for l in issue.get('labels', []))
+
+
+def last_line(texts, key):
+    """The newest 'Key: value' line over the issue body and its comments (later comments win)."""
+    val = ''
+    for t in texts:
+        for m in re.finditer(r'(?im)^\s*[*_>-]*\s*%s\s*[*_]*\s*:\s*(.+)$' % key, t or ''):
+            val = m.group(1).strip().strip('`*_ ')
+    return val
+
+
 def load_claims(repo, token):
-    """Every issue whose title starts with 'claim:', e.g. 'claim: libdeck:08f01358 libdeck:08f013d4'. Body may say 'Model: <name>'.
+    """Every claim issue, e.g. 'claim: libdeck:08f01358 libdeck:08f013d4', 'claim: BOOT:*' or 'claim: BOOT:08804000-0880a000'.
+    The functions are read from the title and, when the title names none, from the body. Comments count too:
+    'claim: <more ids>' adds functions, 'Now:' / 'Working on:' / 'Model:' lines update the card, 'Submitted: <pull request>' links it.
     (Titles, not labels: people outside the repo cannot set labels on their issues.)"""
     if not repo:
         return []
@@ -66,23 +127,51 @@ def load_claims(repo, token):
         issues = github('/repos/%s/issues?state=all&per_page=100' % repo, token)
     except Exception as e:  # offline or rate limited: the site still builds
         print('claims not loaded:', e, file=sys.stderr)
-        return []
+        return None
     out = []
     for i in issues:
-        if 'pull_request' in i or not re.match(r'\s*claim:', i['title'], re.I):
+        if 'pull_request' in i or not is_claim(i):
             continue
         body = i.get('body') or ''
-        targets = parse_targets(i['title'])
-        ids = targets[0]
-        model = re.search(r'(?im)^\s*model:\s*(.+)$', body)
-        working = re.search(r'(?im)^\s*working on:\s*(.+)$', body)
-        now_line = re.search(r'(?im)^\s*now:\s*(.+)$', body)
-        out.append({'number': i['number'], 'user': i['user']['login'], 'state': i['state'], 'ids': ids, 'targets': targets,
-                    'working': parse_targets(working.group(1)) if working else ([], [], []),
-                    'now': now_line.group(1).strip()[:200] if now_line else '', 'wide': bool(targets[1] or targets[2]),
+        comments = []
+        if i.get('comments') and i['state'] == 'open':
+            try:
+                comments = [c.get('body') or '' for c in github(i['comments_url'] + '?per_page=100', token)]
+            except Exception as e:
+                print('comments of #%d not loaded: %s' % (i['number'], e), file=sys.stderr)
+        title = re.sub(r'^\W*\w+\W*', '', i['title'], count=1) if CLAIM_TITLE_RE.match(i['title']) else i['title']
+        targets = parse_targets(title, loose=True)
+        if not any(targets):    # 'claim: see below' or a long list: read the body
+            body_ids = parse_targets(re.sub(r'(?im)^\s*(working on|now)\s*:.*$', '', body), loose=True)
+            targets = body_ids
+        if not any(targets):    # 'claim: libconv_machine' = the whole module
+            words = [norm_module(w) for w in re.findall(r'[A-Za-z_]\w*', title)]
+            targets = ([], [], [w for w in dict.fromkeys(words) if w])
+        for c in comments:     # 'claim: more ids' in a comment adds them
+            for m in re.finditer(r'(?im)^\s*(?:also\s+)?claim(?:ing)?\s*:\s*(.+)$', c):
+                extra = parse_targets(m.group(1), loose=True)
+                targets = tuple(t + [x for x in e if x not in t] for t, e in zip(targets, extra))
+        texts = [body] + comments
+        working, now_line, model = last_line(texts, 'working on'), last_line(texts, 'now'), last_line(texts, 'model')
+        prs = sorted({int(n) for t in comments for n in re.findall(r'tagforcerecomp-preview(?:/pull/|#)(\d+)', t)})
+        out.append({'number': i['number'], 'user': i['user']['login'], 'state': i['state'], 'ids': targets[0], 'targets': targets,
+                    'working': parse_targets(working, loose=True) if working else ([], [], []),
+                    'now': now_line[:200], 'wide': bool(targets[1] or targets[2]), 'prs': prs, 'title': i['title'][:200],
                     'updated': i['updated_at'], 'created': i['created_at'], 'url': i['html_url'],
-                    'labels': [l['name'] for l in i['labels']], 'model': model.group(1).strip()[:60] if model else ''})
+                    'labels': [l['name'] for l in i['labels']], 'model': model[:60]})
     return out
+
+
+def load_open_prs(token):
+    """Open pull requests of the fork (who, what, and which function ids their text names)."""
+    try:
+        pulls = github('/repos/%s/pulls?state=open&per_page=100' % FORK, token)
+    except Exception as e:
+        print('open pull requests not loaded:', e, file=sys.stderr)
+        return None
+    return [{'number': p['number'], 'title': p['title'], 'user': p['user']['login'], 'url': p['html_url'],
+             'created': p['created_at'], 'updated': p['updated_at'], 'draft': p.get('draft', False),
+             'branch': p['head']['ref'], 'text': '%s\n%s\n%s' % (p['title'], p.get('body') or '', p['head']['ref'])} for p in pulls]
 
 
 FORK = 'SLADJANDROO/tagforcerecomp-preview'
@@ -102,7 +191,9 @@ def load_merged_prs(token, with_files_since=None):
         r = {'number': p['number'], 'title': p['title'], 'user': p['user']['login'], 'merged_at': p['merged_at'], 'url': p['html_url']}
         if with_files_since is not None and p['merged_at'] > with_files_since:
             try:
-                r['files'] = [f['filename'] for f in github('/repos/%s/pulls/%d/files?per_page=100' % (FORK, p['number']), token)]
+                files = github('/repos/%s/pulls/%d/files?per_page=100' % (FORK, p['number']), token)
+                r['files'] = [f['filename'] for f in files]
+                r['added'] = '\n'.join(l for f in files for l in (f.get('patch') or '').split('\n') if l.startswith('+'))
             except Exception:
                 r['files'] = []
         out.append(r)
@@ -150,6 +241,15 @@ def main():
     for m in idx['modules']:
         for v in m['variants']:
             variant_of[v] = m
+            MODULES[v.lower()] = m['module']
+        MODULES[m['module'].lower()] = m['module']
+        MODULES[m['runtime_name'].lower()] = m['module']
+    base_of = {m['module']: int(m['variants'][m['runtime_name']], 16) for m in idx['modules']}
+    starts = {m['module']: {off for off, _, _ in m['functions']} for m in idx['modules']}
+    token = os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN')
+    data_dir = os.path.join(ROOT, 'data')
+    cache_path = os.path.join(data_dir, 'github_cache.json')   # last good claims and pull requests, used if GitHub fails
+    cache = json.load(open(cache_path)) if os.path.exists(cache_path) else {}
 
     # done = registered swaps in any tree (first tree listed wins the credit "source")
     done = {}
@@ -179,7 +279,31 @@ def main():
             if m and (m['module'], s['offset']) not in done:
                 review.setdefault((m['module'], s['offset']), {'pr': int(num), 'swap': s['name'], 'file': s['file']})
 
-    claims = load_claims(a.repo, os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN'))
+    claims = load_claims(a.repo, token)
+    open_prs = load_open_prs(token) if a.repo else []
+    if claims is None or open_prs is None:
+        print('::warning::GitHub did not answer; using the claims and pull requests of the last good build', file=sys.stderr)
+    claims = cache.get('claims', []) if claims is None else claims
+    open_prs = cache.get('open_prs', []) if open_prs is None else open_prs
+    for c in claims:
+        c['targets'] = tuple(c['targets'])
+        c['working'] = tuple(c['working'])
+    cache = {'claims': claims, 'open_prs': open_prs}
+    # in review also when an open pull request (or the claim it was submitted from) names the function in its text
+    pr_user = {p['number']: p['user'] for p in open_prs}
+    for r in review.values():
+        r['user'] = pr_user.get(r['pr'], '')
+    # (only for pull requests whose files could not be scanned: their text is a weaker sign. Lines that quote claim
+    # issues are skipped, since tfdecomp's submit lists every open claim of the author there)
+    scanned = {int(spec.split('=', 1)[0]) for spec in a.pr}
+    by_pr_text = {p['number']: parse_targets('\n'.join(l for l in p['text'].split('\n') if 'tagforce-decomp#' not in l and 'claim' not in l.lower()),
+                                             loose=True)[0] for p in open_prs if p['number'] not in scanned}
+    for n, ids in sorted(by_pr_text.items()):
+        for fid in ids:
+            mod, addr = fid.split(':')
+            off = int(addr, 16) - base_of[mod]
+            if off in starts[mod] and (mod, off) not in done:
+                review.setdefault((mod, off), {'pr': n, 'swap': '', 'file': '', 'user': pr_user.get(n, ''), 'named': True})
     active, credit = {}, {}
     for c in sorted(claims, key=lambda c: c['number']):
         age_h = (now - dt.datetime.fromisoformat(c['updated'].replace('Z', '+00:00'))).total_seconds() / 3600
@@ -208,7 +332,7 @@ def main():
     fs_path = os.path.join(ROOT, 'data', 'first_seen.json')
     first_seen = json.load(open(fs_path)) if os.path.exists(fs_path) else {}
     token = os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN')
-    since = (now - dt.timedelta(days=3)).strftime('%Y-%m-%dT%H:%M:%SZ')
+    since = (now - dt.timedelta(days=14)).strftime('%Y-%m-%dT%H:%M:%SZ')
     merged = load_merged_prs(token, with_files_since=since)
     fresh = [r for r in merged if r['merged_at'] > since]
     for m in idx['modules']:
@@ -219,9 +343,13 @@ def main():
             if not d or fid in first_seen:
                 continue
             f = d['file'].replace('\\', '/')
-            pr = next((r for r in fresh if f in r.get('files', [])), fresh[0] if fresh else None)
-            first_seen[fid] = {'t': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'pr': pr['number'] if pr else None,
-                               'by': pr['user'] if pr else d['source']}
+            # the pull request whose added lines register this swap (the oldest one, it brought it in);
+            # else the oldest that touched its file; else unknown (credited to the tree it came from)
+            oldest = sorted(fresh, key=lambda r: r['merged_at'])
+            pr = next((r for r in oldest if '"%s"' % d['swap'] in r.get('added', '')), None) or \
+                next((r for r in oldest if f in r.get('files', [])), None)
+            first_seen[fid] = {'t': pr['merged_at'] if pr else now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'pr': pr['number'] if pr else None,
+                               'by': pr['user'] if pr else ('upstream' if d['source'] == 'upstream' else FORK.split('/')[0])}
     if not a.no_history:
         with open(fs_path, 'w') as f:
             json.dump(first_seen, f, indent=0, sort_keys=True)
@@ -230,7 +358,7 @@ def main():
     totals = {'functions': 0, 'functions_done': 0, 'bytes': 0, 'bytes_done': 0, 'claimed': 0, 'identified': 0, 'identified_todo': 0,
               'review': 0, 'working': 0}
     bands = [{'band': b[2], 'total': 0, 'open': 0} for b in BANDS]
-    modules_out, claimable, leaders, models = [], [], {}, {}
+    modules_out, claimable, leaders, models, working_by, every = [], [], {}, {}, {}, []
     for m in idx['modules']:
         base = int(m['variants'][m['runtime_name']], 16)
         rows = []
@@ -286,6 +414,10 @@ def main():
             if status == 'todo' and fid in rank:
                 row['rank'] = rank[fid]
             rows.append(row)
+            who_row = (row.get('by') or (rv or {}).get('user') or (wk or {}).get('user') or (cl or {}).get('user') or '')
+            label = (d['swap'].split('.', 1)[-1] if d else (rv or {}).get('swap', '').split('.', 1)[-1] if rv else '') or row.get('name', '')
+            every.append([fid, size, status, label, who_row, row.get('added', ''), row.get('rank', 0),
+                          (us_ref.get(fid) or {}).get('match', ''), (us_ref.get(fid) or {}).get('name', ''), row.get('pr') or (rv or {}).get('pr') or 0])
             mt['functions'] += 1
             mt['bytes'] += size
             if d:
@@ -297,6 +429,7 @@ def main():
                 mt['review'] += 1
             if wk:
                 mt['working'] += 1
+                working_by[wk['user']] = working_by.get(wk['user'], 0) + 1
             for b, (lo, hi, _) in zip(bands, BANDS):
                 if lo <= size < hi:
                     b['total'] += 1
@@ -308,7 +441,7 @@ def main():
             json.dump({'module': m['module'], 'file': m['file'], 'area': m['area'], 'runtime_name': m['runtime_name'],
                        'base': '%08x' % base, 'functions': rows}, f, separators=(',', ':'))
         modules_out.append({'module': m['module'], 'area': m['area'], 'file': m['file'], 'runtime_name': m['runtime_name'],
-                            'base': '%08x' % base, **mt})
+                            'base': '%08x' % base, 'variants': sorted(m['variants']), **mt})
         for k, src in (('functions', 'functions'), ('functions_done', 'done'), ('bytes', 'bytes'), ('bytes_done', 'bytes_done'), ('claimed', 'claimed'),
                        ('review', 'review'), ('working', 'working')):
             totals[k] += mt[src]
@@ -343,7 +476,9 @@ def main():
                            'created': c['created'], 'updated': c['updated'],
                            'state': c['state'] if c['state'] == 'closed' else ('open' if (now - dt.datetime.fromisoformat(c['updated'].replace('Z', '+00:00'))).total_seconds() / 3600 < CLAIM_HOURS else 'expired')}
                           for c in sorted(claims, key=lambda c: c['created'], reverse=True)[:20]],
-        'open_prs': sorted({r['pr'] for r in review.values()}),
+        'open_prs': sorted({r['pr'] for r in review.values()} | {p['number'] for p in open_prs}),
+        'pull_requests': [{**{k: p[k] for k in ('number', 'title', 'user', 'url', 'created', 'updated', 'draft', 'branch')},
+                           'functions': sum(1 for r in review.values() if r['pr'] == p['number'])} for p in open_prs],
         'history': history,
     }
     # latest work: newest finished functions and merged pull requests
@@ -369,8 +504,60 @@ def main():
     for v in first_seen.values():
         if v.get('t') and v['t'] > week:
             status['week'][v['by']] = status['week'].get(v['by'], 0) + 1
+    # everyone who did anything: finished functions, open claims, open pull requests, merged pull requests
+    people = {}
+    def person(u):
+        return people.setdefault(u, {'user': u, 'functions': 0, 'bytes': 0, 'week': 0, 'claims': 0, 'claimed_functions': 0,
+                                     'working': 0, 'review': 0, 'open_prs': 0, 'merged_prs': 0, 'models': [], 'first': None, 'last': None})
+    def seen(p, t):
+        if t:
+            p['first'] = min(p['first'] or t, t)
+            p['last'] = max(p['last'] or t, t)
+    for r in status['leaderboard']:
+        person(r['user']).update(functions=r['functions'], bytes=r['bytes'])
+    for u, n in status['week'].items():
+        person(u)['week'] = n
+    for v in first_seen.values():
+        if v.get('by') and v.get('t'):
+            seen(person(v['by']), v['t'])
+    for c in claims:
+        p = person(c['user'])
+        seen(p, c['created'])
+        seen(p, c['updated'])
+        if c['model'] and c['model'] not in p['models'] and c['model'].lower() != 'unknown':
+            p['models'].append(c['model'])
+    for k, v in active.items():
+        person(v['user'])['claimed_functions'] += 1
+    for c in module_claims:
+        person(c['user'])['claims'] += 1
+    open_claim_users = {}
+    for c in claims:
+        if c['state'] == 'open':
+            open_claim_users[c['user']] = open_claim_users.get(c['user'], 0) + 1
+    for u, n in open_claim_users.items():
+        person(u)['claims'] = n
+    for p in open_prs:
+        q = person(p['user'])
+        q['open_prs'] += 1
+        seen(q, p['updated'])
+    for r in merged:
+        q = person(r['user'])
+        q['merged_prs'] += 1
+        seen(q, r['merged_at'])
+    for v in review.values():
+        if v.get('user'):
+            person(v['user'])['review'] += 1
+    for u, n in working_by.items():
+        person(u)['working'] = n
+    status['contributors'] = sorted(people.values(), key=lambda p: (-p['functions'], -(p['claimed_functions'] + p['review']), p['user'].lower()))
     with open(os.path.join(a.out, 'status.json'), 'w') as f:
         json.dump(status, f, indent=1)
+    if not a.no_history:
+        with open(cache_path, 'w') as f:
+            json.dump(cache, f, indent=0)
+    with open(os.path.join(a.out, 'all.json'), 'w') as f:   # every function in one small file, for searching the whole game
+        json.dump({'updated': status['updated'], 'fields': ['id', 'size', 'status', 'name', 'user', 'added', 'rank', 'us_match', 'us_name', 'pr'],
+                   'functions': every}, f, separators=(',', ':'))
     with open(os.path.join(a.out, 'claimable.json'), 'w') as f:
         json.dump({'updated': status['updated'], 'functions': claimable[:500]}, f, indent=0)
     print('functions %d/%d  bytes %d/%d  claimed %d  modules %d' % (

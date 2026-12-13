@@ -21,8 +21,10 @@ import subprocess
 import sys
 import urllib.request
 
-VERSION = '1.0.0'
+VERSION = '1.1.0'
 SITE = os.environ.get('TFDECOMP_SITE', 'https://sladjandroo.github.io/tagforce-decomp')
+# the newest data is published to the 'live' branch of the site repo (the website itself may lag a few minutes)
+LIVE = os.environ.get('TFDECOMP_LIVE', 'https://raw.githubusercontent.com/SLADJANDROO/tagforce-decomp/live')
 CLAIMS_REPO = os.environ.get('TFDECOMP_CLAIMS', 'SLADJANDROO/tagforce-decomp')
 TARGET_REPO = os.environ.get('TFDECOMP_TARGET', 'SLADJANDROO/tagforcerecomp-preview')
 CONFIG = os.path.join(os.path.expanduser('~'), '.tfdecomp.json')
@@ -47,12 +49,17 @@ def save_cfg(c):
 
 
 def fetch(path):
-    url = SITE.rstrip('/') + '/api/v1/' + path
-    if SITE.startswith(('http://', 'https://')):
-        req = urllib.request.Request(url, headers={'User-Agent': 'tfdecomp/' + VERSION})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return json.load(r)
-    return json.load(open(os.path.join(SITE, 'api', 'v1', path)))   # a local site folder, for testing
+    if not SITE.startswith(('http://', 'https://')):
+        return json.load(open(os.path.join(SITE, 'api', 'v1', path)))   # a local site folder, for testing
+    err = None
+    for base in ([LIVE] if LIVE else []) + [SITE]:
+        try:
+            req = urllib.request.Request(base.rstrip('/') + '/api/v1/' + path, headers={'User-Agent': 'tfdecomp/' + VERSION})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except Exception as e:   # try the next copy
+            err = e
+    raise err
 
 
 def parse_id(s):
@@ -241,8 +248,23 @@ def cmd_show(a):
 
 
 def open_claims():
-    out = gh('issue', 'list', '-R', CLAIMS_REPO, '--state', 'open', '--limit', '1000', '--json', 'number,title,author,updatedAt')
-    return [c for c in json.loads(out or '[]') if re.match(r'\s*claim:', c['title'], re.I)]
+    out = gh('issue', 'list', '-R', CLAIMS_REPO, '--state', 'open', '--limit', '1000', '--json', 'number,title,body,author,updatedAt')
+    return [c for c in json.loads(out or '[]') if re.match(r'\W*(claim|claiming|taking|reserv\w*|working on|wip)\b', c['title'], re.I)]
+
+
+def claim_covers(text, fid):
+    """Does a claim's text cover this function: its id, its generated C name, a range around it or its whole module?"""
+    mod, addr = fid.split(':')
+    a = int(addr, 16)
+    if re.search(r'(?i)\b%s\s*[:@/ ]\s*(0x)?%s\b' % (re.escape(mod), addr), text) or re.search(r'(?i)_f_%s\b' % addr, text):
+        return True
+    if re.search(r'(?i)\b%s:\*' % re.escape(mod), text):
+        return True
+    for lo, hi in re.findall(r'(?i)\b%s:(?:0x)?([0-9a-f]{8})-(?:0x)?([0-9a-f]{8})\b' % re.escape(mod), text):
+        lo, hi = sorted((int(lo, 16), int(hi, 16)))
+        if lo <= a <= hi:
+            return True
+    return False
 
 
 def cmd_claim(a):
@@ -255,9 +277,15 @@ def cmd_claim(a):
     if len(ids) > 10:
         raise Fail('claim at most 10 functions at a time')
     taken = {}
-    for c in open_claims():
+    for fid in ids:   # 1) what the site knows (claims, work in progress, open pull requests)
+        data, r = find_row(fid)
+        if r['status'] in ('claimed', 'working', 'review'):
+            who = (r.get('review') or r.get('working') or r.get('claim') or {})
+            taken[fid] = '%s%s' % ({'review': 'in an open pull request', 'working': 'being written', 'claimed': 'claimed'}[r['status']],
+                                    ' by %s' % who['user'] if who.get('user') else '')
+    for c in open_claims():   # 2) the claim issues right now, in case the site has not caught up
         for fid in ids:
-            if re.search(r'\b%s\b' % re.escape(fid), c['title']):
+            if fid not in taken and claim_covers('%s\n%s' % (c['title'], c.get('body') or ''), fid):
                 taken[fid] = '#%d by %s' % (c['number'], c['author']['login'])
     if taken:
         raise Fail('already claimed: ' + ', '.join('%s (%s)' % kv for kv in taken.items()))

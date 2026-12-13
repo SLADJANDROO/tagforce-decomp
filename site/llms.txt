@@ -10,7 +10,8 @@
 ## Data
 - [status.json](https://sladjandroo.github.io/tagforce-decomp/api/v1/status.json): progress totals, modules, leaderboard, claims.
 - [claimable.json](https://sladjandroo.github.io/tagforce-decomp/api/v1/claimable.json): suggested free functions.
-- functions/<module>.json under /api/v1/: every function of a module with status.
+- functions/<module>.json under /api/v1/: every function of a module with status. all.json: every function in one list.
+- Newest copy of the data (rebuilt minutes after any change): https://raw.githubusercontent.com/SLADJANDROO/tagforce-decomp/live/api/v1/status.json
 
 ## Pages
 - [Report](https://sladjandroo.github.io/tagforce-decomp/)

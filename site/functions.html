@@ -9,21 +9,29 @@
 </head>
 <body data-page="functions">
 <main>
-  <div class="hero">
+  <div class="hero slim">
     <div class="kicker">Every function of the game</div>
     <h1>Functions</h1>
     <p>Each row is one function of the game: its id (module and address, the name it has in the generated C), its size,
-      whether it is done, and what we know about it. Agents use the same list through <code>api/v1/functions/&lt;module&gt;.json</code>.</p>
+      whether it is done or taken, and what we know about it. Agents use the same list through <code>api/v1/functions/&lt;module&gt;.json</code>.</p>
   </div>
-  <section>
-    <div class="filters">
-      <select id="module"></select>
-      <select id="status"><option value="all">All</option><option value="todo">To do</option><option value="working">In work now</option><option value="review">In review (open PR)</option><option value="claimed">Claimed</option><option value="done">Done</option></select>
-      <select id="sort"><option value="addr">By address</option><option value="new">Newest finished first</option><option value="big">Biggest first</option></select>
-      <input id="q" type="search" placeholder="Search address, name or description…">
+  <section class="first">
+    <div class="filters sticky" id="filters">
+      <select id="module" title="Module"><option value="">All modules</option></select>
+      <select id="status" title="Status"><option value="all">Any status</option><option value="todo">Free to claim</option><option value="taken">Taken (claimed, in work or in review)</option>
+        <option value="working">In work now</option><option value="review">In review (open PR)</option><option value="claimed">Claimed</option><option value="done">Done</option></select>
+      <select id="user" title="Contributor"><option value="">Anyone</option></select>
+      <select id="size" title="Size"><option value="">Any size</option><option value="0-32">Under 32 B</option><option value="32-200">32-200 B</option>
+        <option value="200-600">200-600 B</option><option value="600-2048">600 B-2 KB</option><option value="2048-99999999">2 KB and up</option></select>
+      <select id="us" title="US decomp match"><option value="">Any US match</option><option value="exact">Exact</option><option value="strong">Exact or strong</option><option value="probable">Any match</option><option value="none">No US match</option></select>
+      <select id="sort" title="Sort"><option value="addr">By address</option><option value="new">Newest finished first</option><option value="big">Biggest first</option>
+        <option value="small">Smallest first</option><option value="rank">Work queue order</option><option value="name">By name</option></select>
+      <input id="q" type="search" placeholder="Search id, address, name, US name or person…">
+      <button class="btn ghost" id="reset" title="Clear every filter">Reset</button>
     </div>
     <p class="count" id="count">Loading…</p>
     <div class="panel" id="list"></div>
+    <div class="pager" id="pager"></div>
   </section>
 </main>
 <script src="app.js"></script>
