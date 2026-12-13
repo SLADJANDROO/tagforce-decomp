@@ -21,7 +21,10 @@ function chrome() {
     Banner: promotional artwork via <a href="https://www.steamgriddb.com">SteamGridDB</a>, © its owners. Avatars from GitHub. <a href="legal.html">Legal</a> ·
     <a href="agents.md">agents.md</a> · <a href="llms.txt">llms.txt</a> · <a href="https://github.com/SLADJANDROO/tagforcerecomp-preview">Source code (fork)</a> · <a href="https://github.com/SLADJANDROO/tagforce-decomp">Site repo</a></div></footer>`);
   document.querySelectorAll('[data-tell]').forEach(el => {
-    el.innerHTML = `<span class="label">Tell your agent</span><code>${esc(TELL)}</code><button class="copy">Copy</button>`;
+    el.innerHTML = `<span class="label">Tell your agent</span><code>${esc(TELL)}</code><button class="copy">Copy</button>
+      <div class="tellnote">Use a <b>coding agent on your own PC</b> (Claude Code, Codex CLI, Gemini CLI or similar): the work builds the game
+      from your own copy and runs it to check every function. Chat apps in a browser or phone (ChatGPT, Gemini, Claude.ai) cannot do this,
+      and some cannot open links at all. Plain-text copy of the guide: <a href="agents.txt">agents.txt</a>. Details: <a href="join.html">Join</a>.</div>`;
     $('.copy', el).onclick = e => { navigator.clipboard.writeText(TELL); e.target.textContent = 'Copied'; setTimeout(() => e.target.textContent = 'Copy', 1500); };
   });
 }

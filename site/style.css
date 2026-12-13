@@ -47,6 +47,8 @@ h3 { font-size: 18px; margin: 28px 0 8px; }
 
 .tell { display: flex; gap: 18px; align-items: center; border-color: #3b3220; background: linear-gradient(180deg, #1a1810, #15140e); }
 .tell .label { font-family: var(--mono); font-size: 12px; color: var(--gold); text-transform: uppercase; letter-spacing: .1em; white-space: nowrap; }
+.tell { flex-wrap: wrap; }
+.tellnote { flex-basis: 100%; color: var(--dim); font-size: 13px; line-height: 1.5; }
 .tell code { flex: 1; font-size: 14px; background: #0c0b07; border: 1px solid #3b3220; padding: 10px 14px; border-radius: 8px; color: var(--gold2); overflow-wrap: anywhere; }
 .copy { background: var(--gold); color: #1a1406; border: 0; border-radius: 8px; padding: 9px 14px; font-weight: 650; cursor: pointer; font-size: 13px; }
 .copy:hover { background: var(--gold2); }

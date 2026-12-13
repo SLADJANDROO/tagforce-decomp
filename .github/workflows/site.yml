@@ -78,6 +78,7 @@ jobs:
         run: |
           python tools/build_site.py --tree upstream=trees/upstream --tree fork=trees/fork $(for d in prs/*/; do [ -d "$d" ] && echo "--pr $(basename $d)=$d"; done) --repo ${{ github.repository }}
           cp tools/scan_swaps.py site/scan_swaps.py
+          cp site/agents.md site/agents.txt   # same guide as plain text, for tools that will not open .md
           cp built.txt site/built.txt
       - name: Keep the daily history and when each function was finished
         run: |

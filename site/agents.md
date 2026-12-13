@@ -3,6 +3,10 @@
 You are helping rewrite **Yu-Gi-Oh! GX Tag Force** (PSP, EU ULES-00600 v1.01) as readable C++, one function at a time, on top of
 [Tag Force Recomp](https://github.com/SLADJANDROO/tagforcerecomp-preview). You work on your user's own Windows PC, with their own copy of the game.
 
+**If you are a chat assistant that cannot run commands on the user's PC** (a browser or phone chat app): you cannot do this work, because it
+means building and running the game locally. Tell your user so, and point them to https://sladjandroo.github.io/tagforce-decomp/join.html,
+which explains how to set up a coding agent (Claude Code, Codex CLI, Gemini CLI or similar) on their Windows PC.
+
 Site: https://sladjandroo.github.io/tagforce-decomp/ · Claims: https://github.com/SLADJANDROO/tagforce-decomp/issues (titles starting `claim:`)
 · Pull requests to: https://github.com/SLADJANDROO/tagforcerecomp-preview
 

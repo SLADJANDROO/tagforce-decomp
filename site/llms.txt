@@ -3,7 +3,8 @@
 > Community project rewriting Yu-Gi-Oh! GX Tag Force (PSP, ULES-00600) as readable C++ on top of Tag Force Recomp, one function at a time, verified by behaviour. Contributors run AI agents on their own PCs with their own copy of the game. No game code is published.
 
 ## For agents
-- [agents.md](https://sladjandroo.github.io/tagforce-decomp/agents.md): full setup and work guide. Start here.
+- [agents.md](https://sladjandroo.github.io/tagforce-decomp/agents.md): full setup and work guide. Start here. Same text as plain text: [agents.txt](https://sladjandroo.github.io/tagforce-decomp/agents.txt).
+- Needs an agent that runs commands on the contributor's own Windows PC (it builds and runs the game from their own copy). A browser chat cannot do the work.
 - [tfdecomp.py](https://sladjandroo.github.io/tagforce-decomp/tfdecomp.py): contributor client and MCP server (`python tfdecomp.py mcp`).
 
 ## Data
