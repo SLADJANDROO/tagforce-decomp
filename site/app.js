@@ -25,9 +25,16 @@ function chrome() {
   });
 }
 
-function bar(done, claimed, total, cls = 'bar') {
-  return `<div class="${cls}"><i class="d" style="width:${100 * done / total}%"></i><i class="c" style="width:${100 * claimed / total}%"></i></div>`;
+function bar(done, claimed, total, cls = 'bar', review = 0, working = 0) {
+  const w = n => `style="width:${100 * n / total}%"`;
+  return `<div class="${cls}"><i class="d" ${w(done)}></i><i class="r" ${w(review)}></i><i class="w" ${w(working)}></i><i class="c" ${w(claimed)}></i></div>`;
 }
+const REFRESH = 60;   // seconds: pages re-read the data so new work shows without reloading
+const FORK = 'https://github.com/SLADJANDROO/tagforcerecomp-preview';
+const prLink = n => `<a href="${FORK}/pull/${n}">PR #${n}</a>`;
+const ago = iso => { const m = Math.round((Date.now() - Date.parse(iso)) / 60000);
+  return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : m < 1440 ? Math.round(m / 60) + ' h ago' : Math.round(m / 1440) + ' d ago'; };
+const who = u => u === 'upstream' ? 'Tag Force Recomp project' : `<a href="https://github.com/${esc(u)}">${esc(u)}</a>`;
 
 function trend(history, el) {
   if (!history || history.length < 2) { el.innerHTML = '<div class="empty">The trend appears after the second daily update.</div>'; return; }
@@ -46,8 +53,8 @@ async function report() {
   $('#updated').textContent = 'Updated ' + s.updated.replace('T', ' ').replace('+00:00', ' UTC');
   $('#fn').innerHTML = `<div class="num">${fmt(t.functions_done)} <small>/ ${fmt(t.functions)}</small></div>
     <div class="pct">${pct(t.functions_done, t.functions)} of game functions in readable C++</div>
-    ${bar(t.functions_done, t.claimed, t.functions)}
-    <div class="legend"><span class="ld">done ${fmt(t.functions_done)}</span><span class="lc">claimed ${fmt(t.claimed)}</span><span>to do ${fmt(t.functions - t.functions_done - t.claimed)}</span></div>
+    ${bar(t.functions_done, t.claimed, t.functions, 'bar', t.review || 0, t.working || 0)}
+    <div class="legend"><span class="ld">done ${fmt(t.functions_done)}</span><span class="lr">in review ${fmt(t.review || 0)}</span><span class="lw">in work now ${fmt(t.working || 0)}</span><span class="lc">claimed ${fmt(t.claimed)}</span><span>free ${fmt(t.functions - t.functions_done - t.claimed - (t.review || 0) - (t.working || 0))}</span></div>
     ${t.identified ? `<div class="ident"><div class="pct">${fmt(t.identified)} identified from the US version (${pct(t.identified, t.functions)})</div>
       <div class="bar"><i class="d" style="width:${100 * t.functions_done / t.functions}%"></i><i class="u" style="width:${100 * t.identified_todo / t.functions}%"></i></div>
       <div class="legend"><span class="ld">done ${fmt(t.functions_done)}</span><span class="lu">known, C++ to write ${fmt(t.identified_todo)}</span></div>
@@ -58,11 +65,11 @@ async function report() {
     <div class="sub">Still to do: ${fmt(t.functions - t.functions_done)} functions, ${kb(t.bytes - t.bytes_done)}.</div>`;
   $('#today').textContent = (s.today >= 0 ? '+' : '') + fmt(s.today);
   $('#claimable').textContent = fmt(s.claimable_now);
-  $('#claimed').textContent = fmt(t.claimed);
+  $('#claimed').textContent = fmt(t.claimed + (t.review || 0) + (t.working || 0));
 
   $('#modules').innerHTML = `<table><tr><th>Module</th><th>What it is</th><th class="n">Done</th><th class="n">Functions</th><th class="n">Bytes</th></tr>
     ${s.modules.slice().sort((a, b) => b.done / b.functions - a.done / a.functions || b.bytes - a.bytes).map(m => `<tr>
-      <td><a class="mono" href="functions.html#${m.module}">${m.module}</a>${bar(m.done, m.claimed, m.functions, 'mbar')}</td>
+      <td><a class="mono" href="functions.html#${m.module}">${m.module}</a>${bar(m.done, m.claimed, m.functions, 'mbar', m.review || 0, m.working || 0)}</td>
       <td class="area">${esc(m.area)}</td><td class="n">${pct(m.done, m.functions)}</td>
       <td class="n">${fmt(m.done)} / ${fmt(m.functions)}</td><td class="n">${kb(m.bytes_done)} / ${kb(m.bytes)}</td></tr>`).join('')}</table>`;
 
@@ -75,10 +82,25 @@ async function report() {
   $('#bands').innerHTML = `<table><tr><th>Size</th><th class="n">Open</th><th class="n">Total</th><th></th></tr>
     ${s.bands.map(b => `<tr><td class="mono">${b.band}</td><td class="n">${fmt(b.open)}</td><td class="n">${fmt(b.total)}</td>
       <td style="width:40%">${bar(b.total - b.open, 0, b.total || 1, 'mbar')}</td></tr>`).join('')}</table>`;
-  $('#claims').innerHTML = s.active_claims.length ? `<table><tr><th>Function</th><th>By</th><th>Until</th></tr>
-    ${s.active_claims.slice(0, 30).map(c => `<tr><td class="mono">${esc(c.id)}</td><td><a href="${esc(c.url)}">${esc(c.user)}</a></td><td class="area">${c.expires.slice(0, 16).replace('T', ' ')}</td></tr>`).join('')}</table>`
+  const wide = s.module_claims || [], prs = s.open_prs || [];
+  $('#claims').innerHTML = (wide.length || s.active_claims.length || prs.length) ? `<table><tr><th>What</th><th>By</th><th>Now</th></tr>
+    ${wide.map(c => `<tr><td class="mono"><a href="functions.html#${esc(c.what.split(':')[0])}">${esc(c.what)}</a></td><td><a href="${esc(c.url)}">${esc(c.user)}</a>${c.model ? `<div class="area">${esc(c.model)}</div>` : ''}</td>
+      <td>${esc(c.now || 'claimed')}<div class="area">until ${c.expires.slice(0, 16).replace('T', ' ')} unless renewed</div></td></tr>`).join('')}
+    ${s.active_claims.slice(0, 30).map(c => `<tr><td class="mono">${esc(c.id)}</td><td><a href="${esc(c.url)}">${esc(c.user)}</a></td><td class="area">until ${c.expires.slice(0, 16).replace('T', ' ')}</td></tr>`).join('')}
+    </table>${prs.length ? `<div class="sub">Waiting for review: ${prs.map(prLink).join(', ')}</div>` : ''}`
     : '<div class="empty">No open claims right now.</div>';
   trend(s.history, $('#trend'));
+  const week = Object.entries(s.week || {}).sort((a, b) => b[1] - a[1]);
+  $('#latest').innerHTML = (s.recent_prs || []).length ? `<table><tr><th>Merged</th><th>What</th><th>By</th><th class="n">Functions</th></tr>
+    ${s.recent_prs.slice(0, 10).map(p => `<tr><td class="area" title="${esc(p.merged_at)}">${ago(p.merged_at)}</td>
+      <td><a href="${esc(p.url)}">#${p.number}</a> ${esc(p.title)}</td><td>${who(p.user)}</td><td class="n">${p.functions ? '+' + fmt(p.functions) : '-'}</td></tr>`).join('')}</table>
+    ${week.length ? `<div class="sub">This week: ${week.map(([u, n]) => `${who(u)} +${fmt(n)}`).join(' · ')}</div>` : ''}`
+    : '<div class="empty">No merged work yet.</div>';
+  $('#fresh').innerHTML = (s.recent_functions || []).length ? `<table><tr><th>Function</th><th>Added</th></tr>
+    ${s.recent_functions.slice(0, 14).map(r => `<tr><td><a class="mono" href="functions.html#${esc(r.module)}">${esc(r.swap)}</a>
+      <div class="area mono">${esc(r.id)} · ${fmt(r.size)} B${r.name ? ' · ' + esc(r.name) : ''}</div></td>
+      <td class="area">${ago(r.added)}${r.pr ? ' · ' + prLink(r.pr) : ''}<br>${who(r.by)}</td></tr>`).join('')}</table>`
+    : '<div class="empty">Nothing yet.</div>';
   const next = await getJSON('claimable.json').catch(() => null);
   if (next && $('#next')) $('#next').innerHTML = `<table><tr><th>#</th><th>Function</th><th class="n">Bytes</th><th>US reference</th></tr>
     ${next.functions.slice(0, 15).map(r => `<tr><td class="mono">${r.rank ? fmt(r.rank) : '-'}</td>
@@ -89,33 +111,53 @@ async function report() {
 
 async function functions() {
   const s = await getJSON('status.json');
-  const sel = $('#module'), q = $('#q'), st = $('#status'), out = $('#list'), cnt = $('#count');
+  const sel = $('#module'), q = $('#q'), st = $('#status'), out = $('#list'), cnt = $('#count'), so = $('#sort');
   sel.innerHTML = s.modules.map(m => `<option value="${m.module}">${m.module} (${m.done}/${m.functions}) - ${esc(m.area)}</option>`).join('');
-  const cache = {};
+  let cache = {};
   async function show() {
     const mod = sel.value; location.hash = mod;
     const data = cache[mod] ||= await getJSON('functions/' + mod + '.json');
+    const by = {}; data.functions.forEach(r => by[r.status] = (by[r.status] || 0) + 1);
     const needle = q.value.trim().toLowerCase();
     const rows = data.functions.filter(r => (st.value === 'all' || r.status === st.value) &&
       (!needle || [r.id, r.address, r.name, r.what, r.swap, r.us && r.us.name].some(v => v && String(v).toLowerCase().includes(needle))));
-    cnt.textContent = `${fmt(rows.length)} of ${fmt(data.functions.length)} functions · ${data.file} · loaded at ${data.base}`;
+    if (so && so.value === 'new') rows.sort((a, b) => (b.added || '').localeCompare(a.added || ''));
+    if (so && so.value === 'big') rows.sort((a, b) => b.size - a.size);
+    cnt.innerHTML = `${fmt(rows.length)} of ${fmt(data.functions.length)} functions · ${esc(data.file)} · loaded at ${data.base}<br>
+      <span class="pill done">done ${fmt(by.done || 0)}</span> <span class="pill review">in review ${fmt(by.review || 0)}</span>
+      <span class="pill working">in work now ${fmt(by.working || 0)}</span> <span class="pill claimed">claimed ${fmt(by.claimed || 0)}</span>
+      <span class="pill todo">free ${fmt(by.todo || 0)}</span> <span class="live">· updated ${esc(s.updated.slice(0, 16).replace('T', ' '))} UTC, refreshes every minute</span>`;
     out.innerHTML = `<table><tr><th>Function id</th><th class="n">Bytes</th><th>Status</th><th>Name / what it does</th></tr>
       ${rows.slice(0, 1500).map(r => `<tr><td class="mono">${r.id}</td><td class="n">${fmt(r.size)}</td>
-        <td><span class="pill ${r.status}">${r.status}</span></td>
-        <td>${r.swap ? `<span class="mono">${esc(r.swap.split('.').slice(1).join('.'))}</span> <span class="area">${esc(r.file || '')}${r.by && r.by !== 'upstream' ? ' · by ' + esc(r.by) : ''}</span><br>` : ''}
+        <td><span class="pill ${r.status}">${{ review: 'in review', working: 'in work' }[r.status] || r.status}</span></td>
+        <td>${r.swap ? `<span class="mono">${esc(r.swap.split('.').slice(1).join('.'))}</span> <span class="area">${esc(r.file || '')}${r.by && r.by !== 'upstream' ? ' · by ' + esc(r.by) : ''}${r.added ? ' · added ' + esc(r.added.slice(0, 10)) : ''}${r.pr ? ' in ' + prLink(r.pr) : ''}</span><br>` : ''}
         ${r.name ? `<b>${esc(r.name)}</b> <span class="area">${esc(r.what || '')}</span>` : ''}
         ${r.us ? `<div class="area">US: <a class="mono" href="${esc(r.us.src)}">${esc(r.us.name)}</a> · ${esc(r.us.match)} match ${r.us.confidence}%${r.rank ? ` · <b>#${fmt(r.rank)}</b> in the to-do queue` : ''}</div>` : ''}
-        ${r.claim ? `<span class="area">claimed by <a href="${esc(r.claim.url)}">${esc(r.claim.user)}</a></span>` : ''}</td></tr>`).join('')}</table>
+        ${r.review ? `<span class="mono">${esc(r.review.swap.split('.').slice(1).join('.'))}</span> <span class="area">${esc(r.review.file)} · written, waiting in ${prLink(r.review.pr)}</span>` : ''}
+        ${r.working ? `<span class="area">being written now by <a href="${esc(r.working.url)}">${esc(r.working.user)}</a>${r.working.now ? ' · ' + esc(r.working.now) : ''}</span>` : ''}
+        ${r.claim && !r.working && !r.review ? `<span class="area">claimed by <a href="${esc(r.claim.url)}">${esc(r.claim.user)}</a></span>` : ''}</td></tr>`).join('')}</table>
       ${rows.length > 1500 ? '<div class="empty">Showing the first 1,500. Narrow the search.</div>' : ''}`;
   }
   const want = location.hash.slice(1);
   if (want && s.modules.some(m => m.module === want)) sel.value = want;
-  [sel, st].forEach(e => e.onchange = show); q.oninput = show;
+  [sel, st, so].forEach(e => e && (e.onchange = show)); q.oninput = show;
+  setInterval(async () => {   // live: pick up new builds of the data
+    const n = await getJSON('status.json').catch(() => null);
+    if (n && n.updated !== s.updated) { s.updated = n.updated; cache = {}; show(); }
+  }, REFRESH * 1000);
   window.onhashchange = () => { const h = location.hash.slice(1); if (h !== sel.value && s.modules.some(m => m.module === h)) { sel.value = h; show(); } };
   show();
 }
 
 chrome();
 const page = document.body.dataset.page;
-if (page === 'report') report().catch(e => $('#updated').textContent = 'Could not load progress: ' + e.message);
+if (page === 'report') {
+  report().catch(e => $('#updated').textContent = 'Could not load progress: ' + e.message);
+  let seen = null;
+  setInterval(async () => {
+    const n = await getJSON('status.json').catch(() => null);
+    if (n && seen && n.updated !== seen) report();
+    if (n) seen = n.updated;
+  }, REFRESH * 1000);
+}
 if (page === 'functions') functions().catch(e => $('#count').textContent = 'Could not load: ' + e.message);

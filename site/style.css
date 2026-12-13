@@ -92,3 +92,10 @@ footer .in { max-width: 1120px; margin: 0 auto; padding: 22px 24px; }
 .ident { margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.06); }
 .bar .u, .mbar .u { background: var(--gold); opacity: .6; }
 .legend .lu::before { background: var(--gold); opacity: .6; }
+:root { --review: #b07cff; --working: #ff9f43; }
+.bar .r, .mbar .r { background: var(--review); } .bar .w, .mbar .w { background: var(--working); }
+.legend .lr::before { background: var(--review); } .legend .lw::before { background: var(--working); }
+.pill.review { background: #2c1f47; color: var(--review); } .pill.working { background: #3a2614; color: var(--working); }
+.pill.working::before { content: '\25CF '; animation: blink 1.2s infinite; }
+@keyframes blink { 50% { opacity: .25; } }
+.live { color: var(--dim); font-size: 12px; }

@@ -63,12 +63,31 @@ class Evaluator:
     def __init__(self):
         self.consts = {}   # name -> expression text (per file scope is approximated globally per module folder)
         self.bases = {}    # name of a base constant -> value
+        self.scoped = {}   # 'namespace::name' -> expression text (when the same name exists in two namespaces)
 
     def learn(self, text):
+        spans = namespaces(text)
+
+        def ns_at(pos):
+            inner = [(a, n) for a, b, n in spans if a <= pos < b]
+            return max(inner)[1] if inner else ''
+
+        def add(name, expr, pos, keep_first=False):
+            ns = ns_at(pos)
+            if keep_first and name in self.consts:
+                return
+            self.consts[name] = expr
+            self.scoped['%s::%s' % (ns, name) if ns else name] = expr
+
         for m in re.finditer(r'constexpr\s+(?:static\s+)?(?:uint32_t|int|unsigned|u32|std::uint32_t|auto)\s+(\w+)\s*=\s*([^;]+);', text):
-            self.consts[m.group(1)] = m.group(2).strip()
+            # "constexpr uint32_t A = 1, B = 2;" declares several names
+            parts = split_args(m.group(1) + ' = ' + m.group(2))
+            for part in parts:
+                if '=' in part:
+                    n, e = part.split('=', 1)
+                    add(n.strip(), e.strip(), m.start())
         for m in re.finditer(r'(?:static\s+)?const\s+(?:uint32_t|int|unsigned)\s+(\w+)\s*=\s*([^;]+);', text):
-            self.consts.setdefault(m.group(1), m.group(2).strip())
+            add(m.group(1), m.group(2).strip(), m.start(), keep_first=True)
         # offset helpers: constexpr uint32_t off(uint32_t address) { return address - kBootBase; }
         self.helpers = getattr(self, 'helpers', {})
         for m in re.finditer(r'constexpr\s+uint32_t\s+(\w+)\s*\(\s*uint32_t\s+(\w+)\s*\)\s*\{\s*return\s+\2\s*-\s*([\w:]+)\s*;\s*\}', text):
@@ -98,10 +117,30 @@ class Evaluator:
                 for p in parts[1:]:
                     v = v + self.value(p, depth + 1) if op == '+' else v - self.value(p, depth + 1)
                 return v
+        if '::' in expr:
+            q = '::'.join(expr.split('::')[-2:])
+            if q in self.scoped:
+                return self.value(self.scoped[q], depth + 1)
         name = expr.split('::')[-1]
         if name in self.consts:
             return self.value(self.consts[name], depth + 1)
         raise ValueError(expr)
+
+
+def namespaces(text):
+    """(start, end, name) of every 'namespace X {' block, found by brace counting."""
+    out = []
+    for m in re.finditer(r'namespace\s+([\w:]+)\s*\{', text):
+        depth, i = 0, m.end() - 1
+        for i in range(m.end() - 1, len(text)):
+            if text[i] == '{':
+                depth += 1
+            elif text[i] == '}':
+                depth -= 1
+                if depth == 0:
+                    break
+        out.append((m.start(), i, m.group(1).split('::')[-1]))
+    return out
 
 
 def split_top(expr, op):

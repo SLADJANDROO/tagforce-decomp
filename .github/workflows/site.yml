@@ -7,7 +7,7 @@ on:
     - cron: '17 */4 * * *'      # full rebuild every 4 hours
     - cron: '*/10 * * * *'      # quick check: rebuild only if a decomp repo got new commits
   issues:
-    types: [opened, closed, reopened]
+    types: [opened, edited, closed, reopened]   # 'edited': a claim's 'Working on:' line changed
   workflow_dispatch:
 
 permissions:
@@ -29,8 +29,9 @@ jobs:
     steps:
       - id: cmp
         run: |
-          now=$(for r in Artknighty/tagforcerecomp-preview SLADJANDROO/tagforcerecomp-preview; do
-                  echo "$r $(git ls-remote https://github.com/$r.git HEAD | cut -f1)"; done)
+          now=$( (for r in Artknighty/tagforcerecomp-preview SLADJANDROO/tagforcerecomp-preview; do
+                  echo "$r $(git ls-remote https://github.com/$r.git HEAD | cut -f1)"; done
+                  git ls-remote https://github.com/SLADJANDROO/tagforcerecomp-preview.git 'refs/pull/*/head' | awk '{print $2" "$1}' | sort) )
           live=$(curl -fsSL "https://sladjandroo.github.io/tagforce-decomp/built.txt?t=$(date +%s)" || true)
           echo "now:"; echo "$now"; echo "live:"; echo "$live"
           if [ "${{ github.event.schedule }}" = '*/10 * * * *' ] && [ "$now" = "$live" ]; then
@@ -56,22 +57,33 @@ jobs:
             git -C trees/$name sparse-checkout set decomp
           done
           # remember which commits this build used (the quick check compares against it)
-          for r in Artknighty/tagforcerecomp-preview SLADJANDROO/tagforcerecomp-preview; do
+          (for r in Artknighty/tagforcerecomp-preview SLADJANDROO/tagforcerecomp-preview; do
             [ $r = Artknighty/tagforcerecomp-preview ] && t=upstream || t=fork
             echo "$r $(git -C trees/$t rev-parse HEAD)"
-          done > built.txt
+          done
+          git ls-remote https://github.com/SLADJANDROO/tagforcerecomp-preview.git 'refs/pull/*/head' | awk '{print $2" "$1}' | sort) > built.txt
+      - name: Get the open pull requests of the fork (their swaps show as "in review")
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p prs
+          for n in $(gh pr list --repo SLADJANDROO/tagforcerecomp-preview --state open --json number --jq '.[].number'); do
+            git clone -q --depth 1 --filter=blob:none --sparse https://github.com/SLADJANDROO/tagforcerecomp-preview.git prs/$n
+            git -C prs/$n sparse-checkout set decomp
+            git -C prs/$n fetch -q --depth 1 origin pull/$n/head && git -C prs/$n checkout -q FETCH_HEAD || rm -rf prs/$n
+          done
       - name: Build progress data
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python tools/build_site.py --tree upstream=trees/upstream --tree fork=trees/fork --repo ${{ github.repository }}
+          python tools/build_site.py --tree upstream=trees/upstream --tree fork=trees/fork $(for d in prs/*/; do [ -d "$d" ] && echo "--pr $(basename $d)=$d"; done) --repo ${{ github.repository }}
           cp tools/scan_swaps.py site/scan_swaps.py
           cp built.txt site/built.txt
-      - name: Keep the daily history
+      - name: Keep the daily history and when each function was finished
         run: |
           git config user.name "tagforce-decomp-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/history.json
+          git add data/history.json data/first_seen.json
           git diff --cached --quiet && exit 0
           git commit -m "history: $(date -u +%F)"
           # another run may have pushed meanwhile: rebase and retry; never block publishing over the history file

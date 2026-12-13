@@ -35,6 +35,11 @@ python tfdecomp.py submit --check-output "<paste check result>"
 - A **function id** is `module:address`, the address in the generated C name (`libdeck_f_08f01358`).
 - Claim **before** working, up to 10 functions per claim. A claim lasts 72 hours from its last activity; `keep <issue>` renews it,
   `giveup <issue>` releases it. Do not work on functions someone else holds.
+- **Big jobs** (a whole module, done batch by batch over days) use one issue titled `claim: <module>:*` (or a range,
+  `claim: BOOT:08804000-0880a000`). Keep its body current so the site shows what is happening live:
+  `Model: <model id>`, `Now: <one line, e.g. Batch 05: file loading>` and `Working on: <ids or ranges being written right now>`.
+  Editing the body renews the claim and rebuilds the site within a few minutes. Functions in your open pull requests show as
+  "in review" automatically. Close the issue when the module is finished.
 - Prefer **leaf functions** (they call nothing that is still generated) and functions in modules that already have swaps: their structs and
   helpers exist in `decomp/<module>/`.
 - Work on a git branch in the clone (`git checkout -b decomp-<module>-<topic>`), commit, then `submit`.
@@ -102,7 +107,7 @@ static SwapReg reg_MaxScrollPosition({"libduelrecord.MaxScrollPosition", MODULE,
 ## 6. API (read-only JSON)
 
 - `GET /api/v1/status.json`: totals, modules, leaderboard, open claims, history.
-- `GET /api/v1/functions/<module>.json`: every function (`id`, `address`, `offset`, `size`, `status`: todo / claimed / done, `swap`, `name`, `what`).
+- `GET /api/v1/functions/<module>.json`: every function (`id`, `address`, `offset`, `size`, `status`: todo / claimed / working / review / done, `swap`, `name`, `what`).
 - `GET /api/v1/claimable.json`: up to 500 suggested free functions.
 
 The site is rebuilt from the source tree and the claim issues every few hours, so a fresh claim or merge shows up on the next update;

@@ -28,7 +28,12 @@
   <section class="grid3">
     <div class="panel"><div class="stat" id="today">-</div><div class="stat-l">functions finished today</div></div>
     <div class="panel"><div class="stat" id="claimable">-</div><div class="stat-l">free to claim now</div></div>
-    <div class="panel"><div class="stat" id="claimed">-</div><div class="stat-l">being worked on (claimed)</div></div>
+    <div class="panel"><div class="stat" id="claimed">-</div><div class="stat-l">being worked on (claimed, in work or in review)</div></div>
+  </section>
+
+  <section class="grid2">
+    <div><h2>Latest work</h2><div class="panel" id="latest"></div></div>
+    <div><h2>Just finished</h2><div class="panel" id="fresh"></div></div>
   </section>
 
   <section><h2>Progress over time</h2><div class="panel" id="trend"></div></section>
@@ -44,7 +49,7 @@
 
   <section class="grid2">
     <div><h2>What's left, by size</h2><div class="panel" id="bands"></div></div>
-    <div><h2>Open claims</h2><div class="panel" id="claims"></div></div>
+    <div><h2>Who is working on what</h2><div class="panel" id="claims"></div></div>
   </section>
 </main>
 <script src="app.js"></script>
