@@ -17,7 +17,8 @@ function chrome() {
     <nav>${PAGES.map(([h, t]) => `<a href="${h}" class="${h === here ? 'on' : ''}">${t}</a>`).join('')}</nav></div></header>`);
   document.body.insertAdjacentHTML('beforeend', `<footer><div class="in">
     A fan research and preservation project. Not affiliated with, endorsed or sponsored by Konami. Yu-Gi-Oh! is a trademark of its owners.
-    No game code, assets or downloads are published here: only progress numbers and function addresses. <a href="legal.html">Legal</a> ·
+    No game code, game files or downloads are published here: only progress numbers and function addresses.
+    Banner: promotional artwork via <a href="https://www.steamgriddb.com">SteamGridDB</a>, © its owners. Avatars from GitHub. <a href="legal.html">Legal</a> ·
     <a href="agents.md">agents.md</a> · <a href="llms.txt">llms.txt</a> · <a href="https://github.com/SLADJANDROO/tagforcerecomp-preview">Source code (fork)</a> · <a href="https://github.com/SLADJANDROO/tagforce-decomp">Site repo</a></div></footer>`);
   document.querySelectorAll('[data-tell]').forEach(el => {
     el.innerHTML = `<span class="label">Tell your agent</span><code>${esc(TELL)}</code><button class="copy">Copy</button>`;
@@ -34,7 +35,10 @@ const FORK = 'https://github.com/SLADJANDROO/tagforcerecomp-preview';
 const prLink = n => `<a href="${FORK}/pull/${n}">PR #${n}</a>`;
 const ago = iso => { const m = Math.round((Date.now() - Date.parse(iso)) / 60000);
   return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : m < 1440 ? Math.round(m / 60) + ' h ago' : Math.round(m / 1440) + ' d ago'; };
-const who = u => u === 'upstream' ? 'Tag Force Recomp project' : `<a href="https://github.com/${esc(u)}">${esc(u)}</a>`;
+const UPSTREAM_OWNER = 'Artknighty';   // the Tag Force Recomp project, whose work came before this site
+const av = (u, cls = 'av') => `<img class="${cls}" src="https://github.com/${encodeURIComponent(u === 'upstream' ? UPSTREAM_OWNER : u)}.png?size=64" alt="" loading="lazy">`;
+const who = (u, cls) => u === 'upstream' ? `<a href="https://github.com/${UPSTREAM_OWNER}/tagforcerecomp-preview">${av(u, cls)}Tag Force Recomp project</a>`
+  : `<a href="https://github.com/${esc(u)}">${av(u, cls)}${esc(u)}</a>`;
 
 function trend(history, el) {
   if (!history || history.length < 2) { el.innerHTML = '<div class="empty">The trend appears after the second daily update.</div>'; return; }
@@ -74,8 +78,7 @@ async function report() {
       <td class="n">${fmt(m.done)} / ${fmt(m.functions)}</td><td class="n">${kb(m.bytes_done)} / ${kb(m.bytes)}</td></tr>`).join('')}</table>`;
 
   $('#leaders').innerHTML = s.leaderboard.length ? `<table><tr><th>#</th><th>Contributor</th><th class="n">Functions</th><th class="n">Bytes</th></tr>
-    ${s.leaderboard.map((r, i) => `<tr><td class="mono">${i + 1}</td><td>${r.user === 'upstream' ? 'Tag Force Recomp project <span class="area">(before this site)</span>' :
-      `<a href="https://github.com/${esc(r.user)}">${esc(r.user)}</a>`}</td><td class="n">${fmt(r.functions)}</td><td class="n">${kb(r.bytes)}</td></tr>`).join('')}</table>` : '<div class="empty">No one yet.</div>';
+    ${s.leaderboard.map((r, i) => `<tr><td class="mono">${i + 1}</td><td>${r.user === 'upstream' ? who('upstream', 'av big') + ' <span class="area">(before this site)</span>' : who(r.user, 'av big')}</td><td class="n">${fmt(r.functions)}</td><td class="n">${kb(r.bytes)}</td></tr>`).join('')}</table>` : '<div class="empty">No one yet.</div>';
   $('#models').innerHTML = s.models.length ? `<table><tr><th>Model</th><th class="n">Functions</th><th class="n">Share</th></tr>
     ${s.models.map(r => `<tr><td>${esc(r.model)}</td><td class="n">${fmt(r.functions)}</td><td class="n">${pct(r.functions, s.models.reduce((a, b) => a + b.functions, 0), 0)}</td></tr>`).join('')}</table>`
     : '<div class="empty">Shown once agents land claimed work (the claim says which model did it).</div>';
@@ -84,9 +87,9 @@ async function report() {
       <td style="width:40%">${bar(b.total - b.open, 0, b.total || 1, 'mbar')}</td></tr>`).join('')}</table>`;
   const wide = s.module_claims || [], prs = s.open_prs || [];
   $('#claims').innerHTML = (wide.length || s.active_claims.length || prs.length) ? `<table><tr><th>What</th><th>By</th><th>Now</th></tr>
-    ${wide.map(c => `<tr><td class="mono"><a href="functions.html#${esc(c.what.split(':')[0])}">${esc(c.what)}</a></td><td><a href="${esc(c.url)}">${esc(c.user)}</a>${c.model ? `<div class="area">${esc(c.model)}</div>` : ''}</td>
+    ${wide.map(c => `<tr><td class="mono"><a href="functions.html#${esc(c.what.split(':')[0])}">${esc(c.what)}</a></td><td>${who(c.user)} <a class="area" href="${esc(c.url)}">claim</a>${c.model ? `<div class="area">${esc(c.model)}</div>` : ''}</td>
       <td>${esc(c.now || 'claimed')}<div class="area">until ${c.expires.slice(0, 16).replace('T', ' ')} unless renewed</div></td></tr>`).join('')}
-    ${s.active_claims.slice(0, 30).map(c => `<tr><td class="mono">${esc(c.id)}</td><td><a href="${esc(c.url)}">${esc(c.user)}</a></td><td class="area">until ${c.expires.slice(0, 16).replace('T', ' ')}</td></tr>`).join('')}
+    ${s.active_claims.slice(0, 30).map(c => `<tr><td class="mono">${esc(c.id)}</td><td>${who(c.user)} <a class="area" href="${esc(c.url)}">claim</a></td><td class="area">until ${c.expires.slice(0, 16).replace('T', ' ')}</td></tr>`).join('')}
     </table>${prs.length ? `<div class="sub">Waiting for review: ${prs.map(prLink).join(', ')}</div>` : ''}`
     : '<div class="empty">No open claims right now.</div>';
   trend(s.history, $('#trend'));
@@ -130,12 +133,12 @@ async function functions() {
     out.innerHTML = `<table><tr><th>Function id</th><th class="n">Bytes</th><th>Status</th><th>Name / what it does</th></tr>
       ${rows.slice(0, 1500).map(r => `<tr><td class="mono">${r.id}</td><td class="n">${fmt(r.size)}</td>
         <td><span class="pill ${r.status}">${{ review: 'in review', working: 'in work' }[r.status] || r.status}</span></td>
-        <td>${r.swap ? `<span class="mono">${esc(r.swap.split('.').slice(1).join('.'))}</span> <span class="area">${esc(r.file || '')}${r.by && r.by !== 'upstream' ? ' · by ' + esc(r.by) : ''}${r.added ? ' · added ' + esc(r.added.slice(0, 10)) : ''}${r.pr ? ' in ' + prLink(r.pr) : ''}</span><br>` : ''}
+        <td>${r.swap ? `<span class="mono">${esc(r.swap.split('.').slice(1).join('.'))}</span> <span class="area">${esc(r.file || '')}${r.by && r.by !== 'upstream' ? ' · by ' + who(r.by) : ''}${r.added ? ' · added ' + esc(r.added.slice(0, 10)) : ''}${r.pr ? ' in ' + prLink(r.pr) : ''}</span><br>` : ''}
         ${r.name ? `<b>${esc(r.name)}</b> <span class="area">${esc(r.what || '')}</span>` : ''}
         ${r.us ? `<div class="area">US: <a class="mono" href="${esc(r.us.src)}">${esc(r.us.name)}</a> · ${esc(r.us.match)} match ${r.us.confidence}%${r.rank ? ` · <b>#${fmt(r.rank)}</b> in the to-do queue` : ''}</div>` : ''}
         ${r.review ? `<span class="mono">${esc(r.review.swap.split('.').slice(1).join('.'))}</span> <span class="area">${esc(r.review.file)} · written, waiting in ${prLink(r.review.pr)}</span>` : ''}
-        ${r.working ? `<span class="area">being written now by <a href="${esc(r.working.url)}">${esc(r.working.user)}</a>${r.working.now ? ' · ' + esc(r.working.now) : ''}</span>` : ''}
-        ${r.claim && !r.working && !r.review ? `<span class="area">claimed by <a href="${esc(r.claim.url)}">${esc(r.claim.user)}</a></span>` : ''}</td></tr>`).join('')}</table>
+        ${r.working ? `<span class="area">being written now by ${who(r.working.user)}${r.working.now ? ' · ' + esc(r.working.now) : ''}</span>` : ''}
+        ${r.claim && !r.working && !r.review ? `<span class="area">claimed by ${who(r.claim.user)}</span>` : ''}</td></tr>`).join('')}</table>
       ${rows.length > 1500 ? '<div class="empty">Showing the first 1,500. Narrow the search.</div>' : ''}`;
   }
   const want = location.hash.slice(1);
