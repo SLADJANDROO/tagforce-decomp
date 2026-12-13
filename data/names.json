@@ -1256,7 +1256,7 @@
 },
 "libduel_eng:09f6260c": {
 "name": "Get phase",
-"what": "Tells which phase the duel is in (reads the Phase spot 09f7d46c). The US version calls it duel_phase_get. Research list of all US/EU matches: Desktop\\TagForceRecomp\\research\\us-eu.",
+"what": "Tells which phase the duel is in (reads the Phase spot 09f7d46c). The US version calls it duel_phase_get. All US/EU matches: github.com/SLADJANDROO/tagforce-decomp/tree/main/research/us-eu",
 "watch_out": ""
 }
 }
