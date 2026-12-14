@@ -197,45 +197,76 @@ def scan(tree):
             if m:
                 module_macro = m.group(1)
             joined = re.sub(r'\\\n', ' ', text)
-            # macros that expand to a SwapReg: remember which parameter is the offset
+            # Function-like macros are expanded the way the compiler does it, as deep as they nest (a macro whose body
+            # calls another macro that holds the SwapReg). The #define lines are taken out of the text first.
             macros = {}
-            for mm in re.finditer(r'#define\s+(\w+)\(([^)]*)\)([^\n]*)', joined):
-                body = mm.group(3)
-                if 'SwapReg' not in body:
-                    continue
-                params = [p.strip() for p in mm.group(2).split(',')]
-                inner = body[body.index('SwapReg'):]
-                k = inner.index('({')
-                args, _ = balanced(inner, k)
-                a = split_args(args[1:-1] if args.startswith('{') else args)
-                macros[mm.group(1)] = (params, a)
-            # direct registrations
-            for mm in re.finditer(r'SwapReg\s+\w+\s*\(\s*\{', joined):
-                args, _ = balanced(joined, mm.end() - 2)
+            for mm in re.finditer(r'^[ \t]*#[ \t]*define[ \t]+(\w+)\(([^)]*)\)([^\n]*)', joined, re.M):
+                macros[mm.group(1)] = ([p.strip() for p in mm.group(2).split(',') if p.strip()], mm.group(3))
+            for mm in re.finditer(r'^[ \t]*#[ \t]*undef[ \t]+(\w+)', joined, re.M):
+                pass   # later redefinitions simply win; good enough for registration macros
+            body = re.sub(r'^[ \t]*#[^\n]*', '', joined, flags=re.M)
+            expanded = expand_macros(body, macros)
+            # registrations, written out directly or produced by the macros
+            for mm in re.finditer(r'SwapReg\s+\w+\s*\(\s*\{', expanded):
+                args, _ = balanced(expanded, mm.end() - 2)
                 if args is None:
                     continue
                 a = split_args(args.strip()[1:-1])
                 if len(a) < 3 or '##' in args or '#' in a[0]:
                     continue
+                a[0] = re.sub(r'"\s*"', '', a[0])
                 add(swaps, problems, ev, a, module_macro, path, tree)
-            # macro invocations
-            for name, (params, tmpl) in macros.items():
-                for mm in re.finditer(r'(?<![\w#])' + name + r'\s*\(', joined):
-                    line_start = joined.rfind('\n', 0, mm.start()) + 1
-                    if joined[line_start:mm.start()].lstrip().startswith('#define'):
-                        continue
-                    args, _ = balanced(joined, mm.end() - 1)
-                    actual = dict(zip(params, split_args(args)))
-                    filled = []
-                    for t in tmpl:
-                        s = t
-                        s = re.sub(r'#\s*(\w+)', lambda x: '"%s"' % actual.get(x.group(1), x.group(1)) if x.group(1) in actual else x.group(0), s)
-                        s = re.sub(r'\b(\w+)\b', lambda x: actual.get(x.group(1), x.group(1)), s)
-                        s = s.replace('" "', '').replace('""', '')
-                        filled.append(s)
-                    filled[0] = re.sub(r'"\s*"', '', filled[0])
-                    add(swaps, problems, ev, filled, module_macro, path, tree)
     return swaps, problems
+
+
+def macro_args(s):
+    """Split macro call arguments the way the C preprocessor does: only parentheses (and strings) group commas."""
+    out, depth, cur, q = [], 0, [], None
+    for ch in s:
+        if q:
+            cur.append(ch)
+            if ch == q:
+                q = None
+            continue
+        if ch in '"\'':
+            q = ch
+        elif ch == '(':
+            depth += 1
+        elif ch == ')':
+            depth -= 1
+        if ch == ',' and depth == 0:
+            out.append(''.join(cur).strip())
+            cur = []
+        else:
+            cur.append(ch)
+    out.append(''.join(cur).strip())
+    return out
+
+
+def expand_macros(text, macros, depth=0):
+    """Replace every call of a function-like macro by its body, with # (make text) and ## (glue) handled, repeatedly."""
+    if not macros or depth > 8:
+        return text
+    pat = re.compile(r'(?<![\w#])(' + '|'.join(sorted(map(re.escape, macros), key=len, reverse=True)) + r')\s*\(')
+    out, pos, changed = [], 0, False
+    while True:
+        mm = pat.search(text, pos)
+        if not mm:
+            break
+        inside, end = balanced(text, mm.end() - 1)
+        if inside is None:
+            break
+        params, body = macros[mm.group(1)]
+        actual = dict(zip(params, macro_args(inside)))
+        s = re.sub(r'(?<!#)#\s*(\w+)', lambda x: '"%s"' % actual[x.group(1)] if x.group(1) in actual else x.group(0), body)
+        s = re.sub(r'\b(\w+)\b', lambda x: actual.get(x.group(1), x.group(1)), s)
+        s = re.sub(r'\s*##\s*', '', s)
+        out.append(text[pos:mm.start()])
+        out.append(s)
+        pos, changed = end, True
+    out.append(text[pos:])
+    text = ''.join(out)
+    return expand_macros(text, macros, depth + 1) if changed else text
 
 
 def add(swaps, problems, ev, a, module_macro, path, tree):

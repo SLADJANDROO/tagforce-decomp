@@ -305,9 +305,15 @@ def main():
             if off in starts[mod] and (mod, off) not in done:
                 review.setdefault((mod, off), {'pr': n, 'swap': '', 'file': '', 'user': pr_user.get(n, ''), 'named': True})
     active, credit = {}, {}
+    done_ids = {'%s:%08x' % (mod, base_of[mod] + off) for mod, off in done}
+    # a claim is finished when every function it names is done (its issue only still needs closing)
+    finished = {c['number'] for c in claims if c['ids'] and not c['wide'] and all(fid in done_ids for fid in c['ids'])}
     for c in sorted(claims, key=lambda c: c['number']):
         age_h = (now - dt.datetime.fromisoformat(c['updated'].replace('Z', '+00:00'))).total_seconds() / 3600
         for fid in c['ids']:
+            if fid in done_ids:   # done functions are no longer "taken": they show as done
+                credit.setdefault(fid, (c['user'], c['model']))
+                continue
             if c['state'] == 'open' and age_h < CLAIM_HOURS and fid not in active:
                 active[fid] = {'user': c['user'], 'issue': c['number'], 'url': c['url'], 'since': c['created'],
                                'expires': (dt.datetime.fromisoformat(c['updated'].replace('Z', '+00:00')) + dt.timedelta(hours=CLAIM_HOURS)).isoformat()}
@@ -471,10 +477,11 @@ def main():
         'models': [{'model': k, 'functions': v} for k, v in sorted(models.items(), key=lambda kv: -kv[1])],
         'active_claims': [{'id': k, **v} for k, v in sorted(active.items())],
         'module_claims': module_claims,
+        'finished_claims': sorted(n for n in finished if any(c['number'] == n and c['state'] == 'open' for c in claims)),
         'recent_claims': [{'issue': c['number'], 'url': c['url'], 'user': c['user'], 'model': c['model'], 'now': c['now'],
                            'what': ' '.join([t + ':*' for t in c['targets'][2]] + ['%s:%08x-%08x' % r for r in c['targets'][1]] + c['targets'][0]),
                            'created': c['created'], 'updated': c['updated'],
-                           'state': c['state'] if c['state'] == 'closed' else ('open' if (now - dt.datetime.fromisoformat(c['updated'].replace('Z', '+00:00'))).total_seconds() / 3600 < CLAIM_HOURS else 'expired')}
+                           'state': c['state'] if c['state'] == 'closed' else 'finished' if c['number'] in finished else ('open' if (now - dt.datetime.fromisoformat(c['updated'].replace('Z', '+00:00'))).total_seconds() / 3600 < CLAIM_HOURS else 'expired')}
                           for c in sorted(claims, key=lambda c: c['created'], reverse=True)[:20]],
         'open_prs': sorted({r['pr'] for r in review.values()} | {p['number'] for p in open_prs}),
         'pull_requests': [{**{k: p[k] for k in ('number', 'title', 'user', 'url', 'created', 'updated', 'draft', 'branch')},
@@ -532,7 +539,7 @@ def main():
         person(c['user'])['claims'] += 1
     open_claim_users = {}
     for c in claims:
-        if c['state'] == 'open':
+        if c['state'] == 'open' and c['number'] not in finished:
             open_claim_users[c['user']] = open_claim_users.get(c['user'], 0) + 1
     for u, n in open_claim_users.items():
         person(u)['claims'] = n

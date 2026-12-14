@@ -193,3 +193,4 @@ th.sortable { cursor: pointer; user-select: none; } th.sortable:hover, th.sortab
 .panel { overflow-x: auto; }
 @media (max-width: 820px) { .hero.slim p { display: none; } .hero.slim { padding: 18px 18px 14px; } .tabbar { position: static; } .filters.sticky { position: static; }
   td, th { padding: 6px 6px; } .mono { word-break: break-all; } }
+.pill.finished { background: #173326; color: var(--done); }

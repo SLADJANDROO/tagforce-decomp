@@ -235,7 +235,8 @@ async function report(fresh) {
   trend(s.history, $('#trend'));
 
   // badges on the tabs
-  const openClaims = live.length || (s.module_claims || []).length + new Set((s.active_claims || []).map(c => c.issue)).size;
+  const finished = new Set(s.finished_claims || []);
+  const openClaims = live.filter(c => !finished.has(c.issue)).length || (s.module_claims || []).length + new Set((s.active_claims || []).map(c => c.issue)).size;
   $('#b-claims').textContent = openClaims || '';
   const recent24 = (s.recent_functions || []).filter(r => Date.now() - Date.parse(r.added) < 864e5).length;
   $('#b-activity').textContent = recent24 ? '+' + recent24 : '';
@@ -306,13 +307,14 @@ function lookup() {
 async function claimsTab(s, live) {
   // live box: what GitHub says right now, and whether the built data has caught up
   const known = new Set([...(s.recent_claims || []).map(c => c.issue), ...(s.module_claims || []).map(c => c.issue), ...(s.active_claims || []).map(c => c.issue)]);
+  const fin = new Set(s.finished_claims || []);
   const lb = $('#livebox');
   if (GH && GH.ok) {
-    lb.innerHTML = `<div class="livehead"><span class="livedot ok">live</span> <b>${fmt(live.length)} open claim${live.length === 1 ? '' : 's'}</b> and
+    lb.innerHTML = `<div class="livehead"><span class="livedot ok">live</span> <b>${fmt(live.length)} open claim${live.length === 1 ? '' : 's'}</b>${live.some(c => fin.has(c.issue)) ? ` <span class="area">(${fmt(live.filter(c => fin.has(c.issue)).length)} of them finished)</span>` : ''} and
       <b>${fmt(GH.prs.length)} open pull request${GH.prs.length === 1 ? '' : 's'}</b> on GitHub right now <span class="area">(checked ${ago(new Date(GH.t).toISOString())})</span></div>
       ${live.length ? `<table><tr><th>Claim</th><th>By</th><th>What</th><th>On this site</th></tr>${live.map(c => `<tr><td><a href="${esc(c.url)}">#${c.issue}</a></td><td>${who(c.user)}</td>
         <td class="mono">${esc(c.what || '(no function id found in the title)')}${c.now ? `<div class="area">now: ${esc(c.now)}</div>` : ''}</td>
-        <td>${known.has(c.issue) ? '<span class="pill done">listed</span>' : '<span class="pill working">new</span> <span class="area">shown as taken already; full details after the next rebuild</span>'}</td></tr>`).join('')}</table>` : ''}`;
+        <td>${fin.has(c.issue) ? '<span class="pill done">finished</span> <span class="area">all its functions are done; the issue can be closed</span>' : known.has(c.issue) ? '<span class="pill claimed">listed</span>' : '<span class="pill working">new</span> <span class="area">shown as taken already; full details after the next rebuild</span>'}</td></tr>`).join('')}</table>` : ''}`;
   } else {
     lb.innerHTML = `<div class="livehead"><span class="livedot off">built data</span> GitHub could not be read from your browser just now (it allows 60 questions an hour). The lists below are the built data from ${ago(s.updated)}.</div>`;
   }
@@ -355,6 +357,8 @@ async function board(s, live) {
         <div class="meta">${c.model ? esc(c.model) + ' · ' : ''}since ${ago(c.since)} · <a href="${esc(c.url)}">claim #${c.issue}</a> · renews by ${when(c.expires)}</div></div>
         <div class="right"><div class="mono bignum">${fmt(n('done'))} <small>/ ${fmt(rows.length)}</small></div>${pct(n('done'), total)} done</div></div>
       ${c.now ? `<div class="cnow"><b>NOW</b>${esc(c.now)}</div>` : ''}
+      ${n('working') ? `<div class="area">Being written right now: ${rows.filter(r => r.status === 'working').slice(0, 12).map(r => `<a class="mono" href="functions.html#m=${esc(r.id.split(':')[0])}&q=${esc(r.address)}">${esc(r.id.split(':')[1])}</a>`).join(' ')}${n('working') > 12 ? ` and ${fmt(n('working') - 12)} more` : ''}</div>`
+        : `<div class="area">Nothing is being written in this claim at this moment (between batches or paused). The claim's "Working on:" line lists the functions of the batch in progress.</div>`}
       ${bar(n('done'), n('claimed'), total, 'bar', n('review'), n('working'))}
       <div class="cnums"><span class="d">done ${fmt(n('done'))}</span><span class="r">in review ${fmt(n('review'))}</span><span class="w">being written ${fmt(n('working'))}</span><span class="c">still to do ${fmt(n('claimed') + n('todo'))}</span>
         <button class="btn ghost small" data-map="${id}">Show function map</button>
