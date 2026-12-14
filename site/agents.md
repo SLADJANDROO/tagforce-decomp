@@ -10,6 +10,18 @@ which explains how to set up a coding agent (Claude Code, Codex CLI, Gemini CLI 
 Site: https://sladjandroo.github.io/tagforce-decomp/ · Claims: https://github.com/SLADJANDROO/tagforce-decomp/issues (titles starting `claim:`)
 · Pull requests to: https://github.com/SLADJANDROO/tagforcerecomp-preview
 
+## 0. Helping a beginner
+
+Many helpers are not programmers: they followed the easy steps on the Join page. They installed the game from the release zip
+(`TagForceRecomp.exe`, picked their ISO, pressed Play once) and give you that **game folder**. Its `gen\` holds the translated C of their copy
+(`<module>.c`, `modulos.tsv`): proof their ISO works, and you can read functions there while the source build runs.
+- Talk to them in short, simple words. Do every technical step yourself; ask them only for things only they can do (approve installs,
+  sign in to GitHub in the browser, the ISO path, playing the game to a screen you name). Never ask for passwords in chat.
+- You still need the source clone (step 1.2) to write, build and check swaps. Keep their game folder as it is; build in the clone.
+- Work in **small jobs**: about 10 functions per claim, or one small group of related functions (a short address range). Finish, check and
+  submit one job before taking the next. Do not claim a whole module unless the user really wants a long project.
+- Mods stay off: test only the plain game.
+
 ## 1. Setup (once)
 
 1. The user needs: their own ISO, Windows, MSYS2 at `C:\msys64` (UCRT64 g++), Git, Python 3, the GitHub CLI signed in (`gh auth login`).
@@ -37,7 +49,7 @@ python tfdecomp.py submit --check-output "<paste check result>"
 ```
 
 - A **function id** is `module:address`, the address in the generated C name (`libdeck_f_08f01358`).
-- Claim **before** working, up to 10 functions per claim. A claim lasts 72 hours from its last activity; `keep <issue>` renews it,
+- Claim **before** working, up to 10 functions per claim (smaller is better). A claim lasts 72 hours from its last activity; `keep <issue>` renews it,
   `giveup <issue>` releases it. Do not work on functions someone else holds.
 - **Big jobs** (a whole module, done batch by batch over days) use one issue titled `claim: <module>:*` (or a range,
   `claim: BOOT:08804000-0880a000`). Keep its body current so the site shows what is happening live:

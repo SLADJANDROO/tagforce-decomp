@@ -194,3 +194,15 @@ th.sortable { cursor: pointer; user-select: none; } th.sortable:hover, th.sortab
 @media (max-width: 820px) { .hero.slim p { display: none; } .hero.slim { padding: 18px 18px 14px; } .tabbar { position: static; } .filters.sticky { position: static; }
   td, th { padding: 6px 6px; } .mono { word-break: break-all; } }
 .pill.finished { background: #173326; color: var(--done); }
+/* join page: the easy guide */
+ol.kid { list-style: none; counter-reset: k; padding: 0; margin: 22px 0; }
+ol.kid > li { counter-increment: k; position: relative; padding: 4px 0 18px 64px; border-left: 2px solid #2a2a35; margin-left: 22px; }
+ol.kid > li::before { content: counter(k); position: absolute; left: -23px; top: 0; width: 44px; height: 44px; border-radius: 50%;
+  background: var(--gold); color: #1a1406; font: 700 22px/44px var(--mono); text-align: center; }
+ol.kid > li:last-child { border-left-color: transparent; }
+ol.kid h3 { margin: 8px 0 6px; font-size: 20px; }
+ol.kid input.search { width: 100%; max-width: 520px; font: 15px var(--mono); }
+.panel.easy { margin: 18px 0; line-height: 1.6; } .panel.easy h3 { margin-top: 0; }
+details.tech { margin: 30px 0; } details.tech > summary { cursor: pointer; font-weight: 650; color: var(--gold); padding: 10px 0; }
+
+ol.kid input.search { background: #0c0b07; border: 1px solid #3b3220; color: var(--gold2); padding: 10px 14px; border-radius: 8px; margin-top: 6px; }
