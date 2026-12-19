@@ -1,0 +1,4005 @@
+{
+"updated": "2026-12-19T22:01:59+00:00",
+"functions": [
+{
+"id": "libduel_mgr:08efebdc",
+"size": 96,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_attr_cutin_set",
+"rank": 375
+},
+{
+"id": "libduel_mgr:08efe0a0",
+"size": 132,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_answer_time_reset",
+"rank": 477
+},
+{
+"id": "libduel_mgr:08efea38",
+"size": 108,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_net_lost",
+"rank": 478
+},
+{
+"id": "libduel_mgr:08eff020",
+"size": 116,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_cutins_off",
+"rank": 479
+},
+{
+"id": "libduel_mgr:08eff0e4",
+"size": 52,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_cutin_show",
+"rank": 480
+},
+{
+"id": "libduel_mgr:08f02430",
+"size": 116,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_partner_sync",
+"rank": 481
+},
+{
+"id": "libduel_mgr:08f02870",
+"size": 164,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_jk_file",
+"rank": 482
+},
+{
+"id": "libduel_mgr:08f049c4",
+"size": 148,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_jk_send",
+"rank": 483
+},
+{
+"id": "libduel_mgr:08f06514",
+"size": 144,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_pt_draw_ehf",
+"rank": 484
+},
+{
+"id": "libduel_mgr:08f07ab0",
+"size": 156,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_pt_gfx_setup",
+"rank": 485
+},
+{
+"id": "libduel_mgr:08f0803c",
+"size": 104,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_text_wide",
+"rank": 486
+},
+{
+"id": "libduel_mgr:08f080a4",
+"size": 104,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_text_sjis",
+"rank": 487
+},
+{
+"id": "libduel_mgr:08efca00",
+"size": 52,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "module_entry",
+"rank": 550
+},
+{
+"id": "libduel_mgr:08efd6ac",
+"size": 64,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_start_free",
+"rank": 551
+},
+{
+"id": "libduel_mgr:08efd814",
+"size": 84,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_start_lp",
+"rank": 552
+},
+{
+"id": "libduel_mgr:08efd998",
+"size": 116,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_load_draw",
+"rank": 553
+},
+{
+"id": "libduel_mgr:08efeaa4",
+"size": 20,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_event_reset",
+"rank": 554
+},
+{
+"id": "libduel_mgr:08efeab8",
+"size": 88,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_event_push",
+"rank": 555
+},
+{
+"id": "libduel_mgr:08efeb10",
+"size": 72,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_event_peek",
+"rank": 556
+},
+{
+"id": "libduel_mgr:08efeb58",
+"size": 36,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_event_update",
+"rank": 557
+},
+{
+"id": "libduel_mgr:08efefb8",
+"size": 104,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_mood_of",
+"rank": 558
+},
+{
+"id": "libduel_mgr:08f023e0",
+"size": 44,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_jk_free",
+"rank": 559
+},
+{
+"id": "libduel_mgr:08f04944",
+"size": 128,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_jk_cpu_pick",
+"rank": 560
+},
+{
+"id": "libduel_mgr:08f053ec",
+"size": 16,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_partner_free",
+"rank": 561
+},
+{
+"id": "libduel_mgr:08f06418",
+"size": 140,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_pt_anim",
+"rank": 562
+},
+{
+"id": "libduel_mgr:08f064a4",
+"size": 56,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_pt_frame",
+"rank": 563
+},
+{
+"id": "libduel_mgr:08f064dc",
+"size": 56,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_pt_set_pos",
+"rank": 564
+},
+{
+"id": "BOOT:0881a940",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_is_equal",
+"rank": 566
+},
+{
+"id": "BOOT:0881afc8",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_is_equal",
+"rank": 568
+},
+{
+"id": "BOOT:0881b730",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_is_equal",
+"rank": 570
+},
+{
+"id": "BOOT:0881c46c",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_get_transfer",
+"rank": 574
+},
+{
+"id": "BOOT:0882fc94",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "ehf_get_data_ptr",
+"rank": 585
+},
+{
+"id": "BOOT:088361d0",
+"size": 88,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_get_proj",
+"rank": 592
+},
+{
+"id": "BOOT:08836368",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_get_view_dir",
+"rank": 593
+},
+{
+"id": "BOOT:08836600",
+"size": 20,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_get34",
+"rank": 594
+},
+{
+"id": "BOOT:0884c24c",
+"size": 176,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1566",
+"rank": 642
+},
+{
+"id": "BOOT:0884c4bc",
+"size": 200,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_170b",
+"rank": 644
+},
+{
+"id": "BOOT:0884ca30",
+"size": 152,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1946",
+"rank": 650
+},
+{
+"id": "BOOT:0884cecc",
+"size": 64,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1a90",
+"rank": 661
+},
+{
+"id": "BOOT:0884e15c",
+"size": 156,
+"module": "BOOT",
+"name": "",
+"us_name": "card_get_group_value_1983",
+"rank": 664
+},
+{
+"id": "BOOT:0884e3fc",
+"size": 152,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1a60",
+"rank": 667
+},
+{
+"id": "libtutorial:08efcea4",
+"size": 20,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_is_finished",
+"rank": 687
+},
+{
+"id": "libtutorial:08efcec8",
+"size": 68,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_is_busy",
+"rank": 688
+},
+{
+"id": "libtutorial:08efcf0c",
+"size": 12,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_get_lock",
+"rank": 689
+},
+{
+"id": "BOOT:08819d7c",
+"size": 256,
+"module": "BOOT",
+"name": "",
+"us_name": "fpu_is_zero",
+"rank": 690
+},
+{
+"id": "libcharalist:08eeba5c",
+"size": 112,
+"module": "libcharalist",
+"name": "",
+"us_name": "cl_voicetbl_get",
+"rank": 948
+},
+{
+"id": "libdeck:08f10e48",
+"size": 100,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_filter_type",
+"rank": 949
+},
+{
+"id": "libdeck:08f147b0",
+"size": 96,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_help_font_flags",
+"rank": 950
+},
+{
+"id": "libdeck_swap:08f05e80",
+"size": 100,
+"module": "libdeck_swap",
+"name": "",
+"us_name": "ds_filter_type",
+"rank": 951
+},
+{
+"id": "libdeck_tutorial:08f0c5f4",
+"size": 100,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_filter_type",
+"rank": 952
+},
+{
+"id": "libfield:091cccb8",
+"size": 140,
+"module": "libfield",
+"name": "",
+"us_name": "fld_load_cancel_bg",
+"rank": 953
+},
+{
+"id": "libfield:091ccd44",
+"size": 144,
+"module": "libfield",
+"name": "",
+"us_name": "fld_load_cancel_all",
+"rank": 954
+},
+{
+"id": "libfield:091ccdd4",
+"size": 140,
+"module": "libfield",
+"name": "",
+"us_name": "fld_req_cancel_all",
+"rank": 955
+},
+{
+"id": "librecipe_viewer:08efd2a0",
+"size": 120,
+"module": "librecipe_viewer",
+"name": "",
+"us_name": "rv_partner_count",
+"rank": 956
+},
+{
+"id": "libselect_card:08f0a404",
+"size": 100,
+"module": "libselect_card",
+"name": "",
+"us_name": "sc_filter_type",
+"rank": 957
+},
+{
+"id": "libstory:08f01ad0",
+"size": 144,
+"module": "libstory",
+"name": "",
+"us_name": "op_money_get",
+"rank": 958
+},
+{
+"id": "libtitle:08f0d734",
+"size": 164,
+"module": "libtitle",
+"name": "",
+"us_name": "tfd_partner_by_type",
+"rank": 959
+},
+{
+"id": "libduel_mgr:08efdd90",
+"size": 364,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_deck_swap",
+"rank": 961
+},
+{
+"id": "libduel_mgr:08efe66c",
+"size": 364,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_fade_update",
+"rank": 962
+},
+{
+"id": "libduel_mgr:08f058ec",
+"size": 244,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_pt_set",
+"rank": 963
+},
+{
+"id": "libcardalbum:08f02530",
+"size": 128,
+"module": "libcardalbum",
+"name": "",
+"us_name": "ca_index_find",
+"rank": 990
+},
+{
+"id": "libcharalist:08eed69c",
+"size": 200,
+"module": "libcharalist",
+"name": "",
+"us_name": "cl_draw_number",
+"rank": 991
+},
+{
+"id": "libdeck:08f154fc",
+"size": 64,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_help_pages_is_heading",
+"rank": 992
+},
+{
+"id": "libstory:08f0412c",
+"size": 160,
+"module": "libstory",
+"name": "",
+"us_name": "sdate_weekday_flag",
+"rank": 993
+},
+{
+"id": "libtutorial:08efdc10",
+"size": 20,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_find",
+"rank": 994
+},
+{
+"id": "libtutorial:08efdc2c",
+"size": 16,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_msg_get",
+"rank": 995
+},
+{
+"id": "libtutorial:08f0201c",
+"size": 8,
+"module": "libtutorial",
+"name": "",
+"us_name": "duel_w624_get_thunk",
+"rank": 996
+},
+{
+"id": "BOOT:0884c2fc",
+"size": 308,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1911",
+"rank": 1195
+},
+{
+"id": "BOOT:0884c6ec",
+"size": 284,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_198c",
+"rank": 1196
+},
+{
+"id": "BOOT:0884c808",
+"size": 344,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1a6f",
+"rank": 1197
+},
+{
+"id": "BOOT:0884cd64",
+"size": 236,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1a5c",
+"rank": 1198
+},
+{
+"id": "BOOT:0884e01c",
+"size": 320,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1909",
+"rank": 1199
+},
+{
+"id": "BOOT:0884e2ec",
+"size": 272,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_132b",
+"rank": 1200
+},
+{
+"id": "BOOT:0881a4a0",
+"size": 128,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_sign_float",
+"rank": 1267
+},
+{
+"id": "BOOT:0881a520",
+"size": 112,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_sign_int",
+"rank": 1268
+},
+{
+"id": "BOOT:0881a5dc",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_ceil",
+"rank": 1273
+},
+{
+"id": "BOOT:0881a5fc",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_trunc",
+"rank": 1274
+},
+{
+"id": "BOOT:0881a61c",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_round",
+"rank": 1275
+},
+{
+"id": "BOOT:0881a63c",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_floor",
+"rank": 1276
+},
+{
+"id": "BOOT:0881a65c",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_from_ivec",
+"rank": 1277
+},
+{
+"id": "BOOT:0881a67c",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_add",
+"rank": 1278
+},
+{
+"id": "BOOT:0881a6a4",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_sub",
+"rank": 1279
+},
+{
+"id": "BOOT:0881a6cc",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_mul",
+"rank": 1280
+},
+{
+"id": "BOOT:0881a6f4",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_div",
+"rank": 1281
+},
+{
+"id": "BOOT:0881a71c",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_neg",
+"rank": 1282
+},
+{
+"id": "BOOT:0881a73c",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_abs",
+"rank": 1283
+},
+{
+"id": "BOOT:0881a75c",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_lerp",
+"rank": 1284
+},
+{
+"id": "BOOT:0881a794",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_scale",
+"rank": 1285
+},
+{
+"id": "BOOT:0881a828",
+"size": 60,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_clamp",
+"rank": 1286
+},
+{
+"id": "BOOT:0881a864",
+"size": 72,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_max",
+"rank": 1287
+},
+{
+"id": "BOOT:0881a8ac",
+"size": 72,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_min",
+"rank": 1288
+},
+{
+"id": "BOOT:0881a8f4",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_dot",
+"rank": 1289
+},
+{
+"id": "BOOT:0881a924",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_average",
+"rank": 1291
+},
+{
+"id": "BOOT:0881a980",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_normalize",
+"rank": 1292
+},
+{
+"id": "BOOT:0881a9b8",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_length",
+"rank": 1293
+},
+{
+"id": "BOOT:0881ab30",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_copy",
+"rank": 1295
+},
+{
+"id": "BOOT:0881ab7c",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_ceil",
+"rank": 1298
+},
+{
+"id": "BOOT:0881aba4",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_trunc",
+"rank": 1299
+},
+{
+"id": "BOOT:0881abcc",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_round",
+"rank": 1300
+},
+{
+"id": "BOOT:0881abf4",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_floor",
+"rank": 1301
+},
+{
+"id": "BOOT:0881ac1c",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_from_ivec",
+"rank": 1302
+},
+{
+"id": "BOOT:0881ac48",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_add",
+"rank": 1303
+},
+{
+"id": "BOOT:0881ac7c",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_sub",
+"rank": 1304
+},
+{
+"id": "BOOT:0881acb0",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_mul",
+"rank": 1305
+},
+{
+"id": "BOOT:0881ace4",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_div",
+"rank": 1306
+},
+{
+"id": "BOOT:0881ad74",
+"size": 68,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_lerp",
+"rank": 1309
+},
+{
+"id": "BOOT:0881ae40",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_scale",
+"rank": 1310
+},
+{
+"id": "BOOT:0881ae70",
+"size": 68,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_clamp",
+"rank": 1311
+},
+{
+"id": "BOOT:0881aeb4",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_max",
+"rank": 1312
+},
+{
+"id": "BOOT:0881aee8",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_min",
+"rank": 1313
+},
+{
+"id": "BOOT:0881af1c",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_dot",
+"rank": 1314
+},
+{
+"id": "BOOT:0881af4c",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_cross_nw",
+"rank": 1315
+},
+{
+"id": "BOOT:0881af80",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_funnel",
+"rank": 1316
+},
+{
+"id": "BOOT:0881afa4",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_average",
+"rank": 1317
+},
+{
+"id": "BOOT:0881b018",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_sign_float",
+"rank": 1318
+},
+{
+"id": "BOOT:0881b040",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_sign_int",
+"rank": 1319
+},
+{
+"id": "BOOT:0881b06c",
+"size": 64,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_normalize",
+"rank": 1320
+},
+{
+"id": "BOOT:0881b0ac",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_length",
+"rank": 1321
+},
+{
+"id": "BOOT:0881b270",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_copy",
+"rank": 1324
+},
+{
+"id": "BOOT:0881b2cc",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_ceil",
+"rank": 1327
+},
+{
+"id": "BOOT:0881b2e4",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_trunc",
+"rank": 1328
+},
+{
+"id": "BOOT:0881b2fc",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_round",
+"rank": 1329
+},
+{
+"id": "BOOT:0881b314",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_floor",
+"rank": 1330
+},
+{
+"id": "BOOT:0881b32c",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_from_ivec",
+"rank": 1331
+},
+{
+"id": "BOOT:0881b344",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_add",
+"rank": 1332
+},
+{
+"id": "BOOT:0881b360",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_add_w",
+"rank": 1333
+},
+{
+"id": "BOOT:0881b37c",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_sub",
+"rank": 1334
+},
+{
+"id": "BOOT:0881b398",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_sub_w",
+"rank": 1335
+},
+{
+"id": "BOOT:0881b3b4",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_mul",
+"rank": 1336
+},
+{
+"id": "BOOT:0881b3d0",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_mul_w",
+"rank": 1337
+},
+{
+"id": "BOOT:0881b3ec",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_div",
+"rank": 1338
+},
+{
+"id": "BOOT:0881b408",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_div_w",
+"rank": 1339
+},
+{
+"id": "BOOT:0881b49c",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_lerp",
+"rank": 1342
+},
+{
+"id": "BOOT:0881b4c8",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_lerp_w",
+"rank": 1343
+},
+{
+"id": "BOOT:0881b5b8",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_scale",
+"rank": 1344
+},
+{
+"id": "BOOT:0881b5d8",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_scale_w",
+"rank": 1345
+},
+{
+"id": "BOOT:0881b5f8",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_clamp",
+"rank": 1346
+},
+{
+"id": "BOOT:0881b62c",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_clamp_xyz",
+"rank": 1347
+},
+{
+"id": "BOOT:0881b660",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_max",
+"rank": 1348
+},
+{
+"id": "BOOT:0881b67c",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_min",
+"rank": 1349
+},
+{
+"id": "BOOT:0881b698",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_dot",
+"rank": 1350
+},
+{
+"id": "BOOT:0881b6b8",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_dot2",
+"rank": 1351
+},
+{
+"id": "BOOT:0881b6d8",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_cross",
+"rank": 1352
+},
+{
+"id": "BOOT:0881b6f8",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_funnel",
+"rank": 1353
+},
+{
+"id": "BOOT:0881b714",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_average",
+"rank": 1354
+},
+{
+"id": "BOOT:0881b778",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_sign_float",
+"rank": 1355
+},
+{
+"id": "BOOT:0881b790",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_sign_int",
+"rank": 1356
+},
+{
+"id": "BOOT:0881b7ac",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_normalize",
+"rank": 1357
+},
+{
+"id": "BOOT:0881b7dc",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_normalize2",
+"rank": 1358
+},
+{
+"id": "BOOT:0881b80c",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_normalize_phase",
+"rank": 1359
+},
+{
+"id": "BOOT:0881b844",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_length_xyz",
+"rank": 1360
+},
+{
+"id": "BOOT:0881b974",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "mat2_identity",
+"rank": 1361
+},
+{
+"id": "BOOT:0881b9ec",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "mat2_transform",
+"rank": 1363
+},
+{
+"id": "BOOT:0881ba1c",
+"size": 64,
+"module": "BOOT",
+"name": "",
+"us_name": "mat2_mul",
+"rank": 1364
+},
+{
+"id": "BOOT:0881bab0",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "mat2_transpose",
+"rank": 1365
+},
+{
+"id": "BOOT:0881bad8",
+"size": 84,
+"module": "BOOT",
+"name": "",
+"us_name": "mat2_rot_z",
+"rank": 1366
+},
+{
+"id": "BOOT:0881bb74",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "mat2_determinant",
+"rank": 1368
+},
+{
+"id": "BOOT:0881bb9c",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "mat2_adjoint",
+"rank": 1369
+},
+{
+"id": "BOOT:0881bbcc",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_identity",
+"rank": 1370
+},
+{
+"id": "BOOT:0881bc00",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_zero",
+"rank": 1371
+},
+{
+"id": "BOOT:0881bc80",
+"size": 76,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_transform_vec3",
+"rank": 1373
+},
+{
+"id": "BOOT:0881bccc",
+"size": 124,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_mul",
+"rank": 1374
+},
+{
+"id": "BOOT:0881bd48",
+"size": 96,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_scale",
+"rank": 1375
+},
+{
+"id": "BOOT:0881bdfc",
+"size": 128,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_rot_z",
+"rank": 1377
+},
+{
+"id": "BOOT:0881be7c",
+"size": 128,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_rot_y",
+"rank": 1378
+},
+{
+"id": "BOOT:0881befc",
+"size": 128,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_rot_x",
+"rank": 1379
+},
+{
+"id": "BOOT:0881c168",
+"size": 92,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_determinant",
+"rank": 1381
+},
+{
+"id": "BOOT:0881c1c4",
+"size": 156,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_adjoint",
+"rank": 1382
+},
+{
+"id": "BOOT:0881c348",
+"size": 120,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_normalize",
+"rank": 1383
+},
+{
+"id": "BOOT:0881c3c0",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_identity",
+"rank": 1384
+},
+{
+"id": "BOOT:0881c3e0",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_zero",
+"rank": 1385
+},
+{
+"id": "BOOT:0881c444",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_set_transfer",
+"rank": 1387
+},
+{
+"id": "BOOT:0881c494",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_transform_vec4",
+"rank": 1388
+},
+{
+"id": "BOOT:0881c50c",
+"size": 64,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_mul",
+"rank": 1389
+},
+{
+"id": "BOOT:0881c54c",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_scale",
+"rank": 1390
+},
+{
+"id": "BOOT:0881c584",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_transpose",
+"rank": 1391
+},
+{
+"id": "BOOT:0881c5b0",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_inverse_ortho",
+"rank": 1392
+},
+{
+"id": "BOOT:0881c5e8",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_translate",
+"rank": 1393
+},
+{
+"id": "BOOT:0881c61c",
+"size": 92,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_mul_rot_z",
+"rank": 1394
+},
+{
+"id": "BOOT:0881c678",
+"size": 92,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_mul_rot_y",
+"rank": 1395
+},
+{
+"id": "BOOT:0881c6d4",
+"size": 92,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_mul_rot_x",
+"rank": 1396
+},
+{
+"id": "BOOT:0881c8d4",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_trace",
+"rank": 1397
+},
+{
+"id": "BOOT:0881ccfc",
+"size": 84,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_orthonormalize",
+"rank": 1398
+},
+{
+"id": "BOOT:0881cd50",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "fabsf_vfpu",
+"rank": 1399
+},
+{
+"id": "BOOT:0881cd70",
+"size": 88,
+"module": "BOOT",
+"name": "",
+"us_name": "acosf_vfpu",
+"rank": 1400
+},
+{
+"id": "BOOT:0881cdc8",
+"size": 84,
+"module": "BOOT",
+"name": "",
+"us_name": "asinf_vfpu",
+"rank": 1401
+},
+{
+"id": "BOOT:0881cf90",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "ceilf_vfpu",
+"rank": 1402
+},
+{
+"id": "BOOT:0881cfb4",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "cosf_vfpu",
+"rank": 1403
+},
+{
+"id": "BOOT:0881cfdc",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "expf_vfpu",
+"rank": 1404
+},
+{
+"id": "BOOT:0881d004",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "floorf_vfpu",
+"rank": 1405
+},
+{
+"id": "BOOT:0881d028",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "logf_vfpu",
+"rank": 1406
+},
+{
+"id": "BOOT:0881d050",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "log2f_vfpu",
+"rank": 1407
+},
+{
+"id": "BOOT:0881d070",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "log10f_vfpu",
+"rank": 1408
+},
+{
+"id": "BOOT:0881d098",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "fmaxf_vfpu",
+"rank": 1409
+},
+{
+"id": "BOOT:0881d0c0",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "fminf_vfpu",
+"rank": 1410
+},
+{
+"id": "BOOT:0881d0e8",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "powf_vfpu",
+"rank": 1411
+},
+{
+"id": "BOOT:0881d118",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "exp2f_vfpu",
+"rank": 1412
+},
+{
+"id": "BOOT:0881d138",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "roundf_vfpu",
+"rank": 1413
+},
+{
+"id": "BOOT:0881d15c",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "rsqrtf",
+"rank": 1414
+},
+{
+"id": "BOOT:0881d17c",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "sinf_vfpu",
+"rank": 1415
+},
+{
+"id": "BOOT:0881d1a4",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "sqrtf_vfpu",
+"rank": 1416
+},
+{
+"id": "BOOT:0881d1c4",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "tanf_vfpu",
+"rank": 1417
+},
+{
+"id": "BOOT:0881d1f0",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "truncf_vfpu",
+"rank": 1418
+},
+{
+"id": "BOOT:0881d214",
+"size": 180,
+"module": "BOOT",
+"name": "",
+"us_name": "color_to_565",
+"rank": 1419
+},
+{
+"id": "BOOT:0881d2f4",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "color_copy",
+"rank": 1422
+},
+{
+"id": "BOOT:0881d334",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "color_pack",
+"rank": 1424
+},
+{
+"id": "BOOT:0881d358",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "color_to_4444",
+"rank": 1425
+},
+{
+"id": "BOOT:0881d390",
+"size": 72,
+"module": "BOOT",
+"name": "",
+"us_name": "color_to_5551",
+"rank": 1426
+},
+{
+"id": "BOOT:0881d3d8",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_unpack",
+"rank": 1427
+},
+{
+"id": "BOOT:0881d3f4",
+"size": 72,
+"module": "BOOT",
+"name": "",
+"us_name": "color_from_4444",
+"rank": 1428
+},
+{
+"id": "BOOT:0881d43c",
+"size": 80,
+"module": "BOOT",
+"name": "",
+"us_name": "color_from_5551",
+"rank": 1429
+},
+{
+"id": "BOOT:0881d48c",
+"size": 92,
+"module": "BOOT",
+"name": "",
+"us_name": "color_from_565",
+"rank": 1430
+},
+{
+"id": "BOOT:0881d4e8",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_add",
+"rank": 1431
+},
+{
+"id": "BOOT:0881d504",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_add_rgb",
+"rank": 1432
+},
+{
+"id": "BOOT:0881d520",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_sub",
+"rank": 1433
+},
+{
+"id": "BOOT:0881d53c",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_sub_rgb",
+"rank": 1434
+},
+{
+"id": "BOOT:0881d558",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_mul",
+"rank": 1435
+},
+{
+"id": "BOOT:0881d574",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_mul_rgb",
+"rank": 1436
+},
+{
+"id": "BOOT:0881d590",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "color_neg",
+"rank": 1437
+},
+{
+"id": "BOOT:0881d5a8",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "color_neg_rgb",
+"rank": 1438
+},
+{
+"id": "BOOT:0881d5c0",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_lerp2",
+"rank": 1439
+},
+{
+"id": "BOOT:0881d5ec",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "color_lerp_rgb",
+"rank": 1440
+},
+{
+"id": "BOOT:0881d618",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "color_scale",
+"rank": 1441
+},
+{
+"id": "BOOT:0881d638",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "color_scale_rgb",
+"rank": 1442
+},
+{
+"id": "BOOT:0881d658",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "color_clamp",
+"rank": 1443
+},
+{
+"id": "BOOT:0881d68c",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "color_clamp_rgb",
+"rank": 1444
+},
+{
+"id": "BOOT:0881d6c0",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_max",
+"rank": 1445
+},
+{
+"id": "BOOT:0881d6dc",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_min",
+"rank": 1446
+},
+{
+"id": "BOOT:0881d6f8",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "color_equal",
+"rank": 1447
+},
+{
+"id": "BOOT:0881d740",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "color_normalize",
+"rank": 1448
+},
+{
+"id": "BOOT:0881d774",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "color_normalize_rgb",
+"rank": 1449
+},
+{
+"id": "BOOT:0881d7ac",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "vrand_peekf",
+"rank": 1450
+},
+{
+"id": "BOOT:0881d7dc",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vrand_float",
+"rank": 1451
+},
+{
+"id": "BOOT:0881d804",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vrand_pi",
+"rank": 1452
+},
+{
+"id": "BOOT:0881d82c",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vrand_2_pi",
+"rank": 1453
+},
+{
+"id": "BOOT:0881d854",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vrand_color",
+"rank": 1454
+},
+{
+"id": "BOOT:0881d870",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "vrand_int",
+"rank": 1455
+},
+{
+"id": "BOOT:0881da34",
+"size": 140,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_view",
+"rank": 1456
+},
+{
+"id": "BOOT:0881dac0",
+"size": 132,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_perspective",
+"rank": 1457
+},
+{
+"id": "BOOT:0881db44",
+"size": 140,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_ortho",
+"rank": 1458
+},
+{
+"id": "BOOT:0881de00",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_project",
+"rank": 1459
+},
+{
+"id": "BOOT:0881de30",
+"size": 88,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_project_s16",
+"rank": 1460
+},
+{
+"id": "BOOT:0881e510",
+"size": 20,
+"module": "BOOT",
+"name": "",
+"us_name": "quat_identity",
+"rank": 1461
+},
+{
+"id": "BOOT:0881e54c",
+"size": 100,
+"module": "BOOT",
+"name": "",
+"us_name": "quat_to_mat4",
+"rank": 1463
+},
+{
+"id": "BOOT:0881e5b0",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "quat_rotate",
+"rank": 1464
+},
+{
+"id": "BOOT:0881e5d8",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "quat_add",
+"rank": 1465
+},
+{
+"id": "BOOT:0881e5f4",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "quat_sub",
+"rank": 1466
+},
+{
+"id": "BOOT:0881e610",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "quat_mul",
+"rank": 1467
+},
+{
+"id": "BOOT:0881e62c",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "quat_dot",
+"rank": 1468
+},
+{
+"id": "BOOT:0881e64c",
+"size": 168,
+"module": "BOOT",
+"name": "",
+"us_name": "quat_slerp",
+"rank": 1469
+},
+{
+"id": "BOOT:0881e8f0",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "quat_normalize",
+"rank": 1470
+},
+{
+"id": "BOOT:0881e910",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "quat_conj",
+"rank": 1471
+},
+{
+"id": "BOOT:0881e9f8",
+"size": 72,
+"module": "BOOT",
+"name": "",
+"us_name": "quat_from_euler_zyx",
+"rank": 1472
+},
+{
+"id": "BOOT:0881ead0",
+"size": 60,
+"module": "BOOT",
+"name": "",
+"us_name": "quat_from_axis_angle",
+"rank": 1473
+},
+{
+"id": "BOOT:0881f5ac",
+"size": 72,
+"module": "BOOT",
+"name": "",
+"us_name": "vfpu_rng_save",
+"rank": 1474
+},
+{
+"id": "BOOT:0882cc44",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "model_anim_frame",
+"rank": 1484
+},
+{
+"id": "BOOT:088355cc",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "vram_set_size",
+"rank": 1499
+},
+{
+"id": "BOOT:08835f00",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_identity",
+"rank": 1502
+},
+{
+"id": "BOOT:08835f28",
+"size": 80,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_rotate_x",
+"rank": 1503
+},
+{
+"id": "BOOT:08835f78",
+"size": 80,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_rotate_y",
+"rank": 1504
+},
+{
+"id": "BOOT:08835fc8",
+"size": 80,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_rotate_z",
+"rank": 1505
+},
+{
+"id": "BOOT:08836018",
+"size": 132,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_rotate_xyz",
+"rank": 1506
+},
+{
+"id": "BOOT:0883609c",
+"size": 128,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_rotate_zyx",
+"rank": 1507
+},
+{
+"id": "BOOT:0883611c",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_translate",
+"rank": 1508
+},
+{
+"id": "BOOT:08836154",
+"size": 60,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_scale3",
+"rank": 1509
+},
+{
+"id": "BOOT:08836190",
+"size": 64,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_mult",
+"rank": 1510
+},
+{
+"id": "BOOT:08836228",
+"size": 148,
+"module": "BOOT",
+"name": "Perspective",
+"us_name": "mtx_perspective",
+"rank": 1511
+},
+{
+"id": "BOOT:088362bc",
+"size": 120,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_ortho",
+"rank": 1512
+},
+{
+"id": "BOOT:08836334",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_set_view_dir",
+"rank": 1513
+},
+{
+"id": "BOOT:0883646c",
+"size": 136,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_set_mode",
+"rank": 1514
+},
+{
+"id": "BOOT:088364f4",
+"size": 104,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_push",
+"rank": 1515
+},
+{
+"id": "BOOT:0883655c",
+"size": 112,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_pop",
+"rank": 1516
+},
+{
+"id": "BOOT:088365cc",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_load",
+"rank": 1517
+},
+{
+"id": "BOOT:088407f0",
+"size": 148,
+"module": "BOOT",
+"name": "",
+"us_name": "partner_table_lookup",
+"rank": 1541
+},
+{
+"id": "BOOT:08841a8c",
+"size": 72,
+"module": "BOOT",
+"name": "",
+"us_name": "menu_item_open",
+"rank": 1545
+},
+{
+"id": "BOOT:08841e18",
+"size": 68,
+"module": "BOOT",
+"name": "",
+"us_name": "menu_item_state",
+"rank": 1546
+},
+{
+"id": "BOOT:0884e54c",
+"size": 152,
+"module": "BOOT",
+"name": "",
+"us_name": "card_not_in_group_1a53",
+"rank": 1553
+},
+{
+"id": "BOOT:0884e6bc",
+"size": 104,
+"module": "BOOT",
+"name": "",
+"us_name": "card_id_remap_164a",
+"rank": 1554
+},
+{
+"id": "BOOT:08867cd0",
+"size": 80,
+"module": "BOOT",
+"name": "",
+"us_name": "net_hold_create",
+"rank": 1560
+},
+{
+"id": "libselect_card:08efd1a0",
+"size": 168,
+"module": "libselect_card",
+"name": "",
+"us_name": "select_card_release",
+"rank": 1564
+},
+{
+"id": "libtutoriallist:08efccc8",
+"size": 44,
+"module": "libtutoriallist",
+"name": "",
+"us_name": "tlist_result",
+"rank": 1565
+},
+{
+"id": "BOOT:0883eb2c",
+"size": 392,
+"module": "BOOT",
+"name": "",
+"us_name": "deck_card_free_count_b",
+"rank": 1567
+},
+{
+"id": "BOOT:0883ecb4",
+"size": 392,
+"module": "BOOT",
+"name": "",
+"us_name": "deck_card_free_count_a",
+"rank": 1568
+},
+{
+"id": "BOOT:08805a60",
+"size": 64,
+"module": "BOOT",
+"name": "",
+"us_name": "sceGuSync",
+"rank": 1883
+},
+{
+"id": "BOOT:08819c28",
+"size": 116,
+"module": "BOOT",
+"name": "",
+"us_name": "floor_to_int",
+"rank": 1885
+},
+{
+"id": "BOOT:08819c9c",
+"size": 224,
+"module": "BOOT",
+"name": "",
+"us_name": "sqrtf_fpu",
+"rank": 1886
+},
+{
+"id": "BOOT:0881a9dc",
+"size": 196,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_distance",
+"rank": 1887
+},
+{
+"id": "BOOT:0881b0d4",
+"size": 232,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_distance",
+"rank": 1888
+},
+{
+"id": "BOOT:0881b864",
+"size": 160,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_distance_xyz",
+"rank": 1889
+},
+{
+"id": "BOOT:0881c4bc",
+"size": 80,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_transform_xyz",
+"rank": 1890
+},
+{
+"id": "BOOT:0881e928",
+"size": 208,
+"module": "BOOT",
+"name": "",
+"us_name": "quat_inverse",
+"rank": 1891
+},
+{
+"id": "BOOT:0881ea40",
+"size": 144,
+"module": "BOOT",
+"name": "",
+"us_name": "quat_from_euler_xyz",
+"rank": 1892
+},
+{
+"id": "BOOT:0881f5f4",
+"size": 240,
+"module": "BOOT",
+"name": "",
+"us_name": "vfpu_rng_load",
+"rank": 1893
+},
+{
+"id": "BOOT:0882f814",
+"size": 160,
+"module": "BOOT",
+"name": "",
+"us_name": "ehf_tex_foreach",
+"rank": 1894
+},
+{
+"id": "BOOT:0883491c",
+"size": 140,
+"module": "BOOT",
+"name": "",
+"us_name": "dl_state_init",
+"rank": 1895
+},
+{
+"id": "BOOT:0883c7ac",
+"size": 168,
+"module": "BOOT",
+"name": "",
+"us_name": "tgma_relocate",
+"rank": 1898
+},
+{
+"id": "BOOT:088414d4",
+"size": 140,
+"module": "BOOT",
+"name": "",
+"us_name": "towupper",
+"rank": 1902
+},
+{
+"id": "BOOT:088415d8",
+"size": 140,
+"module": "BOOT",
+"name": "",
+"us_name": "towlower",
+"rank": 1903
+},
+{
+"id": "libcardalbum:08eff150",
+"size": 204,
+"module": "libcardalbum",
+"name": "",
+"us_name": "ca_draw_number",
+"rank": 1906
+},
+{
+"id": "libdeck:08f063c0",
+"size": 216,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_pack_get",
+"rank": 1908
+},
+{
+"id": "libdeck:08f0e0ac",
+"size": 260,
+"module": "libdeck",
+"name": "Draw small number",
+"us_name": "dk_draw_num_text",
+"rank": 1909
+},
+{
+"id": "libdeck:08f0e764",
+"size": 360,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_draw_level",
+"rank": 1910
+},
+{
+"id": "libdeck:08f0f374",
+"size": 240,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_draw_flag_icon",
+"rank": 1911
+},
+{
+"id": "libdeck:08f10f10",
+"size": 220,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_filter_level",
+"rank": 1912
+},
+{
+"id": "libdeck_swap:08f05f48",
+"size": 220,
+"module": "libdeck_swap",
+"name": "",
+"us_name": "ds_filter_level",
+"rank": 1913
+},
+{
+"id": "libdeck_tutorial:08f01998",
+"size": 260,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_draw_num_text",
+"rank": 1914
+},
+{
+"id": "libdeck_tutorial:08f02050",
+"size": 360,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_draw_level",
+"rank": 1915
+},
+{
+"id": "libdeck_tutorial:08f02c60",
+"size": 240,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_draw_flag_icon",
+"rank": 1916
+},
+{
+"id": "libdeck_tutorial:08f0c6bc",
+"size": 220,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_filter_level",
+"rank": 1917
+},
+{
+"id": "libdeck_tutorial:08f10344",
+"size": 216,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_epack_get",
+"rank": 1918
+},
+{
+"id": "libfield:091ccbc4",
+"size": 244,
+"module": "libfield",
+"name": "",
+"us_name": "fld_load_cancel_chr",
+"rank": 2162
+},
+{
+"id": "libfield:091d7990",
+"size": 376,
+"module": "libfield",
+"name": "",
+"us_name": "fmsg_type",
+"rank": 2163
+},
+{
+"id": "libfield:091e3644",
+"size": 300,
+"module": "libfield",
+"name": "",
+"us_name": "pda_draw_number",
+"rank": 2164
+},
+{
+"id": "liblimitlist:08efcb28",
+"size": 260,
+"module": "liblimitlist",
+"name": "",
+"us_name": "ll_draw_number",
+"rank": 2165
+},
+{
+"id": "librecipe_viewer:08efd4c0",
+"size": 260,
+"module": "librecipe_viewer",
+"name": "",
+"us_name": "rv_draw_number",
+"rank": 2166
+},
+{
+"id": "libselect_card:08efd8b4",
+"size": 260,
+"module": "libselect_card",
+"name": "",
+"us_name": "sc_draw_num_text",
+"rank": 2167
+},
+{
+"id": "libselect_card:08efdf6c",
+"size": 360,
+"module": "libselect_card",
+"name": "",
+"us_name": "sc_draw_level",
+"rank": 2168
+},
+{
+"id": "libselect_card:08efeb7c",
+"size": 240,
+"module": "libselect_card",
+"name": "",
+"us_name": "sc_draw_flag_icon",
+"rank": 2169
+},
+{
+"id": "libselect_card:08f0a4cc",
+"size": 220,
+"module": "libselect_card",
+"name": "",
+"us_name": "sc_filter_level",
+"rank": 2170
+},
+{
+"id": "libshop:091c5564",
+"size": 392,
+"module": "libshop",
+"name": "",
+"us_name": "shop_draw_number",
+"rank": 2171
+},
+{
+"id": "libshop:091cf8d4",
+"size": 260,
+"module": "libshop",
+"name": "",
+"us_name": "shop_ui_draw_num_text",
+"rank": 2172
+},
+{
+"id": "libshop:091cff8c",
+"size": 360,
+"module": "libshop",
+"name": "",
+"us_name": "shop_ui_draw_level",
+"rank": 2173
+},
+{
+"id": "libshop:091d0994",
+"size": 240,
+"module": "libshop",
+"name": "",
+"us_name": "shop_ui_draw_flag_icon",
+"rank": 2174
+},
+{
+"id": "libstory:08f01ef8",
+"size": 236,
+"module": "libstory",
+"name": "",
+"us_name": "op_card_get",
+"rank": 2175
+},
+{
+"id": "libtitle:08f15da8",
+"size": 212,
+"module": "libtitle",
+"name": "",
+"us_name": "tfd_duelinfo_check",
+"rank": 2176
+},
+{
+"id": "libcardalbum:08efce08",
+"size": 128,
+"module": "libcardalbum",
+"name": "",
+"us_name": "ca_res_init",
+"rank": 2178
+},
+{
+"id": "libcardalbum:08efd07c",
+"size": 196,
+"module": "libcardalbum",
+"name": "",
+"us_name": "ca_res_free_all",
+"rank": 2179
+},
+{
+"id": "libcardalbum:08efd140",
+"size": 176,
+"module": "libcardalbum",
+"name": "",
+"us_name": "ca_pack_load",
+"rank": 2180
+},
+{
+"id": "libcharalist:08eeb400",
+"size": 152,
+"module": "libcharalist",
+"name": "",
+"us_name": "cl_res_init",
+"rank": 2181
+},
+{
+"id": "libcharalist:08eeb540",
+"size": 56,
+"module": "libcharalist",
+"name": "",
+"us_name": "cl_res_release",
+"rank": 2182
+},
+{
+"id": "libcharalist:08eec754",
+"size": 68,
+"module": "libcharalist",
+"name": "",
+"us_name": "cl_draw_clear",
+"rank": 2183
+},
+{
+"id": "libcharalist:08eed9f0",
+"size": 168,
+"module": "libcharalist",
+"name": "",
+"us_name": "cl_draw_name",
+"rank": 2184
+},
+{
+"id": "libcharalist:08eee36c",
+"size": 196,
+"module": "libcharalist",
+"name": "",
+"us_name": "cl_draw_dim",
+"rank": 2185
+},
+{
+"id": "libcharalist:08ef0f8c",
+"size": 200,
+"module": "libcharalist",
+"name": "",
+"us_name": "cl_profile_measure",
+"rank": 2186
+},
+{
+"id": "libdeck:08efd2f0",
+"size": 136,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_list_copy",
+"rank": 2189
+},
+{
+"id": "libdeck:08f01358",
+"size": 124,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_flight_free",
+"rank": 2190
+},
+{
+"id": "libdeck:08f061bc",
+"size": 100,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_res_init",
+"rank": 2191
+},
+{
+"id": "libdeck:08f0a020",
+"size": 128,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_sort_menu_free",
+"rank": 2192
+},
+{
+"id": "libdeck:08f0ae88",
+"size": 140,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_fmenu_free",
+"rank": 2193
+},
+{
+"id": "libdeck:08f0c2dc",
+"size": 172,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_action_free",
+"rank": 2194
+},
+{
+"id": "libdeck:08f0e42c",
+"size": 152,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_draw_sprite",
+"rank": 2195
+},
+{
+"id": "libdeck:08f10958",
+"size": 124,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_search_start",
+"rank": 2196
+},
+{
+"id": "libdeck:08f10eac",
+"size": 100,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_filter_race",
+"rank": 2197
+},
+{
+"id": "libdeck:08f13ab0",
+"size": 52,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_help_bar_free",
+"rank": 2198
+},
+{
+"id": "libdeck:08f13ae4",
+"size": 116,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_help_bar_font",
+"rank": 2199
+},
+{
+"id": "libdeck:08f15488",
+"size": 116,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_help_pages_font",
+"rank": 2200
+},
+{
+"id": "libdeck:08f1553c",
+"size": 160,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_help_draw_rect",
+"rank": 2201
+},
+{
+"id": "libdeck:08f155fc",
+"size": 124,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_help_sprite_ex",
+"rank": 2202
+},
+{
+"id": "libdeck:08f15bbc",
+"size": 52,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_help_text_free",
+"rank": 2203
+},
+{
+"id": "libdeck:08f15d5c",
+"size": 116,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_help_text_font",
+"rank": 2204
+},
+{
+"id": "libdeck:08f16c1c",
+"size": 160,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_help_input",
+"rank": 2205
+},
+{
+"id": "libdeck:08f16f3c",
+"size": 100,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_help_header_font",
+"rank": 2206
+},
+{
+"id": "libdeck_swap:08efca78",
+"size": 128,
+"module": "libdeck_swap",
+"name": "",
+"us_name": "ds_res_init",
+"rank": 2207
+},
+{
+"id": "libdeck_swap:08f03c1c",
+"size": 128,
+"module": "libdeck_swap",
+"name": "",
+"us_name": "ds_sort_menu_free",
+"rank": 2208
+},
+{
+"id": "libdeck_swap:08f059ac",
+"size": 124,
+"module": "libdeck_swap",
+"name": "",
+"us_name": "ds_search_start",
+"rank": 2209
+},
+{
+"id": "libdeck_swap:08f05ee4",
+"size": 100,
+"module": "libdeck_swap",
+"name": "",
+"us_name": "ds_filter_race",
+"rank": 2210
+},
+{
+"id": "libdeck_swap:08f084f0",
+"size": 140,
+"module": "libdeck_swap",
+"name": "",
+"us_name": "ds_fmenu_free",
+"rank": 2211
+},
+{
+"id": "libdeck_swap:08f09724",
+"size": 172,
+"module": "libdeck_swap",
+"name": "",
+"us_name": "ds_action_free",
+"rank": 2212
+},
+{
+"id": "libdeck_tutorial:08efe320",
+"size": 176,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_pack_load",
+"rank": 2213
+},
+{
+"id": "libdeck_tutorial:08f01d18",
+"size": 152,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_draw_sprite",
+"rank": 2214
+},
+{
+"id": "libdeck_tutorial:08f04920",
+"size": 136,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_list_copy",
+"rank": 2215
+},
+{
+"id": "libdeck_tutorial:08f08104",
+"size": 124,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_flight_free",
+"rank": 2216
+},
+{
+"id": "libdeck_tutorial:08f0b0ec",
+"size": 140,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_fmenu_free",
+"rank": 2217
+},
+{
+"id": "libdeck_tutorial:08f0c104",
+"size": 124,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_search_start",
+"rank": 2218
+},
+{
+"id": "libdeck_tutorial:08f0c658",
+"size": 100,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_filter_race",
+"rank": 2219
+},
+{
+"id": "libdeck_tutorial:08f0dbb4",
+"size": 172,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_action_free",
+"rank": 2220
+},
+{
+"id": "libdeck_tutorial:08f101a4",
+"size": 100,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_files_init",
+"rank": 2221
+},
+{
+"id": "libdeck_tutorial:08f10ec0",
+"size": 128,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_sort_menu_free",
+"rank": 2222
+},
+{
+"id": "libdeck_tutorial:08f14dc8",
+"size": 60,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_text_term",
+"rank": 2223
+},
+{
+"id": "libdeck_tutorial:08f15b10",
+"size": 184,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_text_icon",
+"rank": 2224
+},
+{
+"id": "libdeck_tutorial:08f15ca4",
+"size": 36,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_text_font_end",
+"rank": 2225
+},
+{
+"id": "libfield:091c4768",
+"size": 176,
+"module": "libfield",
+"name": "",
+"us_name": "field_init",
+"rank": 2226
+},
+{
+"id": "libfield:091c5c64",
+"size": 164,
+"module": "libfield",
+"name": "",
+"us_name": "fld_dir_vec",
+"rank": 2227
+},
+{
+"id": "libfield:091c7014",
+"size": 152,
+"module": "libfield",
+"name": "",
+"us_name": "fld_ortho_begin",
+"rank": 2228
+},
+{
+"id": "libfield:091c70ac",
+"size": 68,
+"module": "libfield",
+"name": "",
+"us_name": "fld_ortho_end",
+"rank": 2229
+},
+{
+"id": "libfield:091c8e34",
+"size": 64,
+"module": "libfield",
+"name": "",
+"us_name": "fld_obj_init",
+"rank": 2230
+},
+{
+"id": "libfield:091c9634",
+"size": 180,
+"module": "libfield",
+"name": "",
+"us_name": "fld_bg_draw_models",
+"rank": 2231
+},
+{
+"id": "libfield:091cc628",
+"size": 172,
+"module": "libfield",
+"name": "",
+"us_name": "fld_gim_free",
+"rank": 2232
+},
+{
+"id": "libfield:091cc6d4",
+"size": 124,
+"module": "libfield",
+"name": "",
+"us_name": "fld_gims_free",
+"rank": 2233
+},
+{
+"id": "libfield:091cc990",
+"size": 192,
+"module": "libfield",
+"name": "",
+"us_name": "fld_unload",
+"rank": 2234
+},
+{
+"id": "libfield:091cd740",
+"size": 64,
+"module": "libfield",
+"name": "",
+"us_name": "fld_vec3_len",
+"rank": 2235
+},
+{
+"id": "libfield:091cd7b8",
+"size": 96,
+"module": "libfield",
+"name": "",
+"us_name": "fld_color_lerp",
+"rank": 2236
+},
+{
+"id": "libfield:091d2cf0",
+"size": 148,
+"module": "libfield",
+"name": "",
+"us_name": "fld_sctab_draw_text2",
+"rank": 2237
+},
+{
+"id": "libfield:091d702c",
+"size": 60,
+"module": "libfield",
+"name": "",
+"us_name": "fmsg_free",
+"rank": 2238
+},
+{
+"id": "libfield:091d7d84",
+"size": 184,
+"module": "libfield",
+"name": "",
+"us_name": "fmsg_sprite",
+"rank": 2239
+},
+{
+"id": "libfield:091d85ec",
+"size": 60,
+"module": "libfield",
+"name": "",
+"us_name": "ftalk_draw_choice",
+"rank": 2240
+},
+{
+"id": "libfield:091d8718",
+"size": 140,
+"module": "libfield",
+"name": "",
+"us_name": "ftalk_max_width",
+"rank": 2241
+},
+{
+"id": "libfield:091d96d8",
+"size": 152,
+"module": "libfield",
+"name": "",
+"us_name": "fld_light_set",
+"rank": 2242
+},
+{
+"id": "libfield:091ddb90",
+"size": 128,
+"module": "libfield",
+"name": "",
+"us_name": "fld_draw_cmp",
+"rank": 2243
+},
+{
+"id": "libfield:091ddcbc",
+"size": 76,
+"module": "libfield",
+"name": "",
+"us_name": "fbag_init",
+"rank": 2244
+},
+{
+"id": "libfield:091ddd08",
+"size": 84,
+"module": "libfield",
+"name": "",
+"us_name": "fbag_free",
+"rank": 2245
+},
+{
+"id": "libfield:091dec20",
+"size": 160,
+"module": "libfield",
+"name": "",
+"us_name": "fbag_menu0_update",
+"rank": 2246
+},
+{
+"id": "libfield:091dee9c",
+"size": 156,
+"module": "libfield",
+"name": "",
+"us_name": "fbag_menu1_width",
+"rank": 2247
+},
+{
+"id": "libfield:091def38",
+"size": 180,
+"module": "libfield",
+"name": "",
+"us_name": "fbag_menu1_update",
+"rank": 2248
+},
+{
+"id": "libfield:091df828",
+"size": 188,
+"module": "libfield",
+"name": "",
+"us_name": "fbag_menu0_item",
+"rank": 2249
+},
+{
+"id": "libfield:091e0858",
+"size": 196,
+"module": "libfield",
+"name": "",
+"us_name": "fcal_draw_lines",
+"rank": 2250
+},
+{
+"id": "libfield:091e6c18",
+"size": 164,
+"module": "libfield",
+"name": "",
+"us_name": "fpda_option_msgs",
+"rank": 2251
+},
+{
+"id": "libfield:091e7114",
+"size": 60,
+"module": "libfield",
+"name": "",
+"us_name": "fget_free",
+"rank": 2252
+},
+{
+"id": "libfield:091e9a70",
+"size": 156,
+"module": "libfield",
+"name": "",
+"us_name": "fclk_list_width",
+"rank": 2253
+},
+{
+"id": "libfield:091ea07c",
+"size": 84,
+"module": "libfield",
+"name": "",
+"us_name": "fclk_free",
+"rank": 2254
+},
+{
+"id": "libfield:091eb260",
+"size": 92,
+"module": "libfield",
+"name": "",
+"us_name": "fegg_free",
+"rank": 2255
+},
+{
+"id": "libfield:091eb5b0",
+"size": 140,
+"module": "libfield",
+"name": "",
+"us_name": "fegg_loaded",
+"rank": 2256
+},
+{
+"id": "libfield:091ebae4",
+"size": 64,
+"module": "libfield",
+"name": "",
+"us_name": "fcho_close",
+"rank": 2257
+},
+{
+"id": "libfield:091ebb24",
+"size": 188,
+"module": "libfield",
+"name": "",
+"us_name": "fcho_update",
+"rank": 2258
+},
+{
+"id": "libfield:091ebbe0",
+"size": 60,
+"module": "libfield",
+"name": "",
+"us_name": "fcho_draw",
+"rank": 2259
+},
+{
+"id": "libfield:091ebe90",
+"size": 148,
+"module": "libfield",
+"name": "",
+"us_name": "fcho_list_width",
+"rank": 2260
+},
+{
+"id": "libfield:091ec918",
+"size": 124,
+"module": "libfield",
+"name": "",
+"us_name": "fmrk_begin",
+"rank": 2261
+},
+{
+"id": "libfield:091ed108",
+"size": 88,
+"module": "libfield",
+"name": "",
+"us_name": "fld_dlg_update",
+"rank": 2262
+},
+{
+"id": "liblimitlist:08efcea8",
+"size": 152,
+"module": "liblimitlist",
+"name": "",
+"us_name": "ll_draw_sprite",
+"rank": 2269
+},
+{
+"id": "liblimitlist:08efe47c",
+"size": 128,
+"module": "liblimitlist",
+"name": "",
+"us_name": "llres_init",
+"rank": 2270
+},
+{
+"id": "liblimitlist:08f01064",
+"size": 148,
+"module": "liblimitlist",
+"name": "",
+"us_name": "ll_card_cmp",
+"rank": 2271
+},
+{
+"id": "liblimitlist:08f01bf4",
+"size": 76,
+"module": "liblimitlist",
+"name": "",
+"us_name": "ll_menu_draw",
+"rank": 2272
+},
+{
+"id": "librecipe_viewer:08efca7c",
+"size": 128,
+"module": "librecipe_viewer",
+"name": "",
+"us_name": "rvres_init",
+"rank": 2275
+},
+{
+"id": "librecipe_viewer:08efd840",
+"size": 152,
+"module": "librecipe_viewer",
+"name": "",
+"us_name": "rv_draw_sprite",
+"rank": 2276
+},
+{
+"id": "librecipe_viewer:08f01648",
+"size": 116,
+"module": "librecipe_viewer",
+"name": "",
+"us_name": "rv_card_cmp",
+"rank": 2277
+},
+{
+"id": "libselect_card:08efce18",
+"size": 184,
+"module": "libselect_card",
+"name": "",
+"us_name": "sc_res_init",
+"rank": 2278
+},
+{
+"id": "libselect_card:08efdc34",
+"size": 152,
+"module": "libselect_card",
+"name": "",
+"us_name": "sc_draw_sprite",
+"rank": 2279
+},
+{
+"id": "libselect_card:08f070e8",
+"size": 172,
+"module": "libselect_card",
+"name": "",
+"us_name": "sc_action_free",
+"rank": 2280
+},
+{
+"id": "libselect_card:08f09358",
+"size": 128,
+"module": "libselect_card",
+"name": "",
+"us_name": "sc_sort_menu_free",
+"rank": 2281
+},
+{
+"id": "libselect_card:08f09f14",
+"size": 124,
+"module": "libselect_card",
+"name": "",
+"us_name": "sc_search_start",
+"rank": 2282
+},
+{
+"id": "libselect_card:08f0a468",
+"size": 100,
+"module": "libselect_card",
+"name": "",
+"us_name": "sc_filter_race",
+"rank": 2283
+},
+{
+"id": "libselect_card:08f0b7b4",
+"size": 140,
+"module": "libselect_card",
+"name": "",
+"us_name": "sc_fmenu_free",
+"rank": 2284
+},
+{
+"id": "libshop:091c4830",
+"size": 64,
+"module": "libshop",
+"name": "",
+"us_name": "module_start",
+"rank": 2285
+},
+{
+"id": "libshop:091c56ec",
+"size": 112,
+"module": "libshop",
+"name": "",
+"us_name": "shop_dl_2d",
+"rank": 2286
+},
+{
+"id": "libshop:091c8d60",
+"size": 164,
+"module": "libshop",
+"name": "",
+"us_name": "shop_clerk_draw",
+"rank": 2287
+},
+{
+"id": "libshop:091c93d4",
+"size": 60,
+"module": "libshop",
+"name": "",
+"us_name": "shop_msgwin_free",
+"rank": 2288
+},
+{
+"id": "libshop:091ca0d4",
+"size": 184,
+"module": "libshop",
+"name": "",
+"us_name": "shop_draw_icon",
+"rank": 2289
+},
+{
+"id": "libshop:091ca268",
+"size": 36,
+"module": "libshop",
+"name": "",
+"us_name": "shop_msg_font_pop",
+"rank": 2290
+},
+{
+"id": "libshop:091ca3bc",
+"size": 184,
+"module": "libshop",
+"name": "",
+"us_name": "shop_tabs_setup",
+"rank": 2291
+},
+{
+"id": "libshop:091cfc54",
+"size": 152,
+"module": "libshop",
+"name": "",
+"us_name": "shop_ui_draw_sprite",
+"rank": 2292
+},
+{
+"id": "libshop:091d3de4",
+"size": 192,
+"module": "libshop",
+"name": "",
+"us_name": "shop_open_fly",
+"rank": 2293
+},
+{
+"id": "libshop:091d4120",
+"size": 108,
+"module": "libshop",
+"name": "",
+"us_name": "shop_detail_close",
+"rank": 2294
+},
+{
+"id": "libshop:091d4f68",
+"size": 128,
+"module": "libshop",
+"name": "",
+"us_name": "shop_sort_close",
+"rank": 2295
+},
+{
+"id": "libshop:091d57fc",
+"size": 188,
+"module": "libshop",
+"name": "",
+"us_name": "shop_glow_tex",
+"rank": 2296
+},
+{
+"id": "libshop:091d58b8",
+"size": 76,
+"module": "libshop",
+"name": "",
+"us_name": "shop_glow_depth",
+"rank": 2297
+},
+{
+"id": "libshop:091d5904",
+"size": 140,
+"module": "libshop",
+"name": "",
+"us_name": "shop_glow_blend",
+"rank": 2298
+},
+{
+"id": "libshop:091d5aa8",
+"size": 132,
+"module": "libshop",
+"name": "",
+"us_name": "shop_glow_mvp",
+"rank": 2299
+},
+{
+"id": "libshop:091d5b2c",
+"size": 92,
+"module": "libshop",
+"name": "",
+"us_name": "shop_glow_rot_only",
+"rank": 2300
+},
+{
+"id": "libstory:08efd388",
+"size": 40,
+"module": "libstory",
+"name": "",
+"us_name": "st_chr_affinity",
+"rank": 2301
+},
+{
+"id": "libstory:08f01b60",
+"size": 148,
+"module": "libstory",
+"name": "",
+"us_name": "op_money_lose",
+"rank": 2302
+},
+{
+"id": "libstory:08f02644",
+"size": 104,
+"module": "libstory",
+"name": "",
+"us_name": "op_field_17",
+"rank": 2303
+},
+{
+"id": "libstory:08f04ad0",
+"size": 116,
+"module": "libstory",
+"name": "",
+"us_name": "scal_update",
+"rank": 2304
+},
+{
+"id": "libstory:08f052fc",
+"size": 184,
+"module": "libstory",
+"name": "",
+"us_name": "st_ehp_load",
+"rank": 2305
+},
+{
+"id": "libstory:08f071e4",
+"size": 108,
+"module": "libstory",
+"name": "",
+"us_name": "st_fld_night",
+"rank": 2306
+},
+{
+"id": "libstory:08f088a8",
+"size": 88,
+"module": "libstory",
+"name": "",
+"us_name": "st_shopmod_term",
+"rank": 2307
+},
+{
+"id": "libstory:08f090b8",
+"size": 100,
+"module": "libstory",
+"name": "",
+"us_name": "st_crowd_pick_name",
+"rank": 2308
+},
+{
+"id": "libstory:08f091c0",
+"size": 108,
+"module": "libstory",
+"name": "",
+"us_name": "st_movie_alloc",
+"rank": 2309
+},
+{
+"id": "libstory:08f0922c",
+"size": 72,
+"module": "libstory",
+"name": "",
+"us_name": "st_movie_wait_load",
+"rank": 2310
+},
+{
+"id": "libstory:08f09274",
+"size": 72,
+"module": "libstory",
+"name": "",
+"us_name": "st_staffroll_play",
+"rank": 2311
+},
+{
+"id": "libstory:08f09440",
+"size": 100,
+"module": "libstory",
+"name": "",
+"us_name": "st_ending_save_poll",
+"rank": 2312
+},
+{
+"id": "libstory:08f094a4",
+"size": 52,
+"module": "libstory",
+"name": "",
+"us_name": "st_ending_save_done",
+"rank": 2313
+},
+{
+"id": "libstory:08f0cc2c",
+"size": 84,
+"module": "libstory",
+"name": "",
+"us_name": "stalk_bu_wait",
+"rank": 2314
+},
+{
+"id": "libstory:08f0cd80",
+"size": 84,
+"module": "libstory",
+"name": "",
+"us_name": "stalk_msg_wait",
+"rank": 2315
+},
+{
+"id": "libstory:08f0de2c",
+"size": 100,
+"module": "libstory",
+"name": "",
+"us_name": "stext_player",
+"rank": 2316
+},
+{
+"id": "libstory:08f0ef0c",
+"size": 64,
+"module": "libstory",
+"name": "",
+"us_name": "st_lesson_duel_start",
+"rank": 2317
+},
+{
+"id": "libstory:08f0ef4c",
+"size": 64,
+"module": "libstory",
+"name": "",
+"us_name": "st_lesson_duel_start2",
+"rank": 2318
+},
+{
+"id": "libstory:08f0f0b8",
+"size": 132,
+"module": "libstory",
+"name": "",
+"us_name": "st_free_duel_ok",
+"rank": 2319
+},
+{
+"id": "libstory:08f100a4",
+"size": 176,
+"module": "libstory",
+"name": "",
+"us_name": "st_mod_unload",
+"rank": 2320
+},
+{
+"id": "libstory:08f10268",
+"size": 188,
+"module": "libstory",
+"name": "",
+"us_name": "st_fld_wait_idle",
+"rank": 2321
+},
+{
+"id": "libtitle:08efcd20",
+"size": 56,
+"module": "libtitle",
+"name": "",
+"us_name": "title_exit_cb",
+"rank": 2322
+},
+{
+"id": "libtitle:08efe0f4",
+"size": 72,
+"module": "libtitle",
+"name": "",
+"us_name": "title_recipe_open",
+"rank": 2323
+},
+{
+"id": "libtitle:08efe13c",
+"size": 84,
+"module": "libtitle",
+"name": "",
+"us_name": "title_recipe_loaded",
+"rank": 2324
+},
+{
+"id": "libtitle:08efe190",
+"size": 184,
+"module": "libtitle",
+"name": "",
+"us_name": "title_recipe_update",
+"rank": 2325
+},
+{
+"id": "libtitle:08efe4c8",
+"size": 84,
+"module": "libtitle",
+"name": "",
+"us_name": "title_album_open",
+"rank": 2326
+},
+{
+"id": "libtitle:08efe568",
+"size": 156,
+"module": "libtitle",
+"name": "",
+"us_name": "title_album_update",
+"rank": 2327
+},
+{
+"id": "libtitle:08efe630",
+"size": 84,
+"module": "libtitle",
+"name": "",
+"us_name": "title_record_open",
+"rank": 2328
+},
+{
+"id": "libtitle:08efe6d0",
+"size": 152,
+"module": "libtitle",
+"name": "",
+"us_name": "title_record_update",
+"rank": 2329
+},
+{
+"id": "libtitle:08efe940",
+"size": 120,
+"module": "libtitle",
+"name": "",
+"us_name": "title_tlist_open",
+"rank": 2330
+},
+{
+"id": "libtitle:08efeb48",
+"size": 92,
+"module": "libtitle",
+"name": "",
+"us_name": "title_dtut_open",
+"rank": 2331
+},
+{
+"id": "libtitle:08efebf0",
+"size": 160,
+"module": "libtitle",
+"name": "",
+"us_name": "title_dtut_update",
+"rank": 2332
+},
+{
+"id": "libtitle:08eff6bc",
+"size": 168,
+"module": "libtitle",
+"name": "",
+"us_name": "title_save_data",
+"rank": 2333
+},
+{
+"id": "libtitle:08f02b34",
+"size": 64,
+"module": "libtitle",
+"name": "",
+"us_name": "title_lesson_start",
+"rank": 2334
+},
+{
+"id": "libtitle:08f02e50",
+"size": 140,
+"module": "libtitle",
+"name": "",
+"us_name": "title_dtut_duel_start",
+"rank": 2335
+},
+{
+"id": "libtitle:08f03584",
+"size": 160,
+"module": "libtitle",
+"name": "",
+"us_name": "title_msg_text",
+"rank": 2336
+},
+{
+"id": "libtitle:08f094e4",
+"size": 144,
+"module": "libtitle",
+"name": "",
+"us_name": "tname_valid",
+"rank": 2337
+},
+{
+"id": "libtitle:08f0bf24",
+"size": 172,
+"module": "libtitle",
+"name": "",
+"us_name": "text_enter",
+"rank": 2338
+},
+{
+"id": "libtitle:08f0c8d0",
+"size": 144,
+"module": "libtitle",
+"name": "",
+"us_name": "text_head",
+"rank": 2339
+},
+{
+"id": "libtitle:08f0edec",
+"size": 144,
+"module": "libtitle",
+"name": "",
+"us_name": "tfd_import_populate",
+"rank": 2340
+},
+{
+"id": "libtitle:08f11964",
+"size": 96,
+"module": "libtitle",
+"name": "",
+"us_name": "tfd_rule_sprite",
+"rank": 2341
+},
+{
+"id": "libtitle:08f15050",
+"size": 140,
+"module": "libtitle",
+"name": "",
+"us_name": "tfd_lobby_draw",
+"rank": 2342
+},
+{
+"id": "libtitle:08f160f0",
+"size": 100,
+"module": "libtitle",
+"name": "",
+"us_name": "tfd_net_load_charalist",
+"rank": 2343
+},
+{
+"id": "libtitle:08f166f8",
+"size": 88,
+"module": "libtitle",
+"name": "",
+"us_name": "tfd_vscpu_entry_draw",
+"rank": 2344
+},
+{
+"id": "libtitle:08f17cc4",
+"size": 136,
+"module": "libtitle",
+"name": "",
+"us_name": "tfd_load_charalist",
+"rank": 2345
+},
+{
+"id": "libtitle:08f17d4c",
+"size": 92,
+"module": "libtitle",
+"name": "",
+"us_name": "tfd_load_selectcard",
+"rank": 2346
+},
+{
+"id": "libtitle:08f191d0",
+"size": 144,
+"module": "libtitle",
+"name": "",
+"us_name": "tpt_draw_ehf",
+"rank": 2347
+},
+{
+"id": "libtitle:08f1a670",
+"size": 156,
+"module": "libtitle",
+"name": "",
+"us_name": "tpt_gfx_setup",
+"rank": 2348
+},
+{
+"id": "libtutorial:08efd044",
+"size": 112,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_cfg_restore",
+"rank": 2349
+},
+{
+"id": "libtutorial:08eff86c",
+"size": 136,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_spr_draw",
+"rank": 2350
+},
+{
+"id": "libtutorial:08effa6c",
+"size": 104,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_sprites_reset",
+"rank": 2351
+},
+{
+"id": "libtutorial:08effadc",
+"size": 192,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_spr_begin",
+"rank": 2352
+},
+{
+"id": "libtutorial:08effd70",
+"size": 192,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_dl_shade",
+"rank": 2353
+},
+{
+"id": "libtutorial:08effe58",
+"size": 116,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_quad_ex",
+"rank": 2354
+},
+{
+"id": "libtutorial:08f008f8",
+"size": 184,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_watch_card",
+"rank": 2355
+},
+{
+"id": "libtutorial:08f03384",
+"size": 184,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_text_icon",
+"rank": 2356
+},
+{
+"id": "libtutorial:08f03518",
+"size": 36,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_text_font_end",
+"rank": 2357
+},
+{
+"id": "libtutoriallist:08efe50c",
+"size": 100,
+"module": "libtutoriallist",
+"name": "",
+"us_name": "tlres_init",
+"rank": 2358
+},
+{
+"id": "libtutoriallist:08efe658",
+"size": 176,
+"module": "libtutoriallist",
+"name": "",
+"us_name": "tlres_load",
+"rank": 2359
+},
+{
+"id": "libdeck:08efd43c",
+"size": 212,
+"module": "libdeck",
+"name": "Count copies",
+"us_name": "dk_list_count_id",
+"rank": 2366
+},
+{
+"id": "libdeck:08efd578",
+"size": 292,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_deck_count_forbidden",
+"rank": 2367
+},
+{
+"id": "libdeck_tutorial:08f04a6c",
+"size": 212,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_list_count_id",
+"rank": 2368
+}
+]
+}
