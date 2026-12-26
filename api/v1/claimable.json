@@ -1,0 +1,4005 @@
+{
+"updated": "2026-12-26T22:02:26+00:00",
+"functions": [
+{
+"id": "libduel_eng:09f62418",
+"size": 136,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_player_protected",
+"rank": 39
+},
+{
+"id": "libduel_eng:09f54568",
+"size": 208,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_set_flag4",
+"rank": 61
+},
+{
+"id": "libduel_eng:09f546fc",
+"size": 164,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_grave_add",
+"rank": 71
+},
+{
+"id": "libduel_eng:09f55d04",
+"size": 172,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_hand_revealed",
+"rank": 72
+},
+{
+"id": "libduel_eng:09f4d4ac",
+"size": 228,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_has_effect_atk",
+"rank": 76
+},
+{
+"id": "libduel_eng:09f4d93c",
+"size": 304,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_count_owned_name",
+"rank": 77
+},
+{
+"id": "libduel_eng:09f53d8c",
+"size": 184,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_slot_efacc",
+"rank": 127
+},
+{
+"id": "libduel_eng:09f6320c",
+"size": 220,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_series_result",
+"rank": 148
+},
+{
+"id": "libduel_draw:09a65590",
+"size": 244,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_movie_find",
+"rank": 150
+},
+{
+"id": "libduel_eng:09ed55c8",
+"size": 280,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0886F3B4",
+"rank": 153
+},
+{
+"id": "libduel_eng:09ed5dbc",
+"size": 464,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0886FBA4",
+"rank": 154
+},
+{
+"id": "libduel_eng:09ed5fa4",
+"size": 284,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0886FD8C",
+"rank": 155
+},
+{
+"id": "libduel_eng:09ed9018",
+"size": 308,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08872EC0",
+"rank": 156
+},
+{
+"id": "libduel_eng:09ee28b8",
+"size": 228,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0887CAE8",
+"rank": 157
+},
+{
+"id": "libduel_eng:09f4c3a4",
+"size": 236,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_spec_act_ok",
+"rank": 160
+},
+{
+"id": "libduel_eng:09f4e708",
+"size": 380,
+"module": "libduel_eng",
+"name": "May be Tributed?",
+"us_name": "duel_tributable",
+"rank": 161
+},
+{
+"id": "libduel_eng:09f4e884",
+"size": 292,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_double_tribute",
+"rank": 162
+},
+{
+"id": "libduel_eng:09f541c4",
+"size": 440,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_card_fits_zone",
+"rank": 163
+},
+{
+"id": "libduel_eng:09f547a0",
+"size": 216,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_zone_f_add",
+"rank": 164
+},
+{
+"id": "libduel_eng:09f632e8",
+"size": 484,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_deck_stats_add",
+"rank": 165
+},
+{
+"id": "libduel_draw:09a77fb4",
+"size": 172,
+"module": "libduel_draw",
+"name": "",
+"us_name": "opt_write",
+"rank": 223
+},
+{
+"id": "libduel_draw:09a79af8",
+"size": 180,
+"module": "libduel_draw",
+"name": "",
+"us_name": "opt_tex",
+"rank": 224
+},
+{
+"id": "libduel_eng:09e78dac",
+"size": 156,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0881180C",
+"rank": 231
+},
+{
+"id": "libduel_eng:09ec1c68",
+"size": 192,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0885B96C",
+"rank": 245
+},
+{
+"id": "libduel_eng:09ed6b44",
+"size": 208,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08870968",
+"rank": 249
+},
+{
+"id": "libduel_eng:09ed931c",
+"size": 244,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088731C0",
+"rank": 250
+},
+{
+"id": "libduel_eng:09f536a4",
+"size": 260,
+"module": "libduel_eng",
+"name": "Trap immune?",
+"us_name": "duel_slot_ref",
+"rank": 253
+},
+{
+"id": "libduel_draw:09a769d4",
+"size": 24,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dv_088C452C",
+"rank": 361
+},
+{
+"id": "libduel_draw:09a769f4",
+"size": 36,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dv_088695B8",
+"rank": 363
+},
+{
+"id": "libduel_draw:09a76a18",
+"size": 24,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dv_08869728",
+"rank": 364
+},
+{
+"id": "libduel_draw:09a76a30",
+"size": 24,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dv_088BFFD8",
+"rank": 365
+},
+{
+"id": "libduel_draw:09a76a58",
+"size": 24,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dv_unk2c",
+"rank": 368
+},
+{
+"id": "libduel_draw:09a76a70",
+"size": 20,
+"module": "libduel_draw",
+"name": "",
+"us_name": "popup_init",
+"rank": 369
+},
+{
+"id": "libduel_draw:09a76a84",
+"size": 20,
+"module": "libduel_draw",
+"name": "",
+"us_name": "popup_term",
+"rank": 370
+},
+{
+"id": "libduel_draw:09a78060",
+"size": 16,
+"module": "libduel_draw",
+"name": "",
+"us_name": "opt_free",
+"rank": 371
+},
+{
+"id": "libduel_draw:09a7acac",
+"size": 164,
+"module": "libduel_draw",
+"name": "",
+"us_name": "sel_progress_total",
+"rank": 372
+},
+{
+"id": "libduel_eng:09f49bb0",
+"size": 144,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_act_target_flag9",
+"rank": 373
+},
+{
+"id": "libduel_eng:09e7b64c",
+"size": 364,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088140DC",
+"rank": 376
+},
+{
+"id": "libduel_eng:09e97368",
+"size": 240,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088304A0",
+"rank": 377
+},
+{
+"id": "libduel_eng:09ec48e4",
+"size": 252,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0885E5D4",
+"rank": 379
+},
+{
+"id": "libduel_eng:09ec4ae4",
+"size": 252,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0885E7D4",
+"rank": 380
+},
+{
+"id": "libduel_eng:09ed2c24",
+"size": 424,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0886C99C",
+"rank": 381
+},
+{
+"id": "libduel_eng:09f53cec",
+"size": 160,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_card_can_affect",
+"rank": 393
+},
+{
+"id": "libduel_draw:09a1661c",
+"size": 204,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_bg_loaded",
+"rank": 396
+},
+{
+"id": "libduel_draw:09a16cc0",
+"size": 568,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_cutin_faces_load",
+"rank": 397
+},
+{
+"id": "libduel_draw:09a1ac70",
+"size": 260,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_info_set_card",
+"rank": 398
+},
+{
+"id": "libduel_draw:09a20df0",
+"size": 304,
+"module": "libduel_draw",
+"name": "Card slide sounds",
+"us_name": "dd_cobj_move",
+"rank": 399
+},
+{
+"id": "libduel_draw:09a25264",
+"size": 260,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_chr_mask",
+"rank": 400
+},
+{
+"id": "libduel_draw:09a25a30",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_hooka_pose",
+"rank": 401
+},
+{
+"id": "libduel_draw:09a25cd8",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_hookb_pose",
+"rank": 402
+},
+{
+"id": "libduel_draw:09a2847c",
+"size": 228,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_cutin_play",
+"rank": 403
+},
+{
+"id": "libduel_draw:09a2cbb4",
+"size": 472,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_sel_key_of",
+"rank": 404
+},
+{
+"id": "libduel_draw:09a373e8",
+"size": 448,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_rstate_reset",
+"rank": 405
+},
+{
+"id": "libduel_draw:09a375e4",
+"size": 208,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_tex_enable",
+"rank": 406
+},
+{
+"id": "libduel_draw:09a376b4",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_tex_enable_ofs",
+"rank": 407
+},
+{
+"id": "libduel_draw:09a3779c",
+"size": 252,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_tex_enable_uv",
+"rank": 408
+},
+{
+"id": "libduel_draw:09a37de8",
+"size": 264,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_cam_begin",
+"rank": 409
+},
+{
+"id": "libduel_draw:09a38360",
+"size": 236,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_proj_set",
+"rank": 410
+},
+{
+"id": "libduel_draw:09a38a98",
+"size": 448,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_rand_dir",
+"rank": 411
+},
+{
+"id": "libduel_draw:09a39794",
+"size": 548,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_mon_bone_xform",
+"rank": 412
+},
+{
+"id": "libduel_draw:09a3a0ec",
+"size": 332,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_wline_sprite",
+"rank": 413
+},
+{
+"id": "libduel_draw:09a3b4a4",
+"size": 340,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_pick_confirm_draw",
+"rank": 414
+},
+{
+"id": "libduel_draw:09a43360",
+"size": 444,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_roll_digit",
+"rank": 415
+},
+{
+"id": "libduel_draw:09a5f1cc",
+"size": 268,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_billboard",
+"rank": 416
+},
+{
+"id": "libduel_draw:09a5f2d8",
+"size": 296,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_hermite",
+"rank": 417
+},
+{
+"id": "libduel_draw:09a653a4",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_c6b_camera",
+"rank": 418
+},
+{
+"id": "libduel_draw:09a65878",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_c6a_camera",
+"rank": 419
+},
+{
+"id": "libduel_draw:09a684d4",
+"size": 456,
+"module": "libduel_draw",
+"name": "",
+"us_name": "caption_draw",
+"rank": 422
+},
+{
+"id": "libduel_draw:09a69d94",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr37_bone_rest",
+"rank": 423
+},
+{
+"id": "libduel_draw:09a6a044",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr32_bone_rest",
+"rank": 424
+},
+{
+"id": "libduel_draw:09a6a7f4",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr_kind3_bone_rest",
+"rank": 425
+},
+{
+"id": "libduel_draw:09a6aaa4",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr10_bone_rest",
+"rank": 426
+},
+{
+"id": "libduel_draw:09a6ad54",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr11_bone_rest",
+"rank": 427
+},
+{
+"id": "libduel_draw:09a6b004",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr4_bone_rest",
+"rank": 428
+},
+{
+"id": "libduel_draw:09a6b2b4",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr21_bone_rest",
+"rank": 429
+},
+{
+"id": "libduel_draw:09a6b5c8",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr18_alt_bone_rest",
+"rank": 430
+},
+{
+"id": "libduel_draw:09a6b94c",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr18_bone_rest",
+"rank": 431
+},
+{
+"id": "libduel_draw:09a6bcc4",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr12_bone_rest",
+"rank": 432
+},
+{
+"id": "libduel_draw:09a6bf6c",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr9_bone_rest",
+"rank": 433
+},
+{
+"id": "libduel_draw:09a6c21c",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr26_bone_rest",
+"rank": 434
+},
+{
+"id": "libduel_draw:09a6c4cc",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr25_bone_rest",
+"rank": 435
+},
+{
+"id": "libduel_draw:09a6c77c",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr7_bone_rest",
+"rank": 436
+},
+{
+"id": "libduel_draw:09a6ca24",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr20_bone_rest",
+"rank": 437
+},
+{
+"id": "libduel_draw:09a6ccd4",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr22_bone_rest",
+"rank": 438
+},
+{
+"id": "libduel_draw:09a6cfe8",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr28_bone_rest",
+"rank": 439
+},
+{
+"id": "libduel_draw:09a6d298",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr24_bone_rest",
+"rank": 440
+},
+{
+"id": "libduel_draw:09a6d548",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr8_bone_rest",
+"rank": 441
+},
+{
+"id": "libduel_draw:09a6d86c",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr23_bone_rest",
+"rank": 442
+},
+{
+"id": "libduel_draw:09a6db1c",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr30_bone_rest",
+"rank": 443
+},
+{
+"id": "libduel_draw:09a6ddcc",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr3_bone_rest",
+"rank": 444
+},
+{
+"id": "libduel_draw:09a6e07c",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr33_bone_rest",
+"rank": 445
+},
+{
+"id": "libduel_draw:09a6e310",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr13_bone_rest",
+"rank": 446
+},
+{
+"id": "libduel_draw:09a6e5d0",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr16_bone_rest",
+"rank": 447
+},
+{
+"id": "libduel_draw:09a6e880",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr31_bone_rest",
+"rank": 448
+},
+{
+"id": "libduel_draw:09a6eb28",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr14_bone_rest",
+"rank": 449
+},
+{
+"id": "libduel_draw:09a6edd8",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr17_bone_rest",
+"rank": 450
+},
+{
+"id": "libduel_draw:09a6f088",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr36_bone_rest",
+"rank": 451
+},
+{
+"id": "libduel_draw:09a6f338",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr27_bone_rest",
+"rank": 452
+},
+{
+"id": "libduel_draw:09a708a4",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr_generic_bone_rest",
+"rank": 453
+},
+{
+"id": "libduel_draw:09a70b54",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr38_bone_rest",
+"rank": 454
+},
+{
+"id": "libduel_draw:09a70e04",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr19_bone_rest",
+"rank": 455
+},
+{
+"id": "libduel_draw:09a71054",
+"size": 252,
+"module": "libduel_draw",
+"name": "",
+"us_name": "help_reset",
+"rank": 456
+},
+{
+"id": "libduel_draw:09a733e8",
+"size": 276,
+"module": "libduel_draw",
+"name": "",
+"us_name": "ui_bar3",
+"rank": 457
+},
+{
+"id": "libduel_draw:09a741e0",
+"size": 208,
+"module": "libduel_draw",
+"name": "",
+"us_name": "hguide_init",
+"rank": 458
+},
+{
+"id": "libduel_draw:09a74690",
+"size": 368,
+"module": "libduel_draw",
+"name": "",
+"us_name": "listw_input",
+"rank": 459
+},
+{
+"id": "libduel_draw:09a75f28",
+"size": 404,
+"module": "libduel_draw",
+"name": "",
+"us_name": "declare_build",
+"rank": 460
+},
+{
+"id": "libduel_draw:09a77458",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr15_bone_rest",
+"rank": 461
+},
+{
+"id": "libduel_draw:09a77708",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr40_bone_rest",
+"rank": 462
+},
+{
+"id": "libduel_draw:09a779b8",
+"size": 232,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr1000_bone_rest",
+"rank": 463
+},
+{
+"id": "libduel_draw:09a77ea8",
+"size": 268,
+"module": "libduel_draw",
+"name": "",
+"us_name": "opt_read",
+"rank": 464
+},
+{
+"id": "libduel_draw:09a79bac",
+"size": 304,
+"module": "libduel_draw",
+"name": "",
+"us_name": "opt_text",
+"rank": 465
+},
+{
+"id": "libduel_eng:09e77590",
+"size": 236,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0880FFAC",
+"rank": 467
+},
+{
+"id": "libduel_eng:09ebe4b0",
+"size": 208,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088581C0",
+"rank": 468
+},
+{
+"id": "libduel_eng:09ebf9bc",
+"size": 264,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088596CC",
+"rank": 469
+},
+{
+"id": "libduel_eng:09ec0f8c",
+"size": 296,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0885AC84",
+"rank": 470
+},
+{
+"id": "libduel_eng:09ef6dac",
+"size": 244,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08891088",
+"rank": 471
+},
+{
+"id": "libduel_eng:09f5afb4",
+"size": 244,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_field_attrs",
+"rank": 472
+},
+{
+"id": "libduel_draw:09a1df34",
+"size": 212,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_cobjs_idle",
+"rank": 473
+},
+{
+"id": "libduel_draw:09a2d9f8",
+"size": 208,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_mode_push",
+"rank": 474
+},
+{
+"id": "libduel_draw:09a72dcc",
+"size": 236,
+"module": "libduel_draw",
+"name": "",
+"us_name": "htext_scroll",
+"rank": 475
+},
+{
+"id": "libduel_eng:09f55e88",
+"size": 860,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_field_bonus",
+"rank": 476
+},
+{
+"id": "libduel_mgr:08efe0a0",
+"size": 132,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_answer_time_reset",
+"rank": 477
+},
+{
+"id": "libduel_mgr:08efea38",
+"size": 108,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_net_lost",
+"rank": 478
+},
+{
+"id": "libduel_mgr:08f02430",
+"size": 116,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_partner_sync",
+"rank": 481
+},
+{
+"id": "libduel_mgr:08f02870",
+"size": 164,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_jk_file",
+"rank": 482
+},
+{
+"id": "libduel_mgr:08f049c4",
+"size": 148,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_jk_send",
+"rank": 483
+},
+{
+"id": "libduel_mgr:08f06514",
+"size": 144,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_pt_draw_ehf",
+"rank": 484
+},
+{
+"id": "libduel_mgr:08f07ab0",
+"size": 156,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_pt_gfx_setup",
+"rank": 485
+},
+{
+"id": "libduel_mgr:08f0803c",
+"size": 104,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_text_wide",
+"rank": 486
+},
+{
+"id": "libduel_mgr:08f080a4",
+"size": 104,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_text_sjis",
+"rank": 487
+},
+{
+"id": "libduel_eng:09f439a8",
+"size": 268,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_can_activate",
+"rank": 501
+},
+{
+"id": "libduel_eng:09f4e574",
+"size": 404,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_can_tribute",
+"rank": 502
+},
+{
+"id": "libduel_eng:09f538ac",
+"size": 484,
+"module": "libduel_eng",
+"name": "May target?",
+"us_name": "duel_act_can_target",
+"rank": 503
+},
+{
+"id": "libduel_draw:09a15804",
+"size": 136,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_gim_get",
+"rank": 504
+},
+{
+"id": "libduel_draw:09a1588c",
+"size": 136,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_bin_get",
+"rank": 505
+},
+{
+"id": "libduel_draw:09a225d8",
+"size": 192,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_counter_reset",
+"rank": 507
+},
+{
+"id": "libduel_eng:09eb331c",
+"size": 148,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0884CFBC",
+"rank": 508
+},
+{
+"id": "libduel_eng:09eb39e0",
+"size": 156,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0884D690",
+"rank": 509
+},
+{
+"id": "libduel_eng:09ed3334",
+"size": 164,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0886D0C4",
+"rank": 510
+},
+{
+"id": "libduel_eng:09ed57b0",
+"size": 192,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0886F59C",
+"rank": 513
+},
+{
+"id": "libduel_eng:09ed7a90",
+"size": 156,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08871940",
+"rank": 516
+},
+{
+"id": "libduel_eng:09edc8e8",
+"size": 164,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08876904",
+"rank": 524
+},
+{
+"id": "libduel_eng:09edec94",
+"size": 164,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08878DDC",
+"rank": 531
+},
+{
+"id": "libduel_eng:09ee31c4",
+"size": 160,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0887D40C",
+"rank": 534
+},
+{
+"id": "libduel_eng:09f280a4",
+"size": 144,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088C3B48",
+"rank": 538
+},
+{
+"id": "libduel_eng:09f4f0c4",
+"size": 184,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_count_free_st_zones",
+"rank": 544
+},
+{
+"id": "libduel_eng:09f4f17c",
+"size": 168,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_can_place_st",
+"rank": 545
+},
+{
+"id": "libduel_eng:09f46c00",
+"size": 636,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_effect_live",
+"rank": 548
+},
+{
+"id": "libduel_eng:09f46f14",
+"size": 1016,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_card_zone_ok",
+"rank": 549
+},
+{
+"id": "libduel_mgr:08efca00",
+"size": 52,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "module_entry",
+"rank": 550
+},
+{
+"id": "libduel_mgr:08efd6ac",
+"size": 64,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_start_free",
+"rank": 551
+},
+{
+"id": "libduel_mgr:08efd814",
+"size": 84,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_start_lp",
+"rank": 552
+},
+{
+"id": "libduel_mgr:08efd998",
+"size": 116,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_load_draw",
+"rank": 553
+},
+{
+"id": "libduel_mgr:08efefb8",
+"size": 104,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_mood_of",
+"rank": 558
+},
+{
+"id": "libduel_mgr:08f023e0",
+"size": 44,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_jk_free",
+"rank": 559
+},
+{
+"id": "libduel_mgr:08f04944",
+"size": 128,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_jk_cpu_pick",
+"rank": 560
+},
+{
+"id": "libduel_mgr:08f053ec",
+"size": 16,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_partner_free",
+"rank": 561
+},
+{
+"id": "libduel_mgr:08f06418",
+"size": 140,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_pt_anim",
+"rank": 562
+},
+{
+"id": "libduel_mgr:08f064a4",
+"size": 56,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_pt_frame",
+"rank": 563
+},
+{
+"id": "libduel_mgr:08f064dc",
+"size": 56,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_pt_set_pos",
+"rank": 564
+},
+{
+"id": "BOOT:0881a940",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_is_equal",
+"rank": 566
+},
+{
+"id": "BOOT:0881afc8",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_is_equal",
+"rank": 568
+},
+{
+"id": "BOOT:0881b730",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_is_equal",
+"rank": 570
+},
+{
+"id": "BOOT:0881c46c",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_get_transfer",
+"rank": 574
+},
+{
+"id": "BOOT:0882fc94",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "ehf_get_data_ptr",
+"rank": 585
+},
+{
+"id": "BOOT:088361d0",
+"size": 88,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_get_proj",
+"rank": 592
+},
+{
+"id": "BOOT:08836368",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_get_view_dir",
+"rank": 593
+},
+{
+"id": "BOOT:08836600",
+"size": 20,
+"module": "BOOT",
+"name": "",
+"us_name": "mtx_get34",
+"rank": 594
+},
+{
+"id": "BOOT:0884c24c",
+"size": 176,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1566",
+"rank": 642
+},
+{
+"id": "BOOT:0884c4bc",
+"size": 200,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_170b",
+"rank": 644
+},
+{
+"id": "BOOT:0884ca30",
+"size": 152,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1946",
+"rank": 650
+},
+{
+"id": "BOOT:0884cecc",
+"size": 64,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1a90",
+"rank": 661
+},
+{
+"id": "BOOT:0884e15c",
+"size": 156,
+"module": "BOOT",
+"name": "",
+"us_name": "card_get_group_value_1983",
+"rank": 664
+},
+{
+"id": "BOOT:0884e3fc",
+"size": 152,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1a60",
+"rank": 667
+},
+{
+"id": "libtutorial:08efcea4",
+"size": 20,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_is_finished",
+"rank": 687
+},
+{
+"id": "libtutorial:08efcec8",
+"size": 68,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_is_busy",
+"rank": 688
+},
+{
+"id": "libtutorial:08efcf0c",
+"size": 12,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_get_lock",
+"rank": 689
+},
+{
+"id": "BOOT:08819d7c",
+"size": 256,
+"module": "BOOT",
+"name": "",
+"us_name": "fpu_is_zero",
+"rank": 690
+},
+{
+"id": "libduel_draw:09a2de60",
+"size": 76,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_mode_can_x",
+"rank": 692
+},
+{
+"id": "libduel_draw:09a30e70",
+"size": 8,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_flag_task_done",
+"rank": 693
+},
+{
+"id": "libduel_draw:09a37374",
+"size": 56,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_task_flag_set",
+"rank": 694
+},
+{
+"id": "libduel_draw:09a373ac",
+"size": 52,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_task_flag_test",
+"rank": 695
+},
+{
+"id": "libduel_draw:09a5dbb4",
+"size": 12,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_chara_get_08813FBC",
+"rank": 696
+},
+{
+"id": "libduel_draw:09a79e88",
+"size": 36,
+"module": "libduel_draw",
+"name": "",
+"us_name": "opt_is_open",
+"rank": 697
+},
+{
+"id": "libduel_eng:09eb3290",
+"size": 140,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0884CF30",
+"rank": 745
+},
+{
+"id": "libduel_eng:09ed3ec4",
+"size": 160,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0886DC4C",
+"rank": 757
+},
+{
+"id": "libduel_eng:09ed4534",
+"size": 164,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0886E2B8",
+"rank": 763
+},
+{
+"id": "libduel_eng:09ed6a24",
+"size": 156,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08870848",
+"rank": 774
+},
+{
+"id": "libduel_eng:09ed7510",
+"size": 152,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0887138C",
+"rank": 777
+},
+{
+"id": "libduel_eng:09ed8878",
+"size": 196,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08872720",
+"rank": 791
+},
+{
+"id": "libduel_eng:09eda7bc",
+"size": 172,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088746D0",
+"rank": 807
+},
+{
+"id": "libduel_eng:09edad48",
+"size": 180,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08874C94",
+"rank": 811
+},
+{
+"id": "libduel_eng:09edc2d4",
+"size": 144,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0887628C",
+"rank": 823
+},
+{
+"id": "libduel_eng:09ede58c",
+"size": 160,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088786A4",
+"rank": 840
+},
+{
+"id": "libduel_eng:09edfbc4",
+"size": 196,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08879D5C",
+"rank": 845
+},
+{
+"id": "libduel_eng:09f370f0",
+"size": 136,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_req_088D2C14",
+"rank": 917
+},
+{
+"id": "libduel_eng:09f41550",
+"size": 188,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_req_player_bit",
+"rank": 930
+},
+{
+"id": "libduel_eng:09f44078",
+"size": 156,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_locks_ok",
+"rank": 934
+},
+{
+"id": "libcharalist:08eeba5c",
+"size": 112,
+"module": "libcharalist",
+"name": "",
+"us_name": "cl_voicetbl_get",
+"rank": 948
+},
+{
+"id": "libdeck:08f10e48",
+"size": 100,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_filter_type",
+"rank": 949
+},
+{
+"id": "libdeck:08f147b0",
+"size": 96,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_help_font_flags",
+"rank": 950
+},
+{
+"id": "libdeck_swap:08f05e80",
+"size": 100,
+"module": "libdeck_swap",
+"name": "",
+"us_name": "ds_filter_type",
+"rank": 951
+},
+{
+"id": "libdeck_tutorial:08f0c5f4",
+"size": 100,
+"module": "libdeck_tutorial",
+"name": "",
+"us_name": "dt_filter_type",
+"rank": 952
+},
+{
+"id": "librecipe_viewer:08efd2a0",
+"size": 120,
+"module": "librecipe_viewer",
+"name": "",
+"us_name": "rv_partner_count",
+"rank": 956
+},
+{
+"id": "libselect_card:08f0a404",
+"size": 100,
+"module": "libselect_card",
+"name": "",
+"us_name": "sc_filter_type",
+"rank": 957
+},
+{
+"id": "libtitle:08f0d734",
+"size": 164,
+"module": "libtitle",
+"name": "",
+"us_name": "tfd_partner_by_type",
+"rank": 959
+},
+{
+"id": "libduel_draw:09a28658",
+"size": 668,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_event_dispatch",
+"rank": 960
+},
+{
+"id": "libduel_mgr:08efdd90",
+"size": 364,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_deck_swap",
+"rank": 961
+},
+{
+"id": "libduel_mgr:08efe66c",
+"size": 364,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_fade_update",
+"rank": 962
+},
+{
+"id": "libduel_mgr:08f058ec",
+"size": 244,
+"module": "libduel_mgr",
+"name": "",
+"us_name": "dmgr_pt_set",
+"rank": 963
+},
+{
+"id": "libduel_eng:09f624a0",
+"size": 236,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_tag_slot",
+"rank": 966
+},
+{
+"id": "libduel_draw:09a1680c",
+"size": 1136,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_cutin_name",
+"rank": 967
+},
+{
+"id": "libduel_draw:09a23f48",
+"size": 656,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_face_frame",
+"rank": 968
+},
+{
+"id": "libduel_draw:09a5dcc8",
+"size": 680,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_chara_setup_fn",
+"rank": 969
+},
+{
+"id": "libduel_draw:09a6a1c8",
+"size": 1580,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr_kind3_bone_id",
+"rank": 970
+},
+{
+"id": "libduel_draw:09a6f6d0",
+"size": 4564,
+"module": "libduel_draw",
+"name": "",
+"us_name": "chr_generic_bone_id",
+"rank": 971
+},
+{
+"id": "libduel_draw:09a7a6ac",
+"size": 688,
+"module": "libduel_draw",
+"name": "",
+"us_name": "guide_frame",
+"rank": 972
+},
+{
+"id": "libduel_draw:09a17530",
+"size": 44,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_api_update",
+"rank": 973
+},
+{
+"id": "libduel_draw:09a175e0",
+"size": 12,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_api_set_de9c",
+"rank": 974
+},
+{
+"id": "libduel_draw:09a175ec",
+"size": 8,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_api_df40",
+"rank": 975
+},
+{
+"id": "libduel_draw:09a1764c",
+"size": 56,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_api_menu_state58",
+"rank": 977
+},
+{
+"id": "libduel_draw:09a17750",
+"size": 8,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_api_info_select_uid",
+"rank": 978
+},
+{
+"id": "libduel_draw:09a17794",
+"size": 8,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_api_cobjs_sync_set",
+"rank": 979
+},
+{
+"id": "libduel_draw:09a2aa30",
+"size": 64,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_voice_idle",
+"rank": 980
+},
+{
+"id": "libduel_draw:09a2ab78",
+"size": 8,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_voice_set",
+"rank": 981
+},
+{
+"id": "libduel_draw:09a2ab80",
+"size": 48,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_state_se_play",
+"rank": 982
+},
+{
+"id": "libduel_draw:09a2abb0",
+"size": 8,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_voice_play",
+"rank": 983
+},
+{
+"id": "libduel_draw:09a65494",
+"size": 76,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_movie_preload",
+"rank": 984
+},
+{
+"id": "libduel_eng:09eb1734",
+"size": 184,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_start_tutorial",
+"rank": 985
+},
+{
+"id": "libduel_eng:09eb17ec",
+"size": 180,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_start_puzzle",
+"rank": 986
+},
+{
+"id": "libcardalbum:08f02530",
+"size": 128,
+"module": "libcardalbum",
+"name": "",
+"us_name": "ca_index_find",
+"rank": 990
+},
+{
+"id": "libcharalist:08eed69c",
+"size": 200,
+"module": "libcharalist",
+"name": "",
+"us_name": "cl_draw_number",
+"rank": 991
+},
+{
+"id": "libdeck:08f154fc",
+"size": 64,
+"module": "libdeck",
+"name": "",
+"us_name": "dk_help_pages_is_heading",
+"rank": 992
+},
+{
+"id": "libstory:08f0412c",
+"size": 160,
+"module": "libstory",
+"name": "",
+"us_name": "sdate_weekday_flag",
+"rank": 993
+},
+{
+"id": "libtutorial:08efdc10",
+"size": 20,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_find",
+"rank": 994
+},
+{
+"id": "libtutorial:08efdc2c",
+"size": 16,
+"module": "libtutorial",
+"name": "",
+"us_name": "tut_msg_get",
+"rank": 995
+},
+{
+"id": "libtutorial:08f0201c",
+"size": 8,
+"module": "libtutorial",
+"name": "",
+"us_name": "duel_w624_get_thunk",
+"rank": 996
+},
+{
+"id": "libduel_draw:09a155bc",
+"size": 380,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_model_get",
+"rank": 998
+},
+{
+"id": "libduel_draw:09a15738",
+"size": 204,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_ehf_get",
+"rank": 999
+},
+{
+"id": "libduel_draw:09a15914",
+"size": 292,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_pack_get",
+"rank": 1000
+},
+{
+"id": "libduel_eng:09e81a9c",
+"size": 200,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_ai_0881A6F8",
+"rank": 1007
+},
+{
+"id": "libduel_eng:09e858dc",
+"size": 172,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_ai_0881E76C",
+"rank": 1009
+},
+{
+"id": "libduel_eng:09e875f0",
+"size": 164,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_ai_088204A8",
+"rank": 1011
+},
+{
+"id": "libduel_eng:09e881a4",
+"size": 144,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08821094",
+"rank": 1012
+},
+{
+"id": "libduel_eng:09ea8cd8",
+"size": 188,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08842038",
+"rank": 1013
+},
+{
+"id": "libduel_eng:09ec0e20",
+"size": 200,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0885AB18",
+"rank": 1015
+},
+{
+"id": "libduel_eng:09ec2d4c",
+"size": 180,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0885CA40",
+"rank": 1016
+},
+{
+"id": "libduel_eng:09ed3560",
+"size": 208,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0886D2F0",
+"rank": 1020
+},
+{
+"id": "libduel_eng:09ed9e68",
+"size": 224,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08873D44",
+"rank": 1021
+},
+{
+"id": "libduel_eng:09eda184",
+"size": 204,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08874098",
+"rank": 1022
+},
+{
+"id": "libduel_eng:09eda4b4",
+"size": 268,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088743C8",
+"rank": 1023
+},
+{
+"id": "libduel_eng:09eda694",
+"size": 296,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088745A8",
+"rank": 1024
+},
+{
+"id": "libduel_eng:09edbb4c",
+"size": 260,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08875AD0",
+"rank": 1025
+},
+{
+"id": "libduel_eng:09edc1bc",
+"size": 280,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08876174",
+"rank": 1026
+},
+{
+"id": "libduel_eng:09edd67c",
+"size": 256,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08877710",
+"rank": 1027
+},
+{
+"id": "libduel_eng:09ee031c",
+"size": 296,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0887A4B4",
+"rank": 1028
+},
+{
+"id": "libduel_eng:09ee1228",
+"size": 236,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0887B404",
+"rank": 1029
+},
+{
+"id": "libduel_eng:09ee14c0",
+"size": 244,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0887B69C",
+"rank": 1030
+},
+{
+"id": "libduel_eng:09ee160c",
+"size": 204,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0887B7E8",
+"rank": 1031
+},
+{
+"id": "libduel_eng:09ee3620",
+"size": 296,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0887D868",
+"rank": 1032
+},
+{
+"id": "libduel_eng:09f309a0",
+"size": 224,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088CC4B4",
+"rank": 1037
+},
+{
+"id": "libduel_eng:09f53244",
+"size": 276,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_slot_eef84",
+"rank": 1039
+},
+{
+"id": "libduel_eng:09f53e44",
+"size": 468,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_slot_efb84",
+"rank": 1040
+},
+{
+"id": "libduel_eng:09f5560c",
+"size": 204,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_hand_add",
+"rank": 1041
+},
+{
+"id": "libduel_eng:09f62f44",
+"size": 280,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_wfmt_s",
+"rank": 1042
+},
+{
+"id": "libduel_eng:09e738d8",
+"size": 944,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0880C15C",
+"rank": 1043
+},
+{
+"id": "libduel_eng:09e91d28",
+"size": 632,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_summon_init",
+"rank": 1044
+},
+{
+"id": "libduel_draw:09a15a44",
+"size": 152,
+"module": "libduel_draw",
+"name": "Give a card its picture",
+"us_name": "dd_card_texture",
+"rank": 1045
+},
+{
+"id": "libduel_draw:09a15fb0",
+"size": 168,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_bg_filelist",
+"rank": 1046
+},
+{
+"id": "libduel_draw:09a18ab4",
+"size": 164,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_field_set",
+"rank": 1048
+},
+{
+"id": "libduel_draw:09a1a168",
+"size": 68,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_info_term",
+"rank": 1049
+},
+{
+"id": "libduel_draw:09a1a800",
+"size": 148,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_info_hide",
+"rank": 1050
+},
+{
+"id": "libduel_draw:09a1d990",
+"size": 92,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_cobj_end_a3",
+"rank": 1051
+},
+{
+"id": "libduel_draw:09a1d9ec",
+"size": 92,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_cobj_end_a4",
+"rank": 1052
+},
+{
+"id": "libduel_draw:09a1f6a8",
+"size": 104,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_board_sheet",
+"rank": 1053
+},
+{
+"id": "libduel_draw:09a1f710",
+"size": 196,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_board_overlay",
+"rank": 1054
+},
+{
+"id": "libduel_draw:09a20af4",
+"size": 160,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_board_pile_tex",
+"rank": 1055
+},
+{
+"id": "libduel_draw:09a22c30",
+"size": 128,
+"module": "libduel_draw",
+"name": "Phase bar",
+"us_name": "dd_lpp_phase_draw",
+"rank": 1056
+},
+{
+"id": "libduel_draw:09a22e14",
+"size": 80,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_lpp_phase_set",
+"rank": 1057
+},
+{
+"id": "libduel_draw:09a244f0",
+"size": 56,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_chr_term",
+"rank": 1058
+},
+{
+"id": "libduel_draw:09a2480c",
+"size": 120,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_chr_free",
+"rank": 1059
+},
+{
+"id": "libduel_draw:09a24d14",
+"size": 68,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_chr_bone_mtx",
+"rank": 1060
+},
+{
+"id": "libduel_draw:09a25dc8",
+"size": 60,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_cursor_init",
+"rank": 1061
+},
+{
+"id": "libduel_draw:09a2bfb0",
+"size": 68,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_sel_show",
+"rank": 1062
+},
+{
+"id": "libduel_draw:09a2eaa0",
+"size": 120,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_text",
+"rank": 1063
+},
+{
+"id": "libduel_draw:09a2ee64",
+"size": 60,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_menu3_update",
+"rank": 1064
+},
+{
+"id": "libduel_draw:09a30be0",
+"size": 132,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_counter_wait",
+"rank": 1065
+},
+{
+"id": "libduel_draw:09a30e78",
+"size": 144,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_flag_task",
+"rank": 1066
+},
+{
+"id": "libduel_draw:09a38118",
+"size": 68,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_mtx_billboard_view",
+"rank": 1070
+},
+{
+"id": "libduel_draw:09a38ce4",
+"size": 76,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_layer_draw_f",
+"rank": 1072
+},
+{
+"id": "libduel_draw:09a38dc8",
+"size": 64,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_slot_pos",
+"rank": 1073
+},
+{
+"id": "libduel_draw:09a38e08",
+"size": 64,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_slot_pos2",
+"rank": 1074
+},
+{
+"id": "libduel_draw:09a3b460",
+"size": 68,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_pick_confirm_free",
+"rank": 1075
+},
+{
+"id": "libduel_draw:09a42f24",
+"size": 132,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_fx_spin_move",
+"rank": 1076
+},
+{
+"id": "libduel_draw:09a43818",
+"size": 144,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_fx_counter_start",
+"rank": 1077
+},
+{
+"id": "libduel_draw:09a438a8",
+"size": 68,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_fx_counter_start2",
+"rank": 1078
+},
+{
+"id": "libduel_draw:09a49f20",
+"size": 76,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_fx3_stop",
+"rank": 1079
+},
+{
+"id": "libduel_draw:09a5dbc0",
+"size": 200,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_chara_kao",
+"rank": 1080
+},
+{
+"id": "libduel_draw:09a5e138",
+"size": 72,
+"module": "libduel_draw",
+"name": "",
+"us_name": "dd_mark_term",
+"rank": 1081
+},
+{
+"id": "libduel_draw:09a67eb0",
+"size": 56,
+"module": "libduel_draw",
+"name": "",
+"us_name": "lpc_free",
+"rank": 1082
+},
+{
+"id": "libduel_draw:09a714a0",
+"size": 88,
+"module": "libduel_draw",
+"name": "",
+"us_name": "help_draw_bg",
+"rank": 1083
+},
+{
+"id": "libduel_draw:09a71914",
+"size": 140,
+"module": "libduel_draw",
+"name": "",
+"us_name": "help_item_h",
+"rank": 1084
+},
+{
+"id": "libduel_draw:09a71a00",
+"size": 48,
+"module": "libduel_draw",
+"name": "",
+"us_name": "help_font_white",
+"rank": 1085
+},
+{
+"id": "libduel_draw:09a71a30",
+"size": 48,
+"module": "libduel_draw",
+"name": "",
+"us_name": "help_font_black",
+"rank": 1086
+},
+{
+"id": "libduel_draw:09a724d4",
+"size": 192,
+"module": "libduel_draw",
+"name": "",
+"us_name": "hidx_scrollbar",
+"rank": 1087
+},
+{
+"id": "libduel_draw:09a72eb8",
+"size": 92,
+"module": "libduel_draw",
+"name": "",
+"us_name": "htext_set_image",
+"rank": 1088
+},
+{
+"id": "libduel_draw:09a740f4",
+"size": 140,
+"module": "libduel_draw",
+"name": "",
+"us_name": "hscene_image_done",
+"rank": 1089
+},
+{
+"id": "libduel_draw:09a74fbc",
+"size": 56,
+"module": "libduel_draw",
+"name": "",
+"us_name": "voice_stop",
+"rank": 1090
+},
+{
+"id": "libduel_draw:09a75e68",
+"size": 192,
+"module": "libduel_draw",
+"name": "",
+"us_name": "declare_draw_item",
+"rank": 1091
+},
+{
+"id": "libduel_draw:09a77df8",
+"size": 176,
+"module": "libduel_draw",
+"name": "",
+"us_name": "opt_init",
+"rank": 1092
+},
+{
+"id": "libduel_draw:09a7a288",
+"size": 100,
+"module": "libduel_draw",
+"name": "",
+"us_name": "guide_text_size",
+"rank": 1093
+},
+{
+"id": "libduel_eng:09e99344",
+"size": 192,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_ev_flush",
+"rank": 1094
+},
+{
+"id": "libduel_eng:09eb1160",
+"size": 108,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0884AD40",
+"rank": 1096
+},
+{
+"id": "libduel_eng:09ed5934",
+"size": 188,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0886F720",
+"rank": 1107
+},
+{
+"id": "libduel_eng:09ed8598",
+"size": 164,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08872434",
+"rank": 1113
+},
+{
+"id": "libduel_eng:09ed9210",
+"size": 152,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088730B8",
+"rank": 1118
+},
+{
+"id": "libduel_eng:09eda0ac",
+"size": 184,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08873FC0",
+"rank": 1124
+},
+{
+"id": "libduel_eng:09edd418",
+"size": 184,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088774AC",
+"rank": 1144
+},
+{
+"id": "libduel_eng:09edfc88",
+"size": 136,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_08879E20",
+"rank": 1152
+},
+{
+"id": "libduel_eng:09ee1d90",
+"size": 196,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_0887BFA4",
+"rank": 1161
+},
+{
+"id": "libduel_eng:09f27870",
+"size": 172,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088C3348",
+"rank": 1164
+},
+{
+"id": "libduel_eng:09f2dce4",
+"size": 136,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088C97F0",
+"rank": 1172
+},
+{
+"id": "libduel_eng:09f2ff90",
+"size": 192,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_088CBAA4",
+"rank": 1174
+},
+{
+"id": "libduel_eng:09f37178",
+"size": 164,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_req_088D2C9C",
+"rank": 1176
+},
+{
+"id": "libduel_eng:09f37620",
+"size": 172,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_req_088D3144",
+"rank": 1177
+},
+{
+"id": "libduel_eng:09f3cf94",
+"size": 168,
+"module": "libduel_eng",
+"name": "",
+"us_name": "duel_req_order",
+"rank": 1181
+},
+{
+"id": "BOOT:0884c2fc",
+"size": 308,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1911",
+"rank": 1195
+},
+{
+"id": "BOOT:0884c6ec",
+"size": 284,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_198c",
+"rank": 1196
+},
+{
+"id": "BOOT:0884c808",
+"size": 344,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1a6f",
+"rank": 1197
+},
+{
+"id": "BOOT:0884cd64",
+"size": 236,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1a5c",
+"rank": 1198
+},
+{
+"id": "BOOT:0884e01c",
+"size": 320,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_1909",
+"rank": 1199
+},
+{
+"id": "BOOT:0884e2ec",
+"size": 272,
+"module": "BOOT",
+"name": "",
+"us_name": "card_is_in_group_132b",
+"rank": 1200
+},
+{
+"id": "BOOT:0881a4a0",
+"size": 128,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_sign_float",
+"rank": 1267
+},
+{
+"id": "BOOT:0881a520",
+"size": 112,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_sign_int",
+"rank": 1268
+},
+{
+"id": "BOOT:0881a5dc",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_ceil",
+"rank": 1273
+},
+{
+"id": "BOOT:0881a5fc",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_trunc",
+"rank": 1274
+},
+{
+"id": "BOOT:0881a61c",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_round",
+"rank": 1275
+},
+{
+"id": "BOOT:0881a63c",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_floor",
+"rank": 1276
+},
+{
+"id": "BOOT:0881a65c",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_from_ivec",
+"rank": 1277
+},
+{
+"id": "BOOT:0881a67c",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_add",
+"rank": 1278
+},
+{
+"id": "BOOT:0881a6a4",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_sub",
+"rank": 1279
+},
+{
+"id": "BOOT:0881a6cc",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_mul",
+"rank": 1280
+},
+{
+"id": "BOOT:0881a6f4",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_div",
+"rank": 1281
+},
+{
+"id": "BOOT:0881a71c",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_neg",
+"rank": 1282
+},
+{
+"id": "BOOT:0881a73c",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_abs",
+"rank": 1283
+},
+{
+"id": "BOOT:0881a75c",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_lerp",
+"rank": 1284
+},
+{
+"id": "BOOT:0881a794",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_scale",
+"rank": 1285
+},
+{
+"id": "BOOT:0881a828",
+"size": 60,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_clamp",
+"rank": 1286
+},
+{
+"id": "BOOT:0881a864",
+"size": 72,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_max",
+"rank": 1287
+},
+{
+"id": "BOOT:0881a8ac",
+"size": 72,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_min",
+"rank": 1288
+},
+{
+"id": "BOOT:0881a8f4",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_dot",
+"rank": 1289
+},
+{
+"id": "BOOT:0881a924",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_average",
+"rank": 1291
+},
+{
+"id": "BOOT:0881a980",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_normalize",
+"rank": 1292
+},
+{
+"id": "BOOT:0881a9b8",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "vec2_length",
+"rank": 1293
+},
+{
+"id": "BOOT:0881ab30",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_copy",
+"rank": 1295
+},
+{
+"id": "BOOT:0881ab7c",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_ceil",
+"rank": 1298
+},
+{
+"id": "BOOT:0881aba4",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_trunc",
+"rank": 1299
+},
+{
+"id": "BOOT:0881abcc",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_round",
+"rank": 1300
+},
+{
+"id": "BOOT:0881abf4",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_floor",
+"rank": 1301
+},
+{
+"id": "BOOT:0881ac1c",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_from_ivec",
+"rank": 1302
+},
+{
+"id": "BOOT:0881ac48",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_add",
+"rank": 1303
+},
+{
+"id": "BOOT:0881ac7c",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_sub",
+"rank": 1304
+},
+{
+"id": "BOOT:0881acb0",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_mul",
+"rank": 1305
+},
+{
+"id": "BOOT:0881ace4",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_div",
+"rank": 1306
+},
+{
+"id": "BOOT:0881ad74",
+"size": 68,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_lerp",
+"rank": 1309
+},
+{
+"id": "BOOT:0881ae40",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_scale",
+"rank": 1310
+},
+{
+"id": "BOOT:0881ae70",
+"size": 68,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_clamp",
+"rank": 1311
+},
+{
+"id": "BOOT:0881aeb4",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_max",
+"rank": 1312
+},
+{
+"id": "BOOT:0881aee8",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_min",
+"rank": 1313
+},
+{
+"id": "BOOT:0881af1c",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_dot",
+"rank": 1314
+},
+{
+"id": "BOOT:0881af4c",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_cross_nw",
+"rank": 1315
+},
+{
+"id": "BOOT:0881af80",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_funnel",
+"rank": 1316
+},
+{
+"id": "BOOT:0881afa4",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_average",
+"rank": 1317
+},
+{
+"id": "BOOT:0881b018",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_sign_float",
+"rank": 1318
+},
+{
+"id": "BOOT:0881b040",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_sign_int",
+"rank": 1319
+},
+{
+"id": "BOOT:0881b06c",
+"size": 64,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_normalize",
+"rank": 1320
+},
+{
+"id": "BOOT:0881b0ac",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_length",
+"rank": 1321
+},
+{
+"id": "BOOT:0881b270",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_copy",
+"rank": 1324
+},
+{
+"id": "BOOT:0881b2cc",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_ceil",
+"rank": 1327
+},
+{
+"id": "BOOT:0881b2e4",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_trunc",
+"rank": 1328
+},
+{
+"id": "BOOT:0881b2fc",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_round",
+"rank": 1329
+},
+{
+"id": "BOOT:0881b314",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_floor",
+"rank": 1330
+},
+{
+"id": "BOOT:0881b32c",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_from_ivec",
+"rank": 1331
+},
+{
+"id": "BOOT:0881b344",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_add",
+"rank": 1332
+},
+{
+"id": "BOOT:0881b360",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_add_w",
+"rank": 1333
+},
+{
+"id": "BOOT:0881b37c",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_sub",
+"rank": 1334
+},
+{
+"id": "BOOT:0881b398",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_sub_w",
+"rank": 1335
+},
+{
+"id": "BOOT:0881b3b4",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_mul",
+"rank": 1336
+},
+{
+"id": "BOOT:0881b3d0",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_mul_w",
+"rank": 1337
+},
+{
+"id": "BOOT:0881b3ec",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_div",
+"rank": 1338
+},
+{
+"id": "BOOT:0881b408",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_div_w",
+"rank": 1339
+},
+{
+"id": "BOOT:0881b49c",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_lerp",
+"rank": 1342
+},
+{
+"id": "BOOT:0881b4c8",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_lerp_w",
+"rank": 1343
+},
+{
+"id": "BOOT:0881b5b8",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_scale",
+"rank": 1344
+},
+{
+"id": "BOOT:0881b5d8",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_scale_w",
+"rank": 1345
+},
+{
+"id": "BOOT:0881b5f8",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_clamp",
+"rank": 1346
+},
+{
+"id": "BOOT:0881b62c",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_clamp_xyz",
+"rank": 1347
+},
+{
+"id": "BOOT:0881b660",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_max",
+"rank": 1348
+},
+{
+"id": "BOOT:0881b67c",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_min",
+"rank": 1349
+},
+{
+"id": "BOOT:0881b698",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_dot",
+"rank": 1350
+},
+{
+"id": "BOOT:0881b6b8",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_dot2",
+"rank": 1351
+},
+{
+"id": "BOOT:0881b6d8",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_cross",
+"rank": 1352
+},
+{
+"id": "BOOT:0881b6f8",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_funnel",
+"rank": 1353
+},
+{
+"id": "BOOT:0881b714",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_average",
+"rank": 1354
+},
+{
+"id": "BOOT:0881b778",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_sign_float",
+"rank": 1355
+},
+{
+"id": "BOOT:0881b790",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_sign_int",
+"rank": 1356
+},
+{
+"id": "BOOT:0881b7ac",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_normalize",
+"rank": 1357
+},
+{
+"id": "BOOT:0881b7dc",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "vec3_normalize2",
+"rank": 1358
+},
+{
+"id": "BOOT:0881b80c",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_normalize_phase",
+"rank": 1359
+},
+{
+"id": "BOOT:0881b844",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_length_xyz",
+"rank": 1360
+},
+{
+"id": "BOOT:0881b974",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "mat2_identity",
+"rank": 1361
+},
+{
+"id": "BOOT:0881b9ec",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "mat2_transform",
+"rank": 1363
+},
+{
+"id": "BOOT:0881ba1c",
+"size": 64,
+"module": "BOOT",
+"name": "",
+"us_name": "mat2_mul",
+"rank": 1364
+},
+{
+"id": "BOOT:0881bab0",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "mat2_transpose",
+"rank": 1365
+},
+{
+"id": "BOOT:0881bad8",
+"size": 84,
+"module": "BOOT",
+"name": "",
+"us_name": "mat2_rot_z",
+"rank": 1366
+},
+{
+"id": "BOOT:0881bb74",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "mat2_determinant",
+"rank": 1368
+},
+{
+"id": "BOOT:0881bb9c",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "mat2_adjoint",
+"rank": 1369
+},
+{
+"id": "BOOT:0881bbcc",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_identity",
+"rank": 1370
+},
+{
+"id": "BOOT:0881bc00",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_zero",
+"rank": 1371
+},
+{
+"id": "BOOT:0881bc80",
+"size": 76,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_transform_vec3",
+"rank": 1373
+},
+{
+"id": "BOOT:0881bccc",
+"size": 124,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_mul",
+"rank": 1374
+},
+{
+"id": "BOOT:0881bd48",
+"size": 96,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_scale",
+"rank": 1375
+},
+{
+"id": "BOOT:0881bdfc",
+"size": 128,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_rot_z",
+"rank": 1377
+},
+{
+"id": "BOOT:0881be7c",
+"size": 128,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_rot_y",
+"rank": 1378
+},
+{
+"id": "BOOT:0881befc",
+"size": 128,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_rot_x",
+"rank": 1379
+},
+{
+"id": "BOOT:0881c168",
+"size": 92,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_determinant",
+"rank": 1381
+},
+{
+"id": "BOOT:0881c1c4",
+"size": 156,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_adjoint",
+"rank": 1382
+},
+{
+"id": "BOOT:0881c348",
+"size": 120,
+"module": "BOOT",
+"name": "",
+"us_name": "mat3_normalize",
+"rank": 1383
+},
+{
+"id": "BOOT:0881c3c0",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_identity",
+"rank": 1384
+},
+{
+"id": "BOOT:0881c3e0",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_zero",
+"rank": 1385
+},
+{
+"id": "BOOT:0881c444",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_set_transfer",
+"rank": 1387
+},
+{
+"id": "BOOT:0881c494",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_transform_vec4",
+"rank": 1388
+},
+{
+"id": "BOOT:0881c50c",
+"size": 64,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_mul",
+"rank": 1389
+},
+{
+"id": "BOOT:0881c54c",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_scale",
+"rank": 1390
+},
+{
+"id": "BOOT:0881c584",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_transpose",
+"rank": 1391
+},
+{
+"id": "BOOT:0881c5b0",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_inverse_ortho",
+"rank": 1392
+},
+{
+"id": "BOOT:0881c5e8",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_translate",
+"rank": 1393
+},
+{
+"id": "BOOT:0881c61c",
+"size": 92,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_mul_rot_z",
+"rank": 1394
+},
+{
+"id": "BOOT:0881c678",
+"size": 92,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_mul_rot_y",
+"rank": 1395
+},
+{
+"id": "BOOT:0881c6d4",
+"size": 92,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_mul_rot_x",
+"rank": 1396
+},
+{
+"id": "BOOT:0881c8d4",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_trace",
+"rank": 1397
+},
+{
+"id": "BOOT:0881ccfc",
+"size": 84,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_orthonormalize",
+"rank": 1398
+},
+{
+"id": "BOOT:0881cd50",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "fabsf_vfpu",
+"rank": 1399
+},
+{
+"id": "BOOT:0881cd70",
+"size": 88,
+"module": "BOOT",
+"name": "",
+"us_name": "acosf_vfpu",
+"rank": 1400
+},
+{
+"id": "BOOT:0881cdc8",
+"size": 84,
+"module": "BOOT",
+"name": "",
+"us_name": "asinf_vfpu",
+"rank": 1401
+},
+{
+"id": "BOOT:0881cf90",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "ceilf_vfpu",
+"rank": 1402
+},
+{
+"id": "BOOT:0881cfb4",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "cosf_vfpu",
+"rank": 1403
+},
+{
+"id": "BOOT:0881cfdc",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "expf_vfpu",
+"rank": 1404
+},
+{
+"id": "BOOT:0881d004",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "floorf_vfpu",
+"rank": 1405
+},
+{
+"id": "BOOT:0881d028",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "logf_vfpu",
+"rank": 1406
+},
+{
+"id": "BOOT:0881d050",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "log2f_vfpu",
+"rank": 1407
+},
+{
+"id": "BOOT:0881d070",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "log10f_vfpu",
+"rank": 1408
+},
+{
+"id": "BOOT:0881d098",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "fmaxf_vfpu",
+"rank": 1409
+},
+{
+"id": "BOOT:0881d0c0",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "fminf_vfpu",
+"rank": 1410
+},
+{
+"id": "BOOT:0881d0e8",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "powf_vfpu",
+"rank": 1411
+},
+{
+"id": "BOOT:0881d118",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "exp2f_vfpu",
+"rank": 1412
+},
+{
+"id": "BOOT:0881d138",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "roundf_vfpu",
+"rank": 1413
+},
+{
+"id": "BOOT:0881d15c",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "rsqrtf",
+"rank": 1414
+},
+{
+"id": "BOOT:0881d17c",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "sinf_vfpu",
+"rank": 1415
+},
+{
+"id": "BOOT:0881d1a4",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "sqrtf_vfpu",
+"rank": 1416
+},
+{
+"id": "BOOT:0881d1c4",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "tanf_vfpu",
+"rank": 1417
+},
+{
+"id": "BOOT:0881d1f0",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "truncf_vfpu",
+"rank": 1418
+},
+{
+"id": "BOOT:0881d214",
+"size": 180,
+"module": "BOOT",
+"name": "",
+"us_name": "color_to_565",
+"rank": 1419
+},
+{
+"id": "BOOT:0881d2f4",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "color_copy",
+"rank": 1422
+},
+{
+"id": "BOOT:0881d334",
+"size": 36,
+"module": "BOOT",
+"name": "",
+"us_name": "color_pack",
+"rank": 1424
+},
+{
+"id": "BOOT:0881d358",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "color_to_4444",
+"rank": 1425
+},
+{
+"id": "BOOT:0881d390",
+"size": 72,
+"module": "BOOT",
+"name": "",
+"us_name": "color_to_5551",
+"rank": 1426
+},
+{
+"id": "BOOT:0881d3d8",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_unpack",
+"rank": 1427
+},
+{
+"id": "BOOT:0881d3f4",
+"size": 72,
+"module": "BOOT",
+"name": "",
+"us_name": "color_from_4444",
+"rank": 1428
+},
+{
+"id": "BOOT:0881d43c",
+"size": 80,
+"module": "BOOT",
+"name": "",
+"us_name": "color_from_5551",
+"rank": 1429
+},
+{
+"id": "BOOT:0881d48c",
+"size": 92,
+"module": "BOOT",
+"name": "",
+"us_name": "color_from_565",
+"rank": 1430
+},
+{
+"id": "BOOT:0881d4e8",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_add",
+"rank": 1431
+},
+{
+"id": "BOOT:0881d504",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_add_rgb",
+"rank": 1432
+},
+{
+"id": "BOOT:0881d520",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_sub",
+"rank": 1433
+},
+{
+"id": "BOOT:0881d53c",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_sub_rgb",
+"rank": 1434
+},
+{
+"id": "BOOT:0881d558",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_mul",
+"rank": 1435
+},
+{
+"id": "BOOT:0881d574",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_mul_rgb",
+"rank": 1436
+},
+{
+"id": "BOOT:0881d590",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "color_neg",
+"rank": 1437
+},
+{
+"id": "BOOT:0881d5a8",
+"size": 24,
+"module": "BOOT",
+"name": "",
+"us_name": "color_neg_rgb",
+"rank": 1438
+},
+{
+"id": "BOOT:0881d5c0",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "vec4_lerp2",
+"rank": 1439
+},
+{
+"id": "BOOT:0881d5ec",
+"size": 44,
+"module": "BOOT",
+"name": "",
+"us_name": "color_lerp_rgb",
+"rank": 1440
+},
+{
+"id": "BOOT:0881d618",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "color_scale",
+"rank": 1441
+},
+{
+"id": "BOOT:0881d638",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "color_scale_rgb",
+"rank": 1442
+},
+{
+"id": "BOOT:0881d658",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "color_clamp",
+"rank": 1443
+},
+{
+"id": "BOOT:0881d68c",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "color_clamp_rgb",
+"rank": 1444
+},
+{
+"id": "BOOT:0881d6c0",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_max",
+"rank": 1445
+},
+{
+"id": "BOOT:0881d6dc",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "color_min",
+"rank": 1446
+},
+{
+"id": "BOOT:0881d6f8",
+"size": 32,
+"module": "BOOT",
+"name": "",
+"us_name": "color_equal",
+"rank": 1447
+},
+{
+"id": "BOOT:0881d740",
+"size": 52,
+"module": "BOOT",
+"name": "",
+"us_name": "color_normalize",
+"rank": 1448
+},
+{
+"id": "BOOT:0881d774",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "color_normalize_rgb",
+"rank": 1449
+},
+{
+"id": "BOOT:0881d7ac",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "vrand_peekf",
+"rank": 1450
+},
+{
+"id": "BOOT:0881d7dc",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vrand_float",
+"rank": 1451
+},
+{
+"id": "BOOT:0881d804",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vrand_pi",
+"rank": 1452
+},
+{
+"id": "BOOT:0881d82c",
+"size": 40,
+"module": "BOOT",
+"name": "",
+"us_name": "vrand_2_pi",
+"rank": 1453
+},
+{
+"id": "BOOT:0881d854",
+"size": 28,
+"module": "BOOT",
+"name": "",
+"us_name": "vrand_color",
+"rank": 1454
+},
+{
+"id": "BOOT:0881d870",
+"size": 56,
+"module": "BOOT",
+"name": "",
+"us_name": "vrand_int",
+"rank": 1455
+},
+{
+"id": "BOOT:0881da34",
+"size": 140,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_view",
+"rank": 1456
+},
+{
+"id": "BOOT:0881dac0",
+"size": 132,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_perspective",
+"rank": 1457
+},
+{
+"id": "BOOT:0881db44",
+"size": 140,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_ortho",
+"rank": 1458
+},
+{
+"id": "BOOT:0881de00",
+"size": 48,
+"module": "BOOT",
+"name": "",
+"us_name": "mat4_project",
+"rank": 1459
+}
+]
+}

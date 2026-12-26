@@ -1,0 +1,1744 @@
+{
+ "project": "Tag Force Decomp",
+ "game": "Yu-Gi-Oh! GX Tag Force (PSP, EU, ULES-00600 v1.01)",
+ "cpu": "MIPS Allegrex",
+ "updated": "2026-12-26T22:02:26+00:00",
+ "claim_hours": 72,
+ "claims_repo": "SLADJANDROO/tagforce-decomp",
+ "totals": {
+  "functions": 10851,
+  "functions_done": 3569,
+  "bytes": 2969304,
+  "bytes_done": 490636,
+  "claimed": 0,
+  "identified": 8122,
+  "identified_todo": 5341,
+  "review": 19,
+  "working": 0
+ },
+ "today": 0,
+ "claimable_now": 7263,
+ "modules": [
+  {
+   "module": "BOOT",
+   "area": "Resident engine (ehsys): text, graphics, windows, files, sound",
+   "file": "SYSDIR/BOOT.BIN",
+   "runtime_name": "BOOT",
+   "base": "08804000",
+   "variants": [
+    "BOOT"
+   ],
+   "functions": 2108,
+   "done": 1088,
+   "bytes": 428364,
+   "bytes_done": 102480,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libcardalbum",
+   "area": "Card album (collection)",
+   "file": "USRDIR/gmodule/libcardalbum.prx",
+   "runtime_name": "libcardalbum",
+   "base": "08efca00",
+   "variants": [
+    "libcardalbum",
+    "libcardalbum_08eeb400"
+   ],
+   "functions": 68,
+   "done": 0,
+   "bytes": 23472,
+   "bytes_done": 0,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libcharalist",
+   "area": "Story character selection",
+   "file": "USRDIR/gmodule/libcharalist.prx",
+   "runtime_name": "libcharalist_08eeb400",
+   "base": "08eeb400",
+   "variants": [
+    "libcharalist",
+    "libcharalist_08eeb400"
+   ],
+   "functions": 50,
+   "done": 13,
+   "bytes": 25420,
+   "bytes_done": 4424,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libconv_machine",
+   "area": "Conversion machine",
+   "file": "USRDIR/gmodule/libconv_machine.prx",
+   "runtime_name": "libconv_machine",
+   "base": "08efca00",
+   "variants": [
+    "libconv_machine"
+   ],
+   "functions": 47,
+   "done": 47,
+   "bytes": 19128,
+   "bytes_done": 19128,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libdeck",
+   "area": "Deck Edit",
+   "file": "USRDIR/gmodule/libdeck.prx",
+   "runtime_name": "libdeck",
+   "base": "08efca00",
+   "variants": [
+    "libdeck"
+   ],
+   "functions": 325,
+   "done": 0,
+   "bytes": 109004,
+   "bytes_done": 0,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libdeck_swap",
+   "area": "Partner deck swap",
+   "file": "USRDIR/gmodule/libdeck_swap.prx",
+   "runtime_name": "libdeck_swap",
+   "base": "08efca00",
+   "variants": [
+    "libdeck_swap"
+   ],
+   "functions": 204,
+   "done": 0,
+   "bytes": 72420,
+   "bytes_done": 0,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libdeck_tutorial",
+   "area": "Deck building tutorial",
+   "file": "USRDIR/gmodule/libdeck_tutorial.prx",
+   "runtime_name": "libdeck_tutorial",
+   "base": "08efca00",
+   "variants": [
+    "libdeck_tutorial"
+   ],
+   "functions": 293,
+   "done": 0,
+   "bytes": 103416,
+   "bytes_done": 0,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libduel_draw",
+   "area": "Duel presentation: field, cards, animations",
+   "file": "USRDIR/gmodule/libduel_draw.prx",
+   "runtime_name": "libduel_draw",
+   "base": "09a15300",
+   "variants": [
+    "libduel_draw"
+   ],
+   "functions": 1601,
+   "done": 224,
+   "bytes": 416336,
+   "bytes_done": 14688,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libduel_eng",
+   "area": "Duel rules and card effects",
+   "file": "USRDIR/gmodule/libduel_eng.prx",
+   "runtime_name": "libduel_eng",
+   "base": "09e6b800",
+   "variants": [
+    "libduel_eng"
+   ],
+   "functions": 3348,
+   "done": 1499,
+   "bytes": 1024536,
+   "bytes_done": 156228,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libduel_mgr",
+   "area": "Duel result screen",
+   "file": "USRDIR/gmodule/libduel_mgr.prx",
+   "runtime_name": "libduel_mgr",
+   "base": "08efca00",
+   "variants": [
+    "libduel_mgr"
+   ],
+   "functions": 158,
+   "done": 41,
+   "bytes": 72188,
+   "bytes_done": 24500,
+   "claimed": 0,
+   "review": 7,
+   "working": 0
+  },
+  {
+   "module": "libduelrecord",
+   "area": "Duel ranking",
+   "file": "USRDIR/gmodule/libduelrecord.prx",
+   "runtime_name": "libduelrecord_08eeb400",
+   "base": "08eeb400",
+   "variants": [
+    "libduelrecord",
+    "libduelrecord_08eeb400"
+   ],
+   "functions": 27,
+   "done": 27,
+   "bytes": 10820,
+   "bytes_done": 10820,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libfield",
+   "area": "Story map and 3D field",
+   "file": "USRDIR/gmodule/libfield.prx",
+   "runtime_name": "libfield",
+   "base": "091c4600",
+   "variants": [
+    "libfield"
+   ],
+   "functions": 656,
+   "done": 203,
+   "bytes": 167744,
+   "bytes_done": 52992,
+   "claimed": 0,
+   "review": 8,
+   "working": 0
+  },
+  {
+   "module": "libhtml_view",
+   "area": "Help pages viewer",
+   "file": "USRDIR/gmodule/libhtml_view.prx",
+   "runtime_name": "libhtml_view",
+   "base": "08efca00",
+   "variants": [
+    "libhtml_view"
+   ],
+   "functions": 16,
+   "done": 16,
+   "bytes": 2036,
+   "bytes_done": 2036,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "liblabo",
+   "area": "Labo",
+   "file": "USRDIR/gmodule/liblabo.prx",
+   "runtime_name": "liblabo",
+   "base": "08efca00",
+   "variants": [
+    "liblabo"
+   ],
+   "functions": 13,
+   "done": 13,
+   "bytes": 5368,
+   "bytes_done": 5368,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "liblimitlist",
+   "area": "Forbidden/limited list",
+   "file": "USRDIR/gmodule/liblimitlist.prx",
+   "runtime_name": "liblimitlist",
+   "base": "08efca00",
+   "variants": [
+    "liblimitlist",
+    "liblimitlist_08eeb400"
+   ],
+   "functions": 62,
+   "done": 0,
+   "bytes": 21980,
+   "bytes_done": 0,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libpassword",
+   "area": "Card password entry",
+   "file": "USRDIR/gmodule/libpassword.prx",
+   "runtime_name": "libpassword",
+   "base": "08efca00",
+   "variants": [
+    "libpassword"
+   ],
+   "functions": 33,
+   "done": 33,
+   "bytes": 14544,
+   "bytes_done": 14544,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "librecipe_viewer",
+   "area": "Deck recipe viewer",
+   "file": "USRDIR/gmodule/librecipe_viewer.prx",
+   "runtime_name": "librecipe_viewer",
+   "base": "08efca00",
+   "variants": [
+    "librecipe_viewer",
+    "librecipe_viewer_08eeb400"
+   ],
+   "functions": 69,
+   "done": 0,
+   "bytes": 27180,
+   "bytes_done": 0,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libselect_card",
+   "area": "Card selection screens",
+   "file": "USRDIR/gmodule/libselect_card.prx",
+   "runtime_name": "libselect_card",
+   "base": "08efca00",
+   "variants": [
+    "libselect_card"
+   ],
+   "functions": 207,
+   "done": 0,
+   "bytes": 77604,
+   "bytes_done": 0,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libshop",
+   "area": "Card shop",
+   "file": "USRDIR/gmodule/libshop.prx",
+   "runtime_name": "libshop",
+   "base": "091c4600",
+   "variants": [
+    "libshop"
+   ],
+   "functions": 223,
+   "done": 0,
+   "bytes": 83512,
+   "bytes_done": 0,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libstory",
+   "area": "Story mode flow: calendar, partners, places",
+   "file": "USRDIR/gmodule/libstory.prx",
+   "runtime_name": "libstory",
+   "base": "08efca00",
+   "variants": [
+    "libstory"
+   ],
+   "functions": 676,
+   "done": 141,
+   "bytes": 81496,
+   "bytes_done": 16404,
+   "claimed": 0,
+   "review": 4,
+   "working": 0
+  },
+  {
+   "module": "libtitle",
+   "area": "Logo, opening, title screen and main menus",
+   "file": "USRDIR/gmodule/libtitle.prx",
+   "runtime_name": "libtitle",
+   "base": "08efca00",
+   "variants": [
+    "libtitle"
+   ],
+   "functions": 439,
+   "done": 198,
+   "bytes": 143772,
+   "bytes_done": 57376,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libtutorial",
+   "area": "Duel tutorial",
+   "file": "USRDIR/gmodule/libtutorial.prx",
+   "runtime_name": "libtutorial",
+   "base": "08efca00",
+   "variants": [
+    "libtutorial",
+    "libtutorial_09f7e200"
+   ],
+   "functions": 202,
+   "done": 0,
+   "bytes": 29316,
+   "bytes_done": 0,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  },
+  {
+   "module": "libtutoriallist",
+   "area": "Tutorial list",
+   "file": "USRDIR/gmodule/libtutoriallist.prx",
+   "runtime_name": "libtutoriallist",
+   "base": "08efca00",
+   "variants": [
+    "libtutoriallist",
+    "libtutoriallist_08eeb400"
+   ],
+   "functions": 26,
+   "done": 26,
+   "bytes": 9648,
+   "bytes_done": 9648,
+   "claimed": 0,
+   "review": 0,
+   "working": 0
+  }
+ ],
+ "bands": [
+  {
+   "band": "under 32 B",
+   "total": 1335,
+   "open": 687
+  },
+  {
+   "band": "32-200 B",
+   "total": 5226,
+   "open": 2796
+  },
+  {
+   "band": "200-600 B",
+   "total": 3211,
+   "open": 2847
+  },
+  {
+   "band": "600 B-2 KB",
+   "total": 951,
+   "open": 834
+  },
+  {
+   "band": "2 KB and up",
+   "total": 128,
+   "open": 118
+  }
+ ],
+ "leaderboard": [
+  {
+   "user": "upstream",
+   "functions": 691,
+   "bytes": 187132
+  },
+  {
+   "user": "SyrusKyury",
+   "functions": 1387,
+   "bytes": 153380
+  },
+  {
+   "user": "SLADJANDROO",
+   "functions": 1236,
+   "bytes": 130360
+  },
+  {
+   "user": "norym-hyacinthum",
+   "functions": 153,
+   "bytes": 13572
+  },
+  {
+   "user": "AnemoneTako",
+   "functions": 100,
+   "bytes": 6032
+  },
+  {
+   "user": "Chill-Guy-Hub",
+   "functions": 2,
+   "bytes": 160
+  }
+ ],
+ "models": [
+  {
+   "model": "GPT-6.2",
+   "functions": 575
+  },
+  {
+   "model": "GPT-6",
+   "functions": 76
+  },
+  {
+   "model": "unknown",
+   "functions": 51
+  },
+  {
+   "model": "gpt-6",
+   "functions": 49
+  },
+  {
+   "model": "gpt-6-codex",
+   "functions": 23
+  },
+  {
+   "model": "gpt-6-luna",
+   "functions": 22
+  },
+  {
+   "model": "auto",
+   "functions": 19
+  },
+  {
+   "model": "claude-opus-5-5",
+   "functions": 10
+  }
+ ],
+ "active_claims": [],
+ "module_claims": [],
+ "finished_claims": [
+  145
+ ],
+ "recent_claims": [
+  {
+   "issue": 146,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/146",
+   "user": "Chill-Guy-Hub",
+   "model": "unknown",
+   "now": "",
+   "what": "libstory:08f0ef0c libstory:08f0ef4c",
+   "created": "2026-12-22T18:38:14Z",
+   "updated": "2026-12-22T18:44:51Z",
+   "state": "expired"
+  },
+  {
+   "issue": 145,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/145",
+   "user": "Chill-Guy-Hub",
+   "model": "unknown",
+   "now": "",
+   "what": "libfield:091ddcbc libfield:091ddd08",
+   "created": "2026-12-22T18:33:21Z",
+   "updated": "2026-12-22T18:44:52Z",
+   "state": "finished"
+  },
+  {
+   "issue": 144,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/144",
+   "user": "Chill-Guy-Hub",
+   "model": "unknown",
+   "now": "",
+   "what": "libfield:091c7014 libfield:091c70ac",
+   "created": "2026-12-22T18:28:07Z",
+   "updated": "2026-12-22T18:44:53Z",
+   "state": "expired"
+  },
+  {
+   "issue": 143,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/143",
+   "user": "Chill-Guy-Hub",
+   "model": "unknown",
+   "now": "",
+   "what": "libfield:091cc628 libfield:091cc6d4",
+   "created": "2026-12-22T17:49:00Z",
+   "updated": "2026-12-22T18:44:54Z",
+   "state": "expired"
+  },
+  {
+   "issue": 142,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/142",
+   "user": "Chill-Guy-Hub",
+   "model": "unknown",
+   "now": "",
+   "what": "libstory:08f01ad0 libstory:08f01b60",
+   "created": "2026-12-22T17:37:04Z",
+   "updated": "2026-12-22T18:44:56Z",
+   "state": "expired"
+  },
+  {
+   "issue": 141,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/141",
+   "user": "Chill-Guy-Hub",
+   "model": "codex-gpt-6",
+   "now": "",
+   "what": "libfield:091cccb8 libfield:091ccd44 libfield:091ccdd4 libfield:091ccbc4",
+   "created": "2026-12-22T17:28:22Z",
+   "updated": "2026-12-22T18:44:57Z",
+   "state": "expired"
+  },
+  {
+   "issue": 140,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/140",
+   "user": "Chill-Guy-Hub",
+   "model": "codex-gpt-6",
+   "now": "",
+   "what": "libduel_mgr:08efebdc libduel_mgr:08eff020 libduel_mgr:08eff0e4",
+   "created": "2026-12-22T17:09:10Z",
+   "updated": "2026-12-22T18:44:59Z",
+   "state": "expired"
+  },
+  {
+   "issue": 139,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/139",
+   "user": "Chill-Guy-Hub",
+   "model": "codex-gpt-6",
+   "now": "",
+   "what": "libduel_mgr:08efeaa4 libduel_mgr:08efeab8 libduel_mgr:08efeb10 libduel_mgr:08efeb58",
+   "created": "2026-12-22T16:19:53Z",
+   "updated": "2026-12-22T18:45:00Z",
+   "state": "expired"
+  },
+  {
+   "issue": 138,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/138",
+   "user": "SyrusKyury",
+   "model": "claude-sonnet-5-5",
+   "now": "Batch 03 of three (batches 01 and 02 merged: #319, #321). The remaining six functions are the drawing routines.",
+   "what": "libtutoriallist:*",
+   "created": "2026-12-20T10:37:28Z",
+   "updated": "2026-12-20T11:55:50Z",
+   "state": "closed"
+  },
+  {
+   "issue": 137,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/137",
+   "user": "AnemoneTako",
+   "model": "claude-opus-5-5",
+   "now": "writing 100 small libduel_draw functions as C++ swaps (10 done locally, 90 in progress); one pull request when they build.",
+   "what": "libduel_draw:*",
+   "created": "2026-12-17T07:03:05Z",
+   "updated": "2026-12-17T07:16:39Z",
+   "state": "expired"
+  },
+  {
+   "issue": 136,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/136",
+   "user": "AnemoneTako",
+   "model": "claude-opus-5-5",
+   "now": "",
+   "what": "libduel_draw:09a2deac libduel_draw:09a2ff1c libduel_draw:09a1f668 libduel_draw:09a20b94 libduel_draw:09a22698 libduel_draw:09a2652c libduel_draw:09a27214 libduel_draw:09a38d30 libduel_draw:09a38d80 libduel_draw:09a2e9f8",
+   "created": "2026-12-16T04:55:47Z",
+   "updated": "2026-12-17T07:03:06Z",
+   "state": "closed"
+  },
+  {
+   "issue": 135,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/135",
+   "user": "SyrusKyury",
+   "model": "claude-sonnet-5-5",
+   "now": "#318 merged. Next: further batches of ten.",
+   "what": "libduel_eng:*",
+   "created": "2026-12-15T19:59:11Z",
+   "updated": "2026-12-20T10:36:36Z",
+   "state": "expired"
+  },
+  {
+   "issue": 134,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/134",
+   "user": "SyrusKyury",
+   "model": "GPT-6",
+   "now": "",
+   "what": "libduel_eng:09eb5eac libduel_eng:09ec29a0",
+   "created": "2026-12-15T19:53:52Z",
+   "updated": "2026-12-15T20:16:59Z",
+   "state": "closed"
+  },
+  {
+   "issue": 133,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/133",
+   "user": "SyrusKyury",
+   "model": "GPT-6",
+   "now": "",
+   "what": "libduel_eng:09f24ff4",
+   "created": "2026-12-15T19:47:03Z",
+   "updated": "2026-12-15T20:16:59Z",
+   "state": "closed"
+  },
+  {
+   "issue": 132,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/132",
+   "user": "SyrusKyury",
+   "model": "GPT-6",
+   "now": "",
+   "what": "libduel_eng:09ed80c0 libduel_eng:09ed943c libduel_eng:09ed9644 libduel_eng:09edc3b8 libduel_eng:09edc88c libduel_eng:09edda00 libduel_eng:09ede150 libduel_eng:09edeb54 libduel_eng:09ee2528",
+   "created": "2026-12-15T19:41:20Z",
+   "updated": "2026-12-15T20:16:59Z",
+   "state": "closed"
+  },
+  {
+   "issue": 131,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/131",
+   "user": "SyrusKyury",
+   "model": "GPT-6",
+   "now": "",
+   "what": "libduel_eng:09ec8444 libduel_eng:09ed32c0 libduel_eng:09ed3ff0 libduel_eng:09ed44cc libduel_eng:09ed4754 libduel_eng:09ed60c0 libduel_eng:09ed6508 libduel_eng:09ed6d28 libduel_eng:09ed72ec libduel_eng:09ed7b2c",
+   "created": "2026-12-15T19:32:41Z",
+   "updated": "2026-12-15T20:16:59Z",
+   "state": "closed"
+  },
+  {
+   "issue": 130,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/130",
+   "user": "SyrusKyury",
+   "model": "GPT-6",
+   "now": "",
+   "what": "libduel_eng:09ebe580 libduel_eng:09ebe884 libduel_eng:09ebfdb8 libduel_eng:09ec17f4 libduel_eng:09ec234c libduel_eng:09ec2fc8 libduel_eng:09ec3edc libduel_eng:09ec3f8c libduel_eng:09ec5814 libduel_eng:09ec5bc8",
+   "created": "2026-12-15T19:26:37Z",
+   "updated": "2026-12-15T20:17:00Z",
+   "state": "closed"
+  },
+  {
+   "issue": 129,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/129",
+   "user": "SyrusKyury",
+   "model": "GPT-6",
+   "now": "",
+   "what": "libduel_eng:09f0e974",
+   "created": "2026-12-15T19:21:27Z",
+   "updated": "2026-12-15T20:17:00Z",
+   "state": "closed"
+  },
+  {
+   "issue": 128,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/128",
+   "user": "SyrusKyury",
+   "model": "GPT-6",
+   "now": "",
+   "what": "libduel_eng:09e76f30 libduel_eng:09e77028 libduel_eng:09e815b0 libduel_eng:09e8214c",
+   "created": "2026-12-15T18:43:40Z",
+   "updated": "2026-12-15T19:21:12Z",
+   "state": "closed"
+  },
+  {
+   "issue": 127,
+   "url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/127",
+   "user": "SyrusKyury",
+   "model": "GPT-6.2",
+   "now": "EU callback context writes and choice dispatch.",
+   "what": "libduel_eng:09ecb404 libduel_eng:09ecce0c libduel_eng:09ece190 libduel_eng:09ecf3e4 libduel_eng:09ed8e40 libduel_eng:09ee1a4c libduel_eng:09efa150 libduel_eng:09efe9e4 libduel_eng:09f006e8 libduel_eng:09f078b4",
+   "created": "2026-12-15T18:15:50Z",
+   "updated": "2026-12-15T18:43:25Z",
+   "state": "closed"
+  }
+ ],
+ "open_prs": [
+  323,
+  324,
+  325,
+  326,
+  327,
+  328,
+  330
+ ],
+ "pull_requests": [
+  {
+   "number": 330,
+   "title": "decomp: lesson duel setup swaps",
+   "user": "Chill-Guy-Hub",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/330",
+   "created": "2026-12-22T18:44:49Z",
+   "updated": "2026-12-23T10:00:04Z",
+   "draft": false,
+   "branch": "decomp-libstory-lesson-duels",
+   "functions": 2
+  },
+  {
+   "number": 328,
+   "title": "decomp: field orthographic scope swaps",
+   "user": "Chill-Guy-Hub",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/328",
+   "created": "2026-12-22T18:30:53Z",
+   "updated": "2026-12-22T18:30:53Z",
+   "draft": false,
+   "branch": "decomp-libfield-ortho-scope",
+   "functions": 2
+  },
+  {
+   "number": 327,
+   "title": "decomp: field GIM resource cleanup swaps",
+   "user": "Chill-Guy-Hub",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/327",
+   "created": "2026-12-22T17:54:27Z",
+   "updated": "2026-12-22T17:54:27Z",
+   "draft": false,
+   "branch": "decomp-libfield-resource-cleanup",
+   "functions": 2
+  },
+  {
+   "number": 326,
+   "title": "decomp: story money operation swaps",
+   "user": "Chill-Guy-Hub",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/326",
+   "created": "2026-12-22T17:46:13Z",
+   "updated": "2026-12-22T17:46:13Z",
+   "draft": false,
+   "branch": "decomp-libstory-money-ops",
+   "functions": 2
+  },
+  {
+   "number": 325,
+   "title": "decomp: field load cancellation swaps",
+   "user": "Chill-Guy-Hub",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/325",
+   "created": "2026-12-22T17:32:23Z",
+   "updated": "2026-12-22T17:32:23Z",
+   "draft": false,
+   "branch": "decomp-libfield-load-cancellations",
+   "functions": 4
+  },
+  {
+   "number": 324,
+   "title": "decomp: duel manager cut-in controls",
+   "user": "Chill-Guy-Hub",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/324",
+   "created": "2026-12-22T17:22:06Z",
+   "updated": "2026-12-22T17:22:06Z",
+   "draft": false,
+   "branch": "decomp-libduel_mgr-cutin-controls",
+   "functions": 3
+  },
+  {
+   "number": 323,
+   "title": "decomp: duel manager event queue",
+   "user": "Chill-Guy-Hub",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/323",
+   "created": "2026-12-22T16:32:53Z",
+   "updated": "2026-12-22T16:32:53Z",
+   "draft": false,
+   "branch": "decomp-libduel_mgr-event-queue",
+   "functions": 4
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "functions_done": 691,
+   "bytes_done": 187132
+  },
+  {
+   "date": "2026-12-13",
+   "functions_done": 1178,
+   "bytes_done": 260848
+  },
+  {
+   "date": "2026-12-14",
+   "functions_done": 2094,
+   "bytes_done": 331200
+  },
+  {
+   "date": "2026-12-15",
+   "functions_done": 2717,
+   "bytes_done": 379276
+  },
+  {
+   "date": "2026-12-16",
+   "functions_done": 2817,
+   "bytes_done": 389820
+  },
+  {
+   "date": "2026-12-17",
+   "functions_done": 2970,
+   "bytes_done": 412732
+  },
+  {
+   "date": "2026-12-18",
+   "functions_done": 2970,
+   "bytes_done": 412732
+  },
+  {
+   "date": "2026-12-19",
+   "functions_done": 3271,
+   "bytes_done": 442528
+  },
+  {
+   "date": "2026-12-20",
+   "functions_done": 3567,
+   "bytes_done": 490476
+  },
+  {
+   "date": "2026-12-21",
+   "functions_done": 3567,
+   "bytes_done": 490476
+  },
+  {
+   "date": "2026-12-22",
+   "functions_done": 3567,
+   "bytes_done": 490476
+  },
+  {
+   "date": "2026-12-23",
+   "functions_done": 3569,
+   "bytes_done": 490636
+  },
+  {
+   "date": "2026-12-24",
+   "functions_done": 3569,
+   "bytes_done": 490636
+  },
+  {
+   "date": "2026-12-25",
+   "functions_done": 3569,
+   "bytes_done": 490636
+  },
+  {
+   "date": "2026-12-26",
+   "functions_done": 3569,
+   "bytes_done": 490636
+  }
+ ],
+ "recent_functions": [
+  {
+   "id": "libfield:091ddd08",
+   "module": "libfield",
+   "swap": "libfield.ReleaseBagWindows",
+   "size": 84,
+   "name": "",
+   "added": "2026-12-23T11:04:15Z",
+   "pr": 329,
+   "by": "Chill-Guy-Hub"
+  },
+  {
+   "id": "libfield:091ddcbc",
+   "module": "libfield",
+   "swap": "libfield.InitializeBagWindows",
+   "size": 76,
+   "name": "",
+   "added": "2026-12-23T11:04:15Z",
+   "pr": 329,
+   "by": "Chill-Guy-Hub"
+  },
+  {
+   "id": "libtutoriallist:08efe164",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.DrawScrollBar",
+   "size": 728,
+   "name": "",
+   "added": "2026-12-20T11:54:21Z",
+   "pr": 322,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efdee0",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.DrawFadingTile",
+   "size": 644,
+   "name": "",
+   "added": "2026-12-20T11:54:21Z",
+   "pr": 322,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efdc54",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.DrawCursorFrame",
+   "size": 652,
+   "name": "",
+   "added": "2026-12-20T11:54:21Z",
+   "pr": 322,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efd9f0",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.DrawEntryPanel",
+   "size": 612,
+   "name": "",
+   "added": "2026-12-20T11:54:21Z",
+   "pr": 322,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efd2f0",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.DrawTabs",
+   "size": 1332,
+   "name": "",
+   "added": "2026-12-20T11:54:21Z",
+   "pr": 322,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efccf4",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.Draw",
+   "size": 1012,
+   "name": "",
+   "added": "2026-12-20T11:54:21Z",
+   "pr": 322,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efebf8",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.HandleInput",
+   "size": 952,
+   "name": "",
+   "added": "2026-12-20T11:30:05Z",
+   "pr": 321,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efe910",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.BuildPages",
+   "size": 744,
+   "name": "",
+   "added": "2026-12-20T11:30:05Z",
+   "pr": 321,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efe894",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.FindKey",
+   "size": 124,
+   "name": "",
+   "added": "2026-12-20T11:30:05Z",
+   "pr": 321,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efe708",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.ResolveKeyedResource",
+   "size": 236,
+   "name": "",
+   "added": "2026-12-20T11:30:05Z",
+   "pr": 321,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efe570",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.TakeFinishedLoad",
+   "size": 168,
+   "name": "",
+   "added": "2026-12-20T11:30:05Z",
+   "pr": 321,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efe43c",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.DrawNumber",
+   "size": 208,
+   "name": "",
+   "added": "2026-12-20T11:30:05Z",
+   "pr": 321,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efd824",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.DrawEntryRow",
+   "size": 460,
+   "name": "",
+   "added": "2026-12-20T11:30:05Z",
+   "pr": 321,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efd1a4",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.DrawTitleBar",
+   "size": 332,
+   "name": "",
+   "added": "2026-12-20T11:30:05Z",
+   "pr": 321,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efd0e8",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.DrawSpriteResource1011",
+   "size": 188,
+   "name": "",
+   "added": "2026-12-20T11:30:05Z",
+   "pr": 321,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efcb54",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.Step",
+   "size": 300,
+   "name": "",
+   "added": "2026-12-20T11:30:05Z",
+   "pr": 321,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efe884",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.CompareKeys",
+   "size": 16,
+   "name": "",
+   "added": "2026-12-20T10:55:18Z",
+   "pr": 319,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efe7f4",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.OnFileLoaded",
+   "size": 144,
+   "name": "",
+   "added": "2026-12-20T10:55:18Z",
+   "pr": 319,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efe658",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.StartFileLoad",
+   "size": 176,
+   "name": "",
+   "added": "2026-12-20T10:55:18Z",
+   "pr": 319,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efe620",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.FreeFileBuffer",
+   "size": 56,
+   "name": "",
+   "added": "2026-12-20T10:55:18Z",
+   "pr": 319,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efe618",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.ReleaseFileBuffer",
+   "size": 8,
+   "name": "",
+   "added": "2026-12-20T10:55:18Z",
+   "pr": 319,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efe50c",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.PrepareTables",
+   "size": 100,
+   "name": "",
+   "added": "2026-12-20T10:55:18Z",
+   "pr": 319,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efccc8",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.GetSelectedEntry",
+   "size": 44,
+   "name": "",
+   "added": "2026-12-20T10:55:18Z",
+   "pr": 319,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efcc80",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.Shutdown",
+   "size": 72,
+   "name": "",
+   "added": "2026-12-20T10:55:18Z",
+   "pr": 319,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efca08",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.Start",
+   "size": 332,
+   "name": "",
+   "added": "2026-12-20T10:55:18Z",
+   "pr": 319,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libtutoriallist:08efca00",
+   "module": "libtutoriallist",
+   "swap": "libtutoriallist.ModuleStart",
+   "size": 8,
+   "name": "",
+   "added": "2026-12-20T10:55:18Z",
+   "pr": 319,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09f63638",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.SetFlagPair09F63638",
+   "size": 120,
+   "name": "",
+   "added": "2026-12-20T10:36:33Z",
+   "pr": 318,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09ee0cb4",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.ForwardWhenTested09EE0CB4",
+   "size": 132,
+   "name": "",
+   "added": "2026-12-20T10:36:33Z",
+   "pr": 318,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09edd50c",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.ScoreCountAccepted09EDD50C",
+   "size": 132,
+   "name": "",
+   "added": "2026-12-20T10:36:33Z",
+   "pr": 318,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09edca00",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.AnyPlayerQualifies09EDCA00",
+   "size": 132,
+   "name": "",
+   "added": "2026-12-20T10:36:33Z",
+   "pr": 318,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09edbf88",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.AnyIndexAllowed09EDBF88",
+   "size": 128,
+   "name": "",
+   "added": "2026-12-20T10:36:33Z",
+   "pr": 318,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09edbe60",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.SlotFreeAndAllowed09EDBE60",
+   "size": 132,
+   "name": "",
+   "added": "2026-12-20T10:36:33Z",
+   "pr": 318,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09edb8d8",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.TypeFieldIsAll09EDB8D8",
+   "size": 128,
+   "name": "",
+   "added": "2026-12-20T10:36:33Z",
+   "pr": 318,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09eda868",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.ForwardWhenAllowed09EDA868",
+   "size": 120,
+   "name": "",
+   "added": "2026-12-20T10:36:33Z",
+   "pr": 318,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09ed7114",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.LevelForKind09ED7114",
+   "size": 120,
+   "name": "",
+   "added": "2026-12-20T10:36:33Z",
+   "pr": 318,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09ed6ac0",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.FieldScoreNonNegative09ED6AC0",
+   "size": 132,
+   "name": "",
+   "added": "2026-12-20T10:36:33Z",
+   "pr": 318,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09f41668",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.TogglePendingState09F41668",
+   "size": 128,
+   "name": "",
+   "added": "2026-12-20T10:28:33Z",
+   "pr": 317,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09f3a5c8",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.ClearEffectEnableBit09F3A5C8",
+   "size": 124,
+   "name": "",
+   "added": "2026-12-20T10:28:33Z",
+   "pr": 317,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09f25a84",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.RepeatNotifyByLookup09F25A84",
+   "size": 112,
+   "name": "",
+   "added": "2026-12-20T10:28:33Z",
+   "pr": 317,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09f14a48",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.ForwardUnlessOwnerUnready09F14A48",
+   "size": 112,
+   "name": "",
+   "added": "2026-12-20T10:28:33Z",
+   "pr": 317,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09f02244",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.ApplyReferenceSlot09F02244",
+   "size": 124,
+   "name": "",
+   "added": "2026-12-20T10:28:33Z",
+   "pr": 317,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09ef70d8",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.DispatchOnState09EF70D8",
+   "size": 124,
+   "name": "",
+   "added": "2026-12-20T10:28:33Z",
+   "pr": 317,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09edf340",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.ReferenceThreeStage09EDF340",
+   "size": 128,
+   "name": "",
+   "added": "2026-12-20T10:28:33Z",
+   "pr": 317,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09eaa9ac",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.NotifyIfSlotKnownB09EAA9AC",
+   "size": 124,
+   "name": "",
+   "added": "2026-12-20T10:28:33Z",
+   "pr": 317,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09eaa930",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.NotifyIfSlotKnownA09EAA930",
+   "size": 124,
+   "name": "",
+   "added": "2026-12-20T10:28:33Z",
+   "pr": 317,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09ea8c5c",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.RefreshSlotFromRecord09EA8C5C",
+   "size": 124,
+   "name": "",
+   "added": "2026-12-20T10:28:33Z",
+   "pr": 317,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09ee208c",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.ForwardUnlessBlocked09EE208C",
+   "size": 108,
+   "name": "",
+   "added": "2026-12-20T10:20:28Z",
+   "pr": 316,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09ee0ec0",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.ReferenceReadyResult09EE0EC0",
+   "size": 104,
+   "name": "",
+   "added": "2026-12-20T10:20:28Z",
+   "pr": 316,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09ed9da8",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.OwnerLevelAllowed09ED9DA8",
+   "size": 112,
+   "name": "",
+   "added": "2026-12-20T10:20:28Z",
+   "pr": 316,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09ed9720",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.AllowedUnlessFlagged09ED9720",
+   "size": 108,
+   "name": "",
+   "added": "2026-12-20T10:20:28Z",
+   "pr": 316,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09ecb830",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.NotifyThenForward09ECB830",
+   "size": 112,
+   "name": "",
+   "added": "2026-12-20T10:20:28Z",
+   "pr": 316,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09ea8088",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.NotifySlotUnlessChecked09EA8088",
+   "size": 112,
+   "name": "",
+   "added": "2026-12-20T10:20:28Z",
+   "pr": 316,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09e94098",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.DispatchOnModeValue09E94098",
+   "size": 104,
+   "name": "",
+   "added": "2026-12-20T10:20:28Z",
+   "pr": 316,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09e8ecd0",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.ZoneScoredWithCode09E8ECD0",
+   "size": 108,
+   "name": "",
+   "added": "2026-12-20T10:20:28Z",
+   "pr": 316,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09e8ebd0",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.ZoneScoredWithFlag09E8EBD0",
+   "size": 112,
+   "name": "",
+   "added": "2026-12-20T10:20:28Z",
+   "pr": 316,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09e7e8d0",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.ScoreOrFixed09E7E8D0",
+   "size": 112,
+   "name": "",
+   "added": "2026-12-20T10:20:28Z",
+   "pr": 316,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09f49c40",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.CheckProbeOrForward09F49C40",
+   "size": 96,
+   "name": "",
+   "added": "2026-12-20T10:12:55Z",
+   "pr": 315,
+   "by": "SyrusKyury"
+  },
+  {
+   "id": "libduel_eng:09f3cdfc",
+   "module": "libduel_eng",
+   "swap": "libduel_eng.FlushPendingRecord09F3CDFC",
+   "size": 100,
+   "name": "",
+   "added": "2026-12-20T10:12:55Z",
+   "pr": 315,
+   "by": "SyrusKyury"
+  }
+ ],
+ "recent_prs": [
+  {
+   "number": 329,
+   "title": "decomp: field bag window swaps",
+   "user": "Chill-Guy-Hub",
+   "merged_at": "2026-12-23T11:04:15Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/329",
+   "functions": 2
+  },
+  {
+   "number": 322,
+   "title": "Add EU libtutoriallist drawing swaps: the draw function, tabs, panel, cursor frame and scroll bar (6 functions)",
+   "user": "SyrusKyury",
+   "merged_at": "2026-12-20T11:54:21Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/322",
+   "functions": 6
+  },
+  {
+   "number": 321,
+   "title": "Add EU libtutoriallist screen swaps: step, pages, input and first drawing routines (10 functions)",
+   "user": "SyrusKyury",
+   "merged_at": "2026-12-20T11:30:05Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/321",
+   "functions": 10
+  },
+  {
+   "number": 320,
+   "title": "refactor(libduel_eng): clarify dispatch decisions and live callback arguments",
+   "user": "SyrusKyury",
+   "merged_at": "2026-12-20T11:03:21Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/320",
+   "functions": 0
+  },
+  {
+   "number": 319,
+   "title": "Add EU libtutoriallist lifecycle and file-loading swaps (10 functions)",
+   "user": "SyrusKyury",
+   "merged_at": "2026-12-20T10:55:18Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/319",
+   "functions": 10
+  },
+  {
+   "number": 318,
+   "title": "libduel_eng: ten EU reference guard chains and field decoders (batch 69)",
+   "user": "SyrusKyury",
+   "merged_at": "2026-12-20T10:36:33Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/318",
+   "functions": 10
+  },
+  {
+   "number": 317,
+   "title": "libduel_eng: ten EU slot notifier chains and lookup-driven loops (batch 68)",
+   "user": "SyrusKyury",
+   "merged_at": "2026-12-20T10:28:33Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/317",
+   "functions": 10
+  },
+  {
+   "number": 316,
+   "title": "libduel_eng: ten EU guarded call chains (flag, score and mode checks) (batch 67)",
+   "user": "SyrusKyury",
+   "merged_at": "2026-12-20T10:20:28Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/316",
+   "functions": 10
+  },
+  {
+   "number": 315,
+   "title": "libduel_eng: ten EU short call chains and a pending-record flush (batch 66)",
+   "user": "SyrusKyury",
+   "merged_at": "2026-12-20T10:12:55Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/315",
+   "functions": 10
+  },
+  {
+   "number": 314,
+   "title": "libduel_eng: ten EU packed-reference zone notifiers, kind test and card-value dispatch (batch 65)",
+   "user": "SyrusKyury",
+   "merged_at": "2026-12-20T10:05:38Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/314",
+   "functions": 10
+  },
+  {
+   "number": 313,
+   "title": "libduel_eng: ten EU per-zone loops, zone-list searches and pending-record consumers (batch 64)",
+   "user": "SyrusKyury",
+   "merged_at": "2026-12-20T09:54:07Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/313",
+   "functions": 10
+  },
+  {
+   "number": 312,
+   "title": "libduel_eng: ten EU small call forwarders, list pruners and a reference classifier (batch 63)",
+   "user": "SyrusKyury",
+   "merged_at": "2026-12-20T09:46:05Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/312",
+   "functions": 10
+  },
+  {
+   "number": 311,
+   "title": "libduel_eng: ten EU card-id classifiers, chain scans and source-tag walks (batch 62)",
+   "user": "SyrusKyury",
+   "merged_at": "2026-12-20T09:33:15Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/311",
+   "functions": 10
+  },
+  {
+   "number": 310,
+   "title": "libduel_eng: ten EU leaf scans over guest tables and field slots (batch 61)",
+   "user": "SyrusKyury",
+   "merged_at": "2026-12-20T09:24:26Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/310",
+   "functions": 10
+  },
+  {
+   "number": 309,
+   "title": "libduel_eng: ten EU live slot gates and flag gates (batch 60)",
+   "user": "SyrusKyury",
+   "merged_at": "2026-12-20T02:52:25Z",
+   "url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/309",
+   "functions": 10
+  }
+ ],
+ "week": {
+  "SyrusKyury": 296,
+  "Chill-Guy-Hub": 2
+ },
+ "contributors": [
+  {
+   "user": "SyrusKyury",
+   "functions": 1387,
+   "bytes": 153380,
+   "week": 296,
+   "claims": 1,
+   "claimed_functions": 0,
+   "working": 0,
+   "review": 0,
+   "open_prs": 0,
+   "merged_prs": 153,
+   "models": [
+    "claude-sonnet-5-5",
+    "GPT-6",
+    "GPT-6.2"
+   ],
+   "first": "2026-12-14T21:19:58Z",
+   "last": "2026-12-20T11:55:50Z"
+  },
+  {
+   "user": "SLADJANDROO",
+   "functions": 1236,
+   "bytes": 130360,
+   "week": 0,
+   "claims": 1,
+   "claimed_functions": 0,
+   "working": 0,
+   "review": 0,
+   "open_prs": 0,
+   "merged_prs": 114,
+   "models": [
+    "gpt-6-luna",
+    "auto",
+    "GPT-6",
+    "claude-opus-5-5"
+   ],
+   "first": "2026-12-13T06:59:28Z",
+   "last": "2026-12-15T20:22:16Z"
+  },
+  {
+   "user": "upstream",
+   "functions": 691,
+   "bytes": 187132,
+   "week": 0,
+   "claims": 0,
+   "claimed_functions": 0,
+   "working": 0,
+   "review": 0,
+   "open_prs": 0,
+   "merged_prs": 0,
+   "models": [],
+   "first": null,
+   "last": null
+  },
+  {
+   "user": "norym-hyacinthum",
+   "functions": 153,
+   "bytes": 13572,
+   "week": 0,
+   "claims": 0,
+   "claimed_functions": 0,
+   "working": 0,
+   "review": 0,
+   "open_prs": 0,
+   "merged_prs": 43,
+   "models": [
+    "GPT-6",
+    "gpt-6-codex",
+    "gpt-6",
+    "gpt-6-luna"
+   ],
+   "first": "2026-12-13T19:58:01Z",
+   "last": "2026-12-15T20:24:30Z"
+  },
+  {
+   "user": "AnemoneTako",
+   "functions": 100,
+   "bytes": 6032,
+   "week": 0,
+   "claims": 1,
+   "claimed_functions": 0,
+   "working": 0,
+   "review": 0,
+   "open_prs": 0,
+   "merged_prs": 1,
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "first": "2026-12-16T04:55:47Z",
+   "last": "2026-12-17T07:17:47Z"
+  },
+  {
+   "user": "Chill-Guy-Hub",
+   "functions": 2,
+   "bytes": 160,
+   "week": 2,
+   "claims": 7,
+   "claimed_functions": 0,
+   "working": 0,
+   "review": 19,
+   "open_prs": 7,
+   "merged_prs": 1,
+   "models": [
+    "codex-gpt-6"
+   ],
+   "first": "2026-12-22T16:19:53Z",
+   "last": "2026-12-23T11:04:15Z"
+  }
+ ]
+}
