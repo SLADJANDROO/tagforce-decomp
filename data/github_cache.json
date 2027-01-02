@@ -1,0 +1,6518 @@
+{
+"claims": [
+{
+"number": 146,
+"user": "Chill-Guy-Hub",
+"state": "open",
+"ids": [
+"libstory:08f0ef0c",
+"libstory:08f0ef4c"
+],
+"targets": [
+[
+"libstory:08f0ef0c",
+"libstory:08f0ef4c"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [
+330
+],
+"title": "claim: libstory:08f0ef0c libstory:08f0ef4c",
+"updated": "2026-12-22T18:44:51Z",
+"created": "2026-12-22T18:38:14Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/146",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 145,
+"user": "Chill-Guy-Hub",
+"state": "open",
+"ids": [
+"libfield:091ddcbc",
+"libfield:091ddd08"
+],
+"targets": [
+[
+"libfield:091ddcbc",
+"libfield:091ddd08"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [
+329,
+330
+],
+"title": "claim: libfield:091ddcbc libfield:091ddd08",
+"updated": "2026-12-22T18:44:52Z",
+"created": "2026-12-22T18:33:21Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/145",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 144,
+"user": "Chill-Guy-Hub",
+"state": "open",
+"ids": [
+"libfield:091c7014",
+"libfield:091c70ac"
+],
+"targets": [
+[
+"libfield:091c7014",
+"libfield:091c70ac"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [
+328,
+329,
+330
+],
+"title": "claim: libfield:091c7014 libfield:091c70ac",
+"updated": "2026-12-22T18:44:53Z",
+"created": "2026-12-22T18:28:07Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/144",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 143,
+"user": "Chill-Guy-Hub",
+"state": "open",
+"ids": [
+"libfield:091cc628",
+"libfield:091cc6d4"
+],
+"targets": [
+[
+"libfield:091cc628",
+"libfield:091cc6d4"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [
+327,
+328,
+329,
+330
+],
+"title": "claim: libfield:091cc628 libfield:091cc6d4",
+"updated": "2026-12-22T18:44:54Z",
+"created": "2026-12-22T17:49:00Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/143",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 142,
+"user": "Chill-Guy-Hub",
+"state": "open",
+"ids": [
+"libstory:08f01ad0",
+"libstory:08f01b60"
+],
+"targets": [
+[
+"libstory:08f01ad0",
+"libstory:08f01b60"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [
+326,
+327,
+328,
+329,
+330
+],
+"title": "claim: libstory:08f01ad0 libstory:08f01b60",
+"updated": "2026-12-22T18:44:56Z",
+"created": "2026-12-22T17:37:04Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/142",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 141,
+"user": "Chill-Guy-Hub",
+"state": "open",
+"ids": [
+"libfield:091cccb8",
+"libfield:091ccd44",
+"libfield:091ccdd4",
+"libfield:091ccbc4"
+],
+"targets": [
+[
+"libfield:091cccb8",
+"libfield:091ccd44",
+"libfield:091ccdd4",
+"libfield:091ccbc4"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [
+325,
+326,
+327,
+328,
+329,
+330
+],
+"title": "claim: libfield:091cccb8 libfield:091ccd44 libfield:091ccdd4 libfield:091ccbc4",
+"updated": "2026-12-22T18:44:57Z",
+"created": "2026-12-22T17:28:22Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/141",
+"labels": [],
+"model": "codex-gpt-6"
+},
+{
+"number": 140,
+"user": "Chill-Guy-Hub",
+"state": "open",
+"ids": [
+"libduel_mgr:08efebdc",
+"libduel_mgr:08eff020",
+"libduel_mgr:08eff0e4"
+],
+"targets": [
+[
+"libduel_mgr:08efebdc",
+"libduel_mgr:08eff020",
+"libduel_mgr:08eff0e4"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [
+324,
+325,
+326,
+327,
+328,
+329,
+330
+],
+"title": "claim: libduel_mgr:08efebdc libduel_mgr:08eff020 libduel_mgr:08eff0e4",
+"updated": "2026-12-22T18:44:59Z",
+"created": "2026-12-22T17:09:10Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/140",
+"labels": [],
+"model": "codex-gpt-6"
+},
+{
+"number": 139,
+"user": "Chill-Guy-Hub",
+"state": "open",
+"ids": [
+"libduel_mgr:08efeaa4",
+"libduel_mgr:08efeab8",
+"libduel_mgr:08efeb10",
+"libduel_mgr:08efeb58"
+],
+"targets": [
+[
+"libduel_mgr:08efeaa4",
+"libduel_mgr:08efeab8",
+"libduel_mgr:08efeb10",
+"libduel_mgr:08efeb58"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [
+323,
+324,
+325,
+326,
+327,
+328,
+329,
+330
+],
+"title": "claim: libduel_mgr:08efeaa4 libduel_mgr:08efeab8 libduel_mgr:08efeb10 libduel_mgr:08efeb58",
+"updated": "2026-12-22T18:45:00Z",
+"created": "2026-12-22T16:19:53Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/139",
+"labels": [],
+"model": "codex-gpt-6"
+},
+{
+"number": 138,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [],
+"targets": [
+[],
+[],
+[
+"libtutoriallist"
+]
+],
+"working": [
+[
+"libtutoriallist:08efccf4"
+],
+[],
+[]
+],
+"now": "Batch 03 of three (batches 01 and 02 merged: #319, #321). The remaining six functions are the drawing routines.",
+"wide": true,
+"prs": [],
+"title": "claim: libtutoriallist:*",
+"updated": "2026-12-20T11:55:50Z",
+"created": "2026-12-20T10:37:28Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/138",
+"labels": [],
+"model": "claude-sonnet-5-5"
+},
+{
+"number": 137,
+"user": "AnemoneTako",
+"state": "open",
+"ids": [],
+"targets": [
+[],
+[],
+[
+"libduel_draw"
+]
+],
+"working": [
+[
+"libduel_draw:09a2deac",
+"libduel_draw:09a2ff1c",
+"libduel_draw:09a1f668",
+"libduel_draw:09a20b94",
+"libduel_draw:09a22698",
+"libduel_draw:09a2652c",
+"libduel_draw:09a27214",
+"libduel_draw:09a38d30",
+"libduel_draw:09a38d80",
+"libduel_draw:09a2e9f8",
+"libduel_draw:09a15300",
+"libduel_draw:09a167cc",
+"libduel_draw:09a16f68",
+"libduel_draw:09a17644",
+"libduel_draw:09a18fa0",
+"libduel_draw:09a1a1ac",
+"libduel_draw:09a1b068",
+"libduel_draw:09a1cb04",
+"libduel_draw:09a1f4b0",
+"libduel_draw:09a216fc",
+"libduel_draw:09a2172c",
+"libduel_draw:09a22708",
+"libduel_draw:09a257bc",
+"libduel_draw:09a27f98",
+"libduel_draw:09a27fac",
+"libduel_draw:09a2856c",
+"libduel_draw:09a2859c",
+"libduel_draw:09a28628",
+"libduel_draw:09a2abb8",
+"libduel_draw:09a2d8bc",
+"libduel_draw:09a2d8cc",
+"libduel_draw:09a2d8e8",
+"libduel_draw:09a2d8f8",
+"libduel_draw:09a2d908",
+"libduel_draw:09a2d91c",
+"libduel_draw:09a2db60",
+"libduel_draw:09a2df00",
+"libduel_draw:09a2e4c0",
+"libduel_draw:09a2e6cc",
+"libduel_draw:09a2e9ec",
+"libduel_draw:09a2ed20",
+"libduel_draw:09a2ee2c",
+"libduel_draw:09a2ee38",
+"libduel_draw:09a2f888",
+"libduel_draw:09a37a78",
+"libduel_draw:09a37ae4",
+"libduel_draw:09a380b0",
+"libduel_draw:09a380d8",
+"libduel_draw:09a381c0",
+"libduel_draw:09a38204",
+"libduel_draw:09a382bc",
+"libduel_draw:09a38e5c",
+"libduel_draw:09a38eb4",
+"libduel_draw:09a38f98",
+"libduel_draw:09a390fc",
+"libduel_draw:09a39150",
+"libduel_draw:09a391a4",
+"libduel_draw:09a3cb50",
+"libduel_draw:09a3cb5c",
+"libduel_draw:09a3cb68",
+"libduel_draw:09a4c0b0",
+"libduel_draw:09a5e124",
+"libduel_draw:09a5e7b8",
+"libduel_draw:09a65aa8",
+"libduel_draw:09a684ac",
+"libduel_draw:09a684c0",
+"libduel_draw:09a686bc",
+"libduel_draw:09a69b0c",
+"libduel_draw:09a69b20",
+"libduel_draw:09a719a0",
+"libduel_draw:09a74cc4",
+"libduel_draw:09a74d00",
+"libduel_draw:09a74f1c",
+"libduel_draw:09a75e50",
+"libduel_draw:09a760bc",
+"libduel_draw:09a76368",
+"libduel_draw:09a764cc",
+"libduel_draw:09a764e4",
+"libduel_draw:09a764fc",
+"libduel_draw:09a76544",
+"libduel_draw:09a7655c",
+"libduel_draw:09a76574",
+"libduel_draw:09a7658c",
+"libduel_draw:09a76600",
+"libduel_draw:09a7665c",
+"libduel_draw:09a76674",
+"libduel_draw:09a7669c",
+"libduel_draw:09a766ac",
+"libduel_draw:09a766c4",
+"libduel_draw:09a76748",
+"libduel_draw:09a76760",
+"libduel_draw:09a76778",
+"libduel_draw:09a76790",
+"libduel_draw:09a767f0",
+"libduel_draw:09a76820",
+"libduel_draw:09a76838",
+"libduel_draw:09a76850",
+"libduel_draw:09a76880",
+"libduel_draw:09a769a4",
+"libduel_draw:09a769bc"
+],
+[],
+[]
+],
+"now": "writing 100 small libduel_draw functions as C++ swaps (10 done locally, 90 in progress); one pull request when they build.",
+"wide": true,
+"prs": [
+239
+],
+"title": "claim: libduel_draw:*",
+"updated": "2026-12-17T07:16:39Z",
+"created": "2026-12-17T07:03:05Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/137",
+"labels": [],
+"model": "claude-opus-5-5"
+},
+{
+"number": 136,
+"user": "AnemoneTako",
+"state": "closed",
+"ids": [
+"libduel_draw:09a2deac",
+"libduel_draw:09a2ff1c",
+"libduel_draw:09a1f668",
+"libduel_draw:09a20b94",
+"libduel_draw:09a22698",
+"libduel_draw:09a2652c",
+"libduel_draw:09a27214",
+"libduel_draw:09a38d30",
+"libduel_draw:09a38d80",
+"libduel_draw:09a2e9f8"
+],
+"targets": [
+[
+"libduel_draw:09a2deac",
+"libduel_draw:09a2ff1c",
+"libduel_draw:09a1f668",
+"libduel_draw:09a20b94",
+"libduel_draw:09a22698",
+"libduel_draw:09a2652c",
+"libduel_draw:09a27214",
+"libduel_draw:09a38d30",
+"libduel_draw:09a38d80",
+"libduel_draw:09a2e9f8"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a2deac libduel_draw:09a2ff1c libduel_draw:09a1f668 libduel_draw:09a20b94 libduel_draw:09a22698 libduel_draw:09a2652c libduel_draw:09a27214 libduel_draw:09a38d30 libduel_draw:09a3",
+"updated": "2026-12-17T07:03:06Z",
+"created": "2026-12-16T04:55:47Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/136",
+"labels": [],
+"model": "claude-opus-5-5"
+},
+{
+"number": 135,
+"user": "SyrusKyury",
+"state": "open",
+"ids": [],
+"targets": [
+[],
+[],
+[
+"libduel_eng"
+]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "#318 merged. Next: further batches of ten.",
+"wide": true,
+"prs": [
+238
+],
+"title": "claim: libduel_eng:*",
+"updated": "2026-12-20T10:36:36Z",
+"created": "2026-12-15T19:59:11Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/135",
+"labels": [],
+"model": "claude-sonnet-5-5"
+},
+{
+"number": 134,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb5eac",
+"libduel_eng:09ec29a0"
+],
+"targets": [
+[
+"libduel_eng:09eb5eac",
+"libduel_eng:09ec29a0"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb5eac libduel_eng:09ec29a0",
+"updated": "2026-12-15T20:16:59Z",
+"created": "2026-12-15T19:53:52Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/134",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 133,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f24ff4"
+],
+"targets": [
+[
+"libduel_eng:09f24ff4"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f24ff4",
+"updated": "2026-12-15T20:16:59Z",
+"created": "2026-12-15T19:47:03Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/133",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 132,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ed80c0",
+"libduel_eng:09ed943c",
+"libduel_eng:09ed9644",
+"libduel_eng:09edc3b8",
+"libduel_eng:09edc88c",
+"libduel_eng:09edda00",
+"libduel_eng:09ede150",
+"libduel_eng:09edeb54",
+"libduel_eng:09ee2528"
+],
+"targets": [
+[
+"libduel_eng:09ed80c0",
+"libduel_eng:09ed943c",
+"libduel_eng:09ed9644",
+"libduel_eng:09edc3b8",
+"libduel_eng:09edc88c",
+"libduel_eng:09edda00",
+"libduel_eng:09ede150",
+"libduel_eng:09edeb54",
+"libduel_eng:09ee2528"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ed80c0 libduel_eng:09ed943c libduel_eng:09ed9644 libduel_eng:09edc3b8 libduel_eng:09edc88c libduel_eng:09edda00 libduel_eng:09ede150 libduel_eng:09edeb54 libduel_eng:09ee2528",
+"updated": "2026-12-15T20:16:59Z",
+"created": "2026-12-15T19:41:20Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/132",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 131,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ec8444",
+"libduel_eng:09ed32c0",
+"libduel_eng:09ed3ff0",
+"libduel_eng:09ed44cc",
+"libduel_eng:09ed4754",
+"libduel_eng:09ed60c0",
+"libduel_eng:09ed6508",
+"libduel_eng:09ed6d28",
+"libduel_eng:09ed72ec",
+"libduel_eng:09ed7b2c"
+],
+"targets": [
+[
+"libduel_eng:09ec8444",
+"libduel_eng:09ed32c0",
+"libduel_eng:09ed3ff0",
+"libduel_eng:09ed44cc",
+"libduel_eng:09ed4754",
+"libduel_eng:09ed60c0",
+"libduel_eng:09ed6508",
+"libduel_eng:09ed6d28",
+"libduel_eng:09ed72ec",
+"libduel_eng:09ed7b2c"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ec8444 libduel_eng:09ed32c0 libduel_eng:09ed3ff0 libduel_eng:09ed44cc libduel_eng:09ed4754 libduel_eng:09ed60c0 libduel_eng:09ed6508 libduel_eng:09ed6d28 libduel_eng:09ed72ec libd",
+"updated": "2026-12-15T20:16:59Z",
+"created": "2026-12-15T19:32:41Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/131",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 130,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ebe580",
+"libduel_eng:09ebe884",
+"libduel_eng:09ebfdb8",
+"libduel_eng:09ec17f4",
+"libduel_eng:09ec234c",
+"libduel_eng:09ec2fc8",
+"libduel_eng:09ec3edc",
+"libduel_eng:09ec3f8c",
+"libduel_eng:09ec5814",
+"libduel_eng:09ec5bc8"
+],
+"targets": [
+[
+"libduel_eng:09ebe580",
+"libduel_eng:09ebe884",
+"libduel_eng:09ebfdb8",
+"libduel_eng:09ec17f4",
+"libduel_eng:09ec234c",
+"libduel_eng:09ec2fc8",
+"libduel_eng:09ec3edc",
+"libduel_eng:09ec3f8c",
+"libduel_eng:09ec5814",
+"libduel_eng:09ec5bc8"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ebe580 libduel_eng:09ebe884 libduel_eng:09ebfdb8 libduel_eng:09ec17f4 libduel_eng:09ec234c libduel_eng:09ec2fc8 libduel_eng:09ec3edc libduel_eng:09ec3f8c libduel_eng:09ec5814 libd",
+"updated": "2026-12-15T20:17:00Z",
+"created": "2026-12-15T19:26:37Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/130",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 129,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f0e974"
+],
+"targets": [
+[
+"libduel_eng:09f0e974"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f0e974",
+"updated": "2026-12-15T20:17:00Z",
+"created": "2026-12-15T19:21:27Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/129",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 128,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e76f30",
+"libduel_eng:09e77028",
+"libduel_eng:09e815b0",
+"libduel_eng:09e8214c"
+],
+"targets": [
+[
+"libduel_eng:09e76f30",
+"libduel_eng:09e77028",
+"libduel_eng:09e815b0",
+"libduel_eng:09e8214c"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e76f30 libduel_eng:09e77028 libduel_eng:09e815b0 libduel_eng:09e8214c",
+"updated": "2026-12-15T19:21:12Z",
+"created": "2026-12-15T18:43:40Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/128",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 127,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ecb404",
+"libduel_eng:09ecce0c",
+"libduel_eng:09ece190",
+"libduel_eng:09ecf3e4",
+"libduel_eng:09ed8e40",
+"libduel_eng:09ee1a4c",
+"libduel_eng:09efa150",
+"libduel_eng:09efe9e4",
+"libduel_eng:09f006e8",
+"libduel_eng:09f078b4"
+],
+"targets": [
+[
+"libduel_eng:09ecb404",
+"libduel_eng:09ecce0c",
+"libduel_eng:09ece190",
+"libduel_eng:09ecf3e4",
+"libduel_eng:09ed8e40",
+"libduel_eng:09ee1a4c",
+"libduel_eng:09efa150",
+"libduel_eng:09efe9e4",
+"libduel_eng:09f006e8",
+"libduel_eng:09f078b4"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ecb404",
+"libduel_eng:09ecce0c",
+"libduel_eng:09ece190",
+"libduel_eng:09ecf3e4",
+"libduel_eng:09ed8e40",
+"libduel_eng:09ee1a4c",
+"libduel_eng:09efa150",
+"libduel_eng:09efe9e4",
+"libduel_eng:09f006e8",
+"libduel_eng:09f078b4"
+],
+[],
+[]
+],
+"now": "EU callback context writes and choice dispatch.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ecb404 libduel_eng:09ecce0c libduel_eng:09ece190 libduel_eng:09ecf3e4 libduel_eng:09ed8e40 libduel_eng:09ee1a4c libduel_eng:09efa150 libduel_eng:09efe9e4 libduel_eng:09f006e8 libd",
+"updated": "2026-12-15T18:43:25Z",
+"created": "2026-12-15T18:15:50Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/127",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 126,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ec3420",
+"libduel_eng:09ef89bc",
+"libduel_eng:09ef50cc",
+"libduel_eng:09efb8b8",
+"libduel_eng:09ef16d8",
+"libduel_eng:09f0962c",
+"libduel_eng:09f02634",
+"libduel_eng:09f02fa8",
+"libduel_eng:09f5d890",
+"libduel_eng:09f5fc1c"
+],
+"targets": [
+[
+"libduel_eng:09ec3420",
+"libduel_eng:09ef89bc",
+"libduel_eng:09ef50cc",
+"libduel_eng:09efb8b8",
+"libduel_eng:09ef16d8",
+"libduel_eng:09f0962c",
+"libduel_eng:09f02634",
+"libduel_eng:09f02fa8",
+"libduel_eng:09f5d890",
+"libduel_eng:09f5fc1c"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ec3420",
+"libduel_eng:09ef89bc",
+"libduel_eng:09ef50cc",
+"libduel_eng:09efb8b8",
+"libduel_eng:09ef16d8",
+"libduel_eng:09f0962c",
+"libduel_eng:09f02634",
+"libduel_eng:09f02fa8",
+"libduel_eng:09f5d890",
+"libduel_eng:09f5fc1c"
+],
+[],
+[]
+],
+"now": "EU effect dispatch, serial and owner adapters.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ec3420 libduel_eng:09ef89bc libduel_eng:09ef50cc libduel_eng:09efb8b8 libduel_eng:09ef16d8 libduel_eng:09f0962c libduel_eng:09f02634 libduel_eng:09f02fa8 libduel_eng:09f5d890 libd",
+"updated": "2026-12-15T20:17:00Z",
+"created": "2026-12-15T18:04:02Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/126",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 125,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ee0fe8",
+"libduel_eng:09ee29e0",
+"libduel_eng:09ee2d10",
+"libduel_eng:09ee33b0",
+"libduel_eng:09ee34c8",
+"libduel_eng:09ee3514",
+"libduel_eng:09ee3570",
+"libduel_eng:09ee35c8",
+"libduel_eng:09ef74a0",
+"libduel_eng:09f06b18"
+],
+"targets": [
+[
+"libduel_eng:09ee0fe8",
+"libduel_eng:09ee29e0",
+"libduel_eng:09ee2d10",
+"libduel_eng:09ee33b0",
+"libduel_eng:09ee34c8",
+"libduel_eng:09ee3514",
+"libduel_eng:09ee3570",
+"libduel_eng:09ee35c8",
+"libduel_eng:09ef74a0",
+"libduel_eng:09f06b18"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ee0fe8",
+"libduel_eng:09ee29e0",
+"libduel_eng:09ee2d10",
+"libduel_eng:09ee33b0",
+"libduel_eng:09ee34c8",
+"libduel_eng:09ee3514",
+"libduel_eng:09ee3570",
+"libduel_eng:09ee35c8",
+"libduel_eng:09ef74a0",
+"libduel_eng:09f06b18"
+],
+[],
+[]
+],
+"now": "EU effect predicates and native call boundaries, group 3.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ee0fe8 libduel_eng:09ee29e0 libduel_eng:09ee2d10 libduel_eng:09ee33b0 libduel_eng:09ee34c8 libduel_eng:09ee3514 libduel_eng:09ee3570 libduel_eng:09ee35c8 libduel_eng:09ef74a0 libd",
+"updated": "2026-12-15T20:17:00Z",
+"created": "2026-12-15T17:25:41Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/125",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 124,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09edbc50",
+"libduel_eng:09edc364",
+"libduel_eng:09edc63c",
+"libduel_eng:09edcde8",
+"libduel_eng:09edcfc8",
+"libduel_eng:09edd84c",
+"libduel_eng:09ede2e4",
+"libduel_eng:09ee04c8",
+"libduel_eng:09ee079c",
+"libduel_eng:09ee0a2c"
+],
+"targets": [
+[
+"libduel_eng:09edbc50",
+"libduel_eng:09edc364",
+"libduel_eng:09edc63c",
+"libduel_eng:09edcde8",
+"libduel_eng:09edcfc8",
+"libduel_eng:09edd84c",
+"libduel_eng:09ede2e4",
+"libduel_eng:09ee04c8",
+"libduel_eng:09ee079c",
+"libduel_eng:09ee0a2c"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09edbc50",
+"libduel_eng:09edc364",
+"libduel_eng:09edc63c",
+"libduel_eng:09edcde8",
+"libduel_eng:09edcfc8",
+"libduel_eng:09edd84c",
+"libduel_eng:09ede2e4",
+"libduel_eng:09ee04c8",
+"libduel_eng:09ee079c",
+"libduel_eng:09ee0a2c"
+],
+[],
+[]
+],
+"now": "EU effect predicates and native call boundaries, group 2.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09edbc50 libduel_eng:09edc364 libduel_eng:09edc63c libduel_eng:09edcde8 libduel_eng:09edcfc8 libduel_eng:09edd84c libduel_eng:09ede2e4 libduel_eng:09ee04c8 libduel_eng:09ee079c libd",
+"updated": "2026-12-15T20:17:01Z",
+"created": "2026-12-15T17:25:40Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/124",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 123,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ecb498",
+"libduel_eng:09ed6c14",
+"libduel_eng:09ed7e68",
+"libduel_eng:09ed814c",
+"libduel_eng:09ed863c",
+"libduel_eng:09ed94c4",
+"libduel_eng:09ed951c",
+"libduel_eng:09ed957c",
+"libduel_eng:09edb1d8",
+"libduel_eng:09edb330"
+],
+"targets": [
+[
+"libduel_eng:09ecb498",
+"libduel_eng:09ed6c14",
+"libduel_eng:09ed7e68",
+"libduel_eng:09ed814c",
+"libduel_eng:09ed863c",
+"libduel_eng:09ed94c4",
+"libduel_eng:09ed951c",
+"libduel_eng:09ed957c",
+"libduel_eng:09edb1d8",
+"libduel_eng:09edb330"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ecb498",
+"libduel_eng:09ed6c14",
+"libduel_eng:09ed7e68",
+"libduel_eng:09ed814c",
+"libduel_eng:09ed863c",
+"libduel_eng:09ed94c4",
+"libduel_eng:09ed951c",
+"libduel_eng:09ed957c",
+"libduel_eng:09edb1d8",
+"libduel_eng:09edb330"
+],
+[],
+[]
+],
+"now": "EU effect predicates and native call boundaries, group 1.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ecb498 libduel_eng:09ed6c14 libduel_eng:09ed7e68 libduel_eng:09ed814c libduel_eng:09ed863c libduel_eng:09ed94c4 libduel_eng:09ed951c libduel_eng:09ed957c libduel_eng:09edb1d8 libd",
+"updated": "2026-12-15T20:17:01Z",
+"created": "2026-12-15T17:25:38Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/123",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 122,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09eda8e0",
+"libduel_eng:09edaa58",
+"libduel_eng:09edb48c",
+"libduel_eng:09edb71c",
+"libduel_eng:09edb958",
+"libduel_eng:09edc698",
+"libduel_eng:09edd628",
+"libduel_eng:09eddd6c",
+"libduel_eng:09ede62c",
+"libduel_eng:09edf24c"
+],
+"targets": [
+[
+"libduel_eng:09eda8e0",
+"libduel_eng:09edaa58",
+"libduel_eng:09edb48c",
+"libduel_eng:09edb71c",
+"libduel_eng:09edb958",
+"libduel_eng:09edc698",
+"libduel_eng:09edd628",
+"libduel_eng:09eddd6c",
+"libduel_eng:09ede62c",
+"libduel_eng:09edf24c"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09eda8e0",
+"libduel_eng:09edaa58",
+"libduel_eng:09edb48c",
+"libduel_eng:09edb71c",
+"libduel_eng:09edb958",
+"libduel_eng:09edc698",
+"libduel_eng:09edd628",
+"libduel_eng:09eddd6c",
+"libduel_eng:09ede62c",
+"libduel_eng:09edf24c"
+],
+[],
+[]
+],
+"now": "EU effect callback contracts, batch group 3.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eda8e0 libduel_eng:09edaa58 libduel_eng:09edb48c libduel_eng:09edb71c libduel_eng:09edb958 libduel_eng:09edc698 libduel_eng:09edd628 libduel_eng:09eddd6c libduel_eng:09ede62c libd",
+"updated": "2026-12-15T20:17:01Z",
+"created": "2026-12-15T17:18:20Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/122",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 121,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ed30b8",
+"libduel_eng:09ed3f64",
+"libduel_eng:09ed47b8",
+"libduel_eng:09ed62b4",
+"libduel_eng:09ed74b0",
+"libduel_eng:09ed79b8",
+"libduel_eng:09ed8950",
+"libduel_eng:09ed96c4",
+"libduel_eng:09eda250",
+"libduel_eng:09eda5c0"
+],
+"targets": [
+[
+"libduel_eng:09ed30b8",
+"libduel_eng:09ed3f64",
+"libduel_eng:09ed47b8",
+"libduel_eng:09ed62b4",
+"libduel_eng:09ed74b0",
+"libduel_eng:09ed79b8",
+"libduel_eng:09ed8950",
+"libduel_eng:09ed96c4",
+"libduel_eng:09eda250",
+"libduel_eng:09eda5c0"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ed30b8",
+"libduel_eng:09ed3f64",
+"libduel_eng:09ed47b8",
+"libduel_eng:09ed62b4",
+"libduel_eng:09ed74b0",
+"libduel_eng:09ed79b8",
+"libduel_eng:09ed8950",
+"libduel_eng:09ed96c4",
+"libduel_eng:09eda250",
+"libduel_eng:09eda5c0"
+],
+[],
+[]
+],
+"now": "EU effect callback contracts, batch group 2.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ed30b8 libduel_eng:09ed3f64 libduel_eng:09ed47b8 libduel_eng:09ed62b4 libduel_eng:09ed74b0 libduel_eng:09ed79b8 libduel_eng:09ed8950 libduel_eng:09ed96c4 libduel_eng:09eda250 libd",
+"updated": "2026-12-15T20:17:02Z",
+"created": "2026-12-15T17:18:18Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/121",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 120,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ec33c0",
+"libduel_eng:09ec4028",
+"libduel_eng:09ec7c40",
+"libduel_eng:09ec7ed4",
+"libduel_eng:09ec82dc",
+"libduel_eng:09ec93ac",
+"libduel_eng:09ec9790",
+"libduel_eng:09eca744",
+"libduel_eng:09ecb79c",
+"libduel_eng:09ecbaa4"
+],
+"targets": [
+[
+"libduel_eng:09ec33c0",
+"libduel_eng:09ec4028",
+"libduel_eng:09ec7c40",
+"libduel_eng:09ec7ed4",
+"libduel_eng:09ec82dc",
+"libduel_eng:09ec93ac",
+"libduel_eng:09ec9790",
+"libduel_eng:09eca744",
+"libduel_eng:09ecb79c",
+"libduel_eng:09ecbaa4"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ec33c0",
+"libduel_eng:09ec4028",
+"libduel_eng:09ec7c40",
+"libduel_eng:09ec7ed4",
+"libduel_eng:09ec82dc",
+"libduel_eng:09ec93ac",
+"libduel_eng:09ec9790",
+"libduel_eng:09eca744",
+"libduel_eng:09ecb79c",
+"libduel_eng:09ecbaa4"
+],
+[],
+[]
+],
+"now": "EU effect callback contracts, batch group 1.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ec33c0 libduel_eng:09ec4028 libduel_eng:09ec7c40 libduel_eng:09ec7ed4 libduel_eng:09ec82dc libduel_eng:09ec93ac libduel_eng:09ec9790 libduel_eng:09eca744 libduel_eng:09ecb79c libd",
+"updated": "2026-12-15T20:17:03Z",
+"created": "2026-12-15T17:18:16Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/120",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 119,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ee06a8",
+"libduel_eng:09ee0858",
+"libduel_eng:09ee24dc",
+"libduel_eng:09ee2b38",
+"libduel_eng:09eecf30",
+"libduel_eng:09ef1130",
+"libduel_eng:09efd764",
+"libduel_eng:09f06234",
+"libduel_eng:09f06278",
+"libduel_eng:09f06cc8"
+],
+"targets": [
+[
+"libduel_eng:09ee06a8",
+"libduel_eng:09ee0858",
+"libduel_eng:09ee24dc",
+"libduel_eng:09ee2b38",
+"libduel_eng:09eecf30",
+"libduel_eng:09ef1130",
+"libduel_eng:09efd764",
+"libduel_eng:09f06234",
+"libduel_eng:09f06278",
+"libduel_eng:09f06cc8"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ee06a8",
+"libduel_eng:09ee0858",
+"libduel_eng:09ee24dc",
+"libduel_eng:09ee2b38",
+"libduel_eng:09eecf30",
+"libduel_eng:09ef1130",
+"libduel_eng:09efd764",
+"libduel_eng:09f06234",
+"libduel_eng:09f06278",
+"libduel_eng:09f06cc8"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 record predicates and event dispatch.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ee06a8 libduel_eng:09ee0858 libduel_eng:09ee24dc libduel_eng:09ee2b38 libduel_eng:09eecf30 libduel_eng:09ef1130 libduel_eng:09efd764 libduel_eng:09f06234 libduel_eng:09f06278 libd",
+"updated": "2026-12-15T20:17:03Z",
+"created": "2026-12-15T17:06:32Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/119",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 118,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09edca84",
+"libduel_eng:09edd8a4",
+"libduel_eng:09ede294",
+"libduel_eng:09ede9f0",
+"libduel_eng:09edf804",
+"libduel_eng:09edfdc8",
+"libduel_eng:09edfe18",
+"libduel_eng:09edfe64",
+"libduel_eng:09edff14",
+"libduel_eng:09ee0658"
+],
+"targets": [
+[
+"libduel_eng:09edca84",
+"libduel_eng:09edd8a4",
+"libduel_eng:09ede294",
+"libduel_eng:09ede9f0",
+"libduel_eng:09edf804",
+"libduel_eng:09edfdc8",
+"libduel_eng:09edfe18",
+"libduel_eng:09edfe64",
+"libduel_eng:09edff14",
+"libduel_eng:09ee0658"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09edca84",
+"libduel_eng:09edd8a4",
+"libduel_eng:09ede294",
+"libduel_eng:09ede9f0",
+"libduel_eng:09edf804",
+"libduel_eng:09edfdc8",
+"libduel_eng:09edfe18",
+"libduel_eng:09edfe64",
+"libduel_eng:09edff14",
+"libduel_eng:09ee0658"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 signed and context predicates.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09edca84 libduel_eng:09edd8a4 libduel_eng:09ede294 libduel_eng:09ede9f0 libduel_eng:09edf804 libduel_eng:09edfdc8 libduel_eng:09edfe18 libduel_eng:09edfe64 libduel_eng:09edff14 libd",
+"updated": "2026-12-15T20:17:03Z",
+"created": "2026-12-15T17:06:30Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/118",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 117,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ed99f4",
+"libduel_eng:09ed9a40",
+"libduel_eng:09eda014",
+"libduel_eng:09eda060",
+"libduel_eng:09edb190",
+"libduel_eng:09edb4e8",
+"libduel_eng:09edb534",
+"libduel_eng:09edb5e4",
+"libduel_eng:09edb62c",
+"libduel_eng:09edba60"
+],
+"targets": [
+[
+"libduel_eng:09ed99f4",
+"libduel_eng:09ed9a40",
+"libduel_eng:09eda014",
+"libduel_eng:09eda060",
+"libduel_eng:09edb190",
+"libduel_eng:09edb4e8",
+"libduel_eng:09edb534",
+"libduel_eng:09edb5e4",
+"libduel_eng:09edb62c",
+"libduel_eng:09edba60"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ed99f4",
+"libduel_eng:09ed9a40",
+"libduel_eng:09eda014",
+"libduel_eng:09eda060",
+"libduel_eng:09edb190",
+"libduel_eng:09edb4e8",
+"libduel_eng:09edb534",
+"libduel_eng:09edb5e4",
+"libduel_eng:09edb62c",
+"libduel_eng:09edba60"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 owner and chained query predicates.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ed99f4 libduel_eng:09ed9a40 libduel_eng:09eda014 libduel_eng:09eda060 libduel_eng:09edb190 libduel_eng:09edb4e8 libduel_eng:09edb534 libduel_eng:09edb5e4 libduel_eng:09edb62c libd",
+"updated": "2026-12-15T20:17:03Z",
+"created": "2026-12-15T17:06:29Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/117",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 116,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ed4708",
+"libduel_eng:09ed5870",
+"libduel_eng:09ed6134",
+"libduel_eng:09ed66c8",
+"libduel_eng:09ed7968",
+"libduel_eng:09ed7dd4",
+"libduel_eng:09ed7e20",
+"libduel_eng:09ed7fc8",
+"libduel_eng:09ed81a4",
+"libduel_eng:09ed8690"
+],
+"targets": [
+[
+"libduel_eng:09ed4708",
+"libduel_eng:09ed5870",
+"libduel_eng:09ed6134",
+"libduel_eng:09ed66c8",
+"libduel_eng:09ed7968",
+"libduel_eng:09ed7dd4",
+"libduel_eng:09ed7e20",
+"libduel_eng:09ed7fc8",
+"libduel_eng:09ed81a4",
+"libduel_eng:09ed8690"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ed4708",
+"libduel_eng:09ed5870",
+"libduel_eng:09ed6134",
+"libduel_eng:09ed66c8",
+"libduel_eng:09ed7968",
+"libduel_eng:09ed7dd4",
+"libduel_eng:09ed7e20",
+"libduel_eng:09ed7fc8",
+"libduel_eng:09ed81a4",
+"libduel_eng:09ed8690"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 event and slot predicates.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ed4708 libduel_eng:09ed5870 libduel_eng:09ed6134 libduel_eng:09ed66c8 libduel_eng:09ed7968 libduel_eng:09ed7dd4 libduel_eng:09ed7e20 libduel_eng:09ed7fc8 libduel_eng:09ed81a4 libd",
+"updated": "2026-12-15T20:17:04Z",
+"created": "2026-12-15T17:06:27Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/116",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 115,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ec7bf8",
+"libduel_eng:09ec8110",
+"libduel_eng:09ec92f4",
+"libduel_eng:09ec9560",
+"libduel_eng:09ec9848",
+"libduel_eng:09ecb714",
+"libduel_eng:09ecb8d8",
+"libduel_eng:09ecca68",
+"libduel_eng:09ecdc64",
+"libduel_eng:09ed3734"
+],
+"targets": [
+[
+"libduel_eng:09ec7bf8",
+"libduel_eng:09ec8110",
+"libduel_eng:09ec92f4",
+"libduel_eng:09ec9560",
+"libduel_eng:09ec9848",
+"libduel_eng:09ecb714",
+"libduel_eng:09ecb8d8",
+"libduel_eng:09ecca68",
+"libduel_eng:09ecdc64",
+"libduel_eng:09ed3734"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ec7bf8",
+"libduel_eng:09ec8110",
+"libduel_eng:09ec92f4",
+"libduel_eng:09ec9560",
+"libduel_eng:09ec9848",
+"libduel_eng:09ecb714",
+"libduel_eng:09ecb8d8",
+"libduel_eng:09ecca68",
+"libduel_eng:09ecdc64",
+"libduel_eng:09ed3734"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 ordered action and event gates.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ec7bf8 libduel_eng:09ec8110 libduel_eng:09ec92f4 libduel_eng:09ec9560 libduel_eng:09ec9848 libduel_eng:09ecb714 libduel_eng:09ecb8d8 libduel_eng:09ecca68 libduel_eng:09ecdc64 libd",
+"updated": "2026-12-15T20:17:04Z",
+"created": "2026-12-15T17:06:26Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/115",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 114,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09edddf8",
+"libduel_eng:09edee28",
+"libduel_eng:09ee1edc",
+"libduel_eng:09ee299c",
+"libduel_eng:09ee2bb8",
+"libduel_eng:09ee66f0",
+"libduel_eng:09eebcf8",
+"libduel_eng:09eecbcc"
+],
+"targets": [
+[
+"libduel_eng:09edddf8",
+"libduel_eng:09edee28",
+"libduel_eng:09ee1edc",
+"libduel_eng:09ee299c",
+"libduel_eng:09ee2bb8",
+"libduel_eng:09ee66f0",
+"libduel_eng:09eebcf8",
+"libduel_eng:09eecbcc"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09edddf8",
+"libduel_eng:09edee28",
+"libduel_eng:09ee1edc",
+"libduel_eng:09ee299c",
+"libduel_eng:09ee2bb8",
+"libduel_eng:09ee66f0",
+"libduel_eng:09eebcf8",
+"libduel_eng:09eecbcc"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 event dispatch and owner-tagged packets.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09edddf8 libduel_eng:09edee28 libduel_eng:09ee1edc libduel_eng:09ee299c libduel_eng:09ee2bb8 libduel_eng:09ee66f0 libduel_eng:09eebcf8 libduel_eng:09eecbcc",
+"updated": "2026-12-15T20:17:04Z",
+"created": "2026-12-15T17:00:27Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/114",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 113,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ed70d0",
+"libduel_eng:09ed8018",
+"libduel_eng:09ed8ebc",
+"libduel_eng:09ed988c",
+"libduel_eng:09edaab8",
+"libduel_eng:09edac38",
+"libduel_eng:09edce3c",
+"libduel_eng:09edd020"
+],
+"targets": [
+[
+"libduel_eng:09ed70d0",
+"libduel_eng:09ed8018",
+"libduel_eng:09ed8ebc",
+"libduel_eng:09ed988c",
+"libduel_eng:09edaab8",
+"libduel_eng:09edac38",
+"libduel_eng:09edce3c",
+"libduel_eng:09edd020"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ed70d0",
+"libduel_eng:09ed8018",
+"libduel_eng:09ed8ebc",
+"libduel_eng:09ed988c",
+"libduel_eng:09edaab8",
+"libduel_eng:09edac38",
+"libduel_eng:09edce3c",
+"libduel_eng:09edd020"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 event and phase predicates.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ed70d0 libduel_eng:09ed8018 libduel_eng:09ed8ebc libduel_eng:09ed988c libduel_eng:09edaab8 libduel_eng:09edac38 libduel_eng:09edce3c libduel_eng:09edd020",
+"updated": "2026-12-15T20:17:04Z",
+"created": "2026-12-15T17:00:25Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/113",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 112,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e82cb0",
+"libduel_eng:09e83ad8",
+"libduel_eng:09e8729c",
+"libduel_eng:09ec8330",
+"libduel_eng:09ec8924",
+"libduel_eng:09ec933c",
+"libduel_eng:09ecb3c0",
+"libduel_eng:09ecbd2c"
+],
+"targets": [
+[
+"libduel_eng:09e82cb0",
+"libduel_eng:09e83ad8",
+"libduel_eng:09e8729c",
+"libduel_eng:09ec8330",
+"libduel_eng:09ec8924",
+"libduel_eng:09ec933c",
+"libduel_eng:09ecb3c0",
+"libduel_eng:09ecbd2c"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e82cb0",
+"libduel_eng:09e83ad8",
+"libduel_eng:09e8729c",
+"libduel_eng:09ec8330",
+"libduel_eng:09ec8924",
+"libduel_eng:09ec933c",
+"libduel_eng:09ecb3c0",
+"libduel_eng:09ecbd2c"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 guarded dispatch and coordinate requests.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e82cb0 libduel_eng:09e83ad8 libduel_eng:09e8729c libduel_eng:09ec8330 libduel_eng:09ec8924 libduel_eng:09ec933c libduel_eng:09ecb3c0 libduel_eng:09ecbd2c",
+"updated": "2026-12-15T20:17:05Z",
+"created": "2026-12-15T17:00:24Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/112",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 111,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e78ad0",
+"libduel_eng:09e9c6fc",
+"libduel_eng:09ed328c",
+"libduel_eng:09ee1070",
+"libduel_eng:09ee2b80",
+"libduel_eng:09eeb470",
+"libduel_eng:09eebe48",
+"libduel_eng:09efa72c",
+"libduel_eng:09f04090",
+"libduel_eng:09f0bc54"
+],
+"targets": [
+[
+"libduel_eng:09e78ad0",
+"libduel_eng:09e9c6fc",
+"libduel_eng:09ed328c",
+"libduel_eng:09ee1070",
+"libduel_eng:09ee2b80",
+"libduel_eng:09eeb470",
+"libduel_eng:09eebe48",
+"libduel_eng:09efa72c",
+"libduel_eng:09f04090",
+"libduel_eng:09f0bc54"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e78ad0",
+"libduel_eng:09e9c6fc",
+"libduel_eng:09ed328c",
+"libduel_eng:09ee1070",
+"libduel_eng:09ee2b80",
+"libduel_eng:09eeb470",
+"libduel_eng:09eebe48",
+"libduel_eng:09efa72c",
+"libduel_eng:09f04090",
+"libduel_eng:09f0bc54"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 state and lookup helpers.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e78ad0 libduel_eng:09e9c6fc libduel_eng:09ed328c libduel_eng:09ee1070 libduel_eng:09ee2b80 libduel_eng:09eeb470 libduel_eng:09eebe48 libduel_eng:09efa72c libduel_eng:09f04090 libd",
+"updated": "2026-12-15T20:17:05Z",
+"created": "2026-12-15T15:00:16Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/111",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 110,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e8d744",
+"libduel_eng:09e8ede8",
+"libduel_eng:09e995dc",
+"libduel_eng:09eb109c",
+"libduel_eng:09ec4ab0",
+"libduel_eng:09ee3b7c",
+"libduel_eng:09eed6b0",
+"libduel_eng:09ef9e30",
+"libduel_eng:09f077d8",
+"libduel_eng:09f6048c"
+],
+"targets": [
+[
+"libduel_eng:09e8d744",
+"libduel_eng:09e8ede8",
+"libduel_eng:09e995dc",
+"libduel_eng:09eb109c",
+"libduel_eng:09ec4ab0",
+"libduel_eng:09ee3b7c",
+"libduel_eng:09eed6b0",
+"libduel_eng:09ef9e30",
+"libduel_eng:09f077d8",
+"libduel_eng:09f6048c"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e8d744",
+"libduel_eng:09e8ede8",
+"libduel_eng:09e995dc",
+"libduel_eng:09eb109c",
+"libduel_eng:09ec4ab0",
+"libduel_eng:09ee3b7c",
+"libduel_eng:09eed6b0",
+"libduel_eng:09ef9e30",
+"libduel_eng:09f077d8",
+"libduel_eng:09f6048c"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 native forwarding and context mutation.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e8d744 libduel_eng:09e8ede8 libduel_eng:09e995dc libduel_eng:09eb109c libduel_eng:09ec4ab0 libduel_eng:09ee3b7c libduel_eng:09eed6b0 libduel_eng:09ef9e30 libduel_eng:09f077d8 libd",
+"updated": "2026-12-15T20:17:05Z",
+"created": "2026-12-15T15:00:13Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/110",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 109,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e777e8",
+"libduel_eng:09e78190",
+"libduel_eng:09e813e0",
+"libduel_eng:09e85580",
+"libduel_eng:09ed3250",
+"libduel_eng:09edd8f4",
+"libduel_eng:09edf304",
+"libduel_eng:09ee1d2c",
+"libduel_eng:09ee2a3c",
+"libduel_eng:09ef9e08"
+],
+"targets": [
+[
+"libduel_eng:09e777e8",
+"libduel_eng:09e78190",
+"libduel_eng:09e813e0",
+"libduel_eng:09e85580",
+"libduel_eng:09ed3250",
+"libduel_eng:09edd8f4",
+"libduel_eng:09edf304",
+"libduel_eng:09ee1d2c",
+"libduel_eng:09ee2a3c",
+"libduel_eng:09ef9e08"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e777e8",
+"libduel_eng:09e78190",
+"libduel_eng:09e813e0",
+"libduel_eng:09e85580",
+"libduel_eng:09ed3250",
+"libduel_eng:09edd8f4",
+"libduel_eng:09edf304",
+"libduel_eng:09ee1d2c",
+"libduel_eng:09ee2a3c",
+"libduel_eng:09ef9e08"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 chained query callbacks.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e777e8 libduel_eng:09e78190 libduel_eng:09e813e0 libduel_eng:09e85580 libduel_eng:09ed3250 libduel_eng:09edd8f4 libduel_eng:09edf304 libduel_eng:09ee1d2c libduel_eng:09ee2a3c libd",
+"updated": "2026-12-15T20:17:05Z",
+"created": "2026-12-15T15:00:10Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/109",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 108,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ec7f28",
+"libduel_eng:09ecb458",
+"libduel_eng:09ecb75c",
+"libduel_eng:09ecb7f0",
+"libduel_eng:09ece57c",
+"libduel_eng:09eeff48",
+"libduel_eng:09ef0070",
+"libduel_eng:09ef5128",
+"libduel_eng:09efa7fc",
+"libduel_eng:09efd3ec"
+],
+"targets": [
+[
+"libduel_eng:09ec7f28",
+"libduel_eng:09ecb458",
+"libduel_eng:09ecb75c",
+"libduel_eng:09ecb7f0",
+"libduel_eng:09ece57c",
+"libduel_eng:09eeff48",
+"libduel_eng:09ef0070",
+"libduel_eng:09ef5128",
+"libduel_eng:09efa7fc",
+"libduel_eng:09efd3ec"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ec7f28",
+"libduel_eng:09ecb458",
+"libduel_eng:09ecb75c",
+"libduel_eng:09ecb7f0",
+"libduel_eng:09ece57c",
+"libduel_eng:09eeff48",
+"libduel_eng:09ef0070",
+"libduel_eng:09ef5128",
+"libduel_eng:09efa7fc",
+"libduel_eng:09efd3ec"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 ordered action callbacks.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ec7f28 libduel_eng:09ecb458 libduel_eng:09ecb75c libduel_eng:09ecb7f0 libduel_eng:09ece57c libduel_eng:09eeff48 libduel_eng:09ef0070 libduel_eng:09ef5128 libduel_eng:09efa7fc libd",
+"updated": "2026-12-15T20:17:06Z",
+"created": "2026-12-15T15:00:09Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/108",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 107,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e6cc3c",
+"libduel_eng:09ec17bc",
+"libduel_eng:09ec2218",
+"libduel_eng:09ec5de0",
+"libduel_eng:09ec6bf0",
+"libduel_eng:09eda9b4",
+"libduel_eng:09edaf5c",
+"libduel_eng:09edf48c",
+"libduel_eng:09eee2d0",
+"libduel_eng:09ef873c"
+],
+"targets": [
+[
+"libduel_eng:09e6cc3c",
+"libduel_eng:09ec17bc",
+"libduel_eng:09ec2218",
+"libduel_eng:09ec5de0",
+"libduel_eng:09ec6bf0",
+"libduel_eng:09eda9b4",
+"libduel_eng:09edaf5c",
+"libduel_eng:09edf48c",
+"libduel_eng:09eee2d0",
+"libduel_eng:09ef873c"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e6cc3c",
+"libduel_eng:09ec17bc",
+"libduel_eng:09ec2218",
+"libduel_eng:09ec5de0",
+"libduel_eng:09ec6bf0",
+"libduel_eng:09eda9b4",
+"libduel_eng:09edaf5c",
+"libduel_eng:09edf48c",
+"libduel_eng:09eee2d0",
+"libduel_eng:09ef873c"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 conditional callback dispatch.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e6cc3c libduel_eng:09ec17bc libduel_eng:09ec2218 libduel_eng:09ec5de0 libduel_eng:09ec6bf0 libduel_eng:09eda9b4 libduel_eng:09edaf5c libduel_eng:09edf48c libduel_eng:09eee2d0 libd",
+"updated": "2026-12-15T20:17:06Z",
+"created": "2026-12-15T15:00:07Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/107",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 106,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ed6698",
+"libduel_eng:09ed9410",
+"libduel_eng:09ee08c8",
+"libduel_eng:09ed37b0",
+"libduel_eng:09ed7c2c",
+"libduel_eng:09edbf4c",
+"libduel_eng:09ee10a4",
+"libduel_eng:09ee3108",
+"libduel_eng:09ed8aac",
+"libduel_eng:09ed59f0"
+],
+"targets": [
+[
+"libduel_eng:09ed6698",
+"libduel_eng:09ed9410",
+"libduel_eng:09ee08c8",
+"libduel_eng:09ed37b0",
+"libduel_eng:09ed7c2c",
+"libduel_eng:09edbf4c",
+"libduel_eng:09ee10a4",
+"libduel_eng:09ee3108",
+"libduel_eng:09ed8aac",
+"libduel_eng:09ed59f0"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ed6698",
+"libduel_eng:09ed9410",
+"libduel_eng:09ee08c8",
+"libduel_eng:09ed37b0",
+"libduel_eng:09ed7c2c",
+"libduel_eng:09edbf4c",
+"libduel_eng:09ee10a4",
+"libduel_eng:09ee3108",
+"libduel_eng:09ed8aac",
+"libduel_eng:09ed59f0"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 additional query result callbacks.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ed6698 libduel_eng:09ed9410 libduel_eng:09ee08c8 libduel_eng:09ed37b0 libduel_eng:09ed7c2c libduel_eng:09edbf4c libduel_eng:09ee10a4 libduel_eng:09ee3108 libduel_eng:09ed8aac libd",
+"updated": "2026-12-15T20:17:06Z",
+"created": "2026-12-15T14:49:22Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/106",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 105,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e81998",
+"libduel_eng:09e82b54",
+"libduel_eng:09e86c70",
+"libduel_eng:09e87308",
+"libduel_eng:09ed3010",
+"libduel_eng:09ed3440",
+"libduel_eng:09ed377c",
+"libduel_eng:09ed5ca8",
+"libduel_eng:09ed829c",
+"libduel_eng:09edbdcc"
+],
+"targets": [
+[
+"libduel_eng:09e81998",
+"libduel_eng:09e82b54",
+"libduel_eng:09e86c70",
+"libduel_eng:09e87308",
+"libduel_eng:09ed3010",
+"libduel_eng:09ed3440",
+"libduel_eng:09ed377c",
+"libduel_eng:09ed5ca8",
+"libduel_eng:09ed829c",
+"libduel_eng:09edbdcc"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e81998",
+"libduel_eng:09e82b54",
+"libduel_eng:09e86c70",
+"libduel_eng:09e87308",
+"libduel_eng:09ed3010",
+"libduel_eng:09ed3440",
+"libduel_eng:09ed377c",
+"libduel_eng:09ed5ca8",
+"libduel_eng:09ed829c",
+"libduel_eng:09edbdcc"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 coordinate and opponent query callbacks.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e81998 libduel_eng:09e82b54 libduel_eng:09e86c70 libduel_eng:09e87308 libduel_eng:09ed3010 libduel_eng:09ed3440 libduel_eng:09ed377c libduel_eng:09ed5ca8 libduel_eng:09ed829c libd",
+"updated": "2026-12-15T20:17:07Z",
+"created": "2026-12-15T14:49:21Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/105",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 104,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ed466c",
+"libduel_eng:09ed6180",
+"libduel_eng:09edc104",
+"libduel_eng:09edadfc",
+"libduel_eng:09edae30",
+"libduel_eng:09ede340",
+"libduel_eng:09edf610",
+"libduel_eng:09ee2cdc",
+"libduel_eng:09e7af54",
+"libduel_eng:09e7b004"
+],
+"targets": [
+[
+"libduel_eng:09ed466c",
+"libduel_eng:09ed6180",
+"libduel_eng:09edc104",
+"libduel_eng:09edadfc",
+"libduel_eng:09edae30",
+"libduel_eng:09ede340",
+"libduel_eng:09edf610",
+"libduel_eng:09ee2cdc",
+"libduel_eng:09e7af54",
+"libduel_eng:09e7b004"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ed466c",
+"libduel_eng:09ed6180",
+"libduel_eng:09edc104",
+"libduel_eng:09edadfc",
+"libduel_eng:09edae30",
+"libduel_eng:09ede340",
+"libduel_eng:09edf610",
+"libduel_eng:09ee2cdc",
+"libduel_eng:09e7af54",
+"libduel_eng:09e7b004"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 event and turn predicates.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ed466c libduel_eng:09ed6180 libduel_eng:09edc104 libduel_eng:09edadfc libduel_eng:09edae30 libduel_eng:09ede340 libduel_eng:09edf610 libduel_eng:09ee2cdc libduel_eng:09e7af54 libd",
+"updated": "2026-12-15T20:17:07Z",
+"created": "2026-12-15T14:49:19Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/104",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 103,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ed61bc",
+"libduel_eng:09ed6868",
+"libduel_eng:09eda330",
+"libduel_eng:09edd4d0",
+"libduel_eng:09ede37c",
+"libduel_eng:09ede3e8",
+"libduel_eng:09edf5d4",
+"libduel_eng:09edf6ac",
+"libduel_eng:09ee08f4",
+"libduel_eng:09ee2364"
+],
+"targets": [
+[
+"libduel_eng:09ed61bc",
+"libduel_eng:09ed6868",
+"libduel_eng:09eda330",
+"libduel_eng:09edd4d0",
+"libduel_eng:09ede37c",
+"libduel_eng:09ede3e8",
+"libduel_eng:09edf5d4",
+"libduel_eng:09edf6ac",
+"libduel_eng:09ee08f4",
+"libduel_eng:09ee2364"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ed61bc",
+"libduel_eng:09ed6868",
+"libduel_eng:09eda330",
+"libduel_eng:09edd4d0",
+"libduel_eng:09ede37c",
+"libduel_eng:09ede3e8",
+"libduel_eng:09edf5d4",
+"libduel_eng:09edf6ac",
+"libduel_eng:09ee08f4",
+"libduel_eng:09ee2364"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 player record threshold callbacks.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ed61bc libduel_eng:09ed6868 libduel_eng:09eda330 libduel_eng:09edd4d0 libduel_eng:09ede37c libduel_eng:09ede3e8 libduel_eng:09edf5d4 libduel_eng:09edf6ac libduel_eng:09ee08f4 libd",
+"updated": "2026-12-15T20:17:07Z",
+"created": "2026-12-15T14:49:17Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/103",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 102,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ec7ca0",
+"libduel_eng:09ec80d8",
+"libduel_eng:09ecaa7c",
+"libduel_eng:09ec9380",
+"libduel_eng:09ecccc4",
+"libduel_eng:09efa7d0",
+"libduel_eng:09ec7f54",
+"libduel_eng:09ec9100",
+"libduel_eng:09ee6f14",
+"libduel_eng:09ef820c"
+],
+"targets": [
+[
+"libduel_eng:09ec7ca0",
+"libduel_eng:09ec80d8",
+"libduel_eng:09ecaa7c",
+"libduel_eng:09ec9380",
+"libduel_eng:09ecccc4",
+"libduel_eng:09efa7d0",
+"libduel_eng:09ec7f54",
+"libduel_eng:09ec9100",
+"libduel_eng:09ee6f14",
+"libduel_eng:09ef820c"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ec7ca0",
+"libduel_eng:09ec80d8",
+"libduel_eng:09ecaa7c",
+"libduel_eng:09ec9380",
+"libduel_eng:09ecccc4",
+"libduel_eng:09efa7d0",
+"libduel_eng:09ec7f54",
+"libduel_eng:09ec9100",
+"libduel_eng:09ee6f14",
+"libduel_eng:09ef820c"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 coordinate and serial requests.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ec7ca0 libduel_eng:09ec80d8 libduel_eng:09ecaa7c libduel_eng:09ec9380 libduel_eng:09ecccc4 libduel_eng:09efa7d0 libduel_eng:09ec7f54 libduel_eng:09ec9100 libduel_eng:09ee6f14 libd",
+"updated": "2026-12-15T20:17:08Z",
+"created": "2026-12-15T14:49:14Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/102",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 101,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ecb1cc",
+"libduel_eng:09ecb8a0",
+"libduel_eng:09ef70a8",
+"libduel_eng:09efaea8",
+"libduel_eng:09efc810",
+"libduel_eng:09efcdc0",
+"libduel_eng:09efd884",
+"libduel_eng:09f00380",
+"libduel_eng:09f01060",
+"libduel_eng:09ef8810"
+],
+"targets": [
+[
+"libduel_eng:09ecb1cc",
+"libduel_eng:09ecb8a0",
+"libduel_eng:09ef70a8",
+"libduel_eng:09efaea8",
+"libduel_eng:09efc810",
+"libduel_eng:09efcdc0",
+"libduel_eng:09efd884",
+"libduel_eng:09f00380",
+"libduel_eng:09f01060",
+"libduel_eng:09ef8810"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ecb1cc",
+"libduel_eng:09ecb8a0",
+"libduel_eng:09ef70a8",
+"libduel_eng:09efaea8",
+"libduel_eng:09efc810",
+"libduel_eng:09efcdc0",
+"libduel_eng:09efd884",
+"libduel_eng:09f00380",
+"libduel_eng:09f01060",
+"libduel_eng:09ef8810"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 context ID requests.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ecb1cc libduel_eng:09ecb8a0 libduel_eng:09ef70a8 libduel_eng:09efaea8 libduel_eng:09efc810 libduel_eng:09efcdc0 libduel_eng:09efd884 libduel_eng:09f00380 libduel_eng:09f01060 libd",
+"updated": "2026-12-15T20:17:08Z",
+"created": "2026-12-15T14:49:03Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/101",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 100,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e82a68",
+"libduel_eng:09e855f0",
+"libduel_eng:09ec952c",
+"libduel_eng:09ecb384",
+"libduel_eng:09ecce5c",
+"libduel_eng:09ece89c",
+"libduel_eng:09ecf3b4",
+"libduel_eng:09ed3fb8",
+"libduel_eng:09edac7c",
+"libduel_eng:09edddc4"
+],
+"targets": [
+[
+"libduel_eng:09e82a68",
+"libduel_eng:09e855f0",
+"libduel_eng:09ec952c",
+"libduel_eng:09ecb384",
+"libduel_eng:09ecce5c",
+"libduel_eng:09ece89c",
+"libduel_eng:09ecf3b4",
+"libduel_eng:09ed3fb8",
+"libduel_eng:09edac7c",
+"libduel_eng:09edddc4"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e82a68",
+"libduel_eng:09e855f0",
+"libduel_eng:09ec952c",
+"libduel_eng:09ecb384",
+"libduel_eng:09ecce5c",
+"libduel_eng:09ece89c",
+"libduel_eng:09ecf3b4",
+"libduel_eng:09ed3fb8",
+"libduel_eng:09edac7c",
+"libduel_eng:09edddc4"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 event and phase gates.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e82a68 libduel_eng:09e855f0 libduel_eng:09ec952c libduel_eng:09ecb384 libduel_eng:09ecce5c libduel_eng:09ece89c libduel_eng:09ecf3b4 libduel_eng:09ed3fb8 libduel_eng:09edac7c libd",
+"updated": "2026-12-15T20:17:08Z",
+"created": "2026-12-15T14:33:43Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/100",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 99,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e82654",
+"libduel_eng:09e82a30",
+"libduel_eng:09e851e8",
+"libduel_eng:09e86ff4",
+"libduel_eng:09ed3400",
+"libduel_eng:09ed3704",
+"libduel_eng:09ed4388",
+"libduel_eng:09ed7d78",
+"libduel_eng:09ed97b8",
+"libduel_eng:09ed9a90"
+],
+"targets": [
+[
+"libduel_eng:09e82654",
+"libduel_eng:09e82a30",
+"libduel_eng:09e851e8",
+"libduel_eng:09e86ff4",
+"libduel_eng:09ed3400",
+"libduel_eng:09ed3704",
+"libduel_eng:09ed4388",
+"libduel_eng:09ed7d78",
+"libduel_eng:09ed97b8",
+"libduel_eng:09ed9a90"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e82654",
+"libduel_eng:09e82a30",
+"libduel_eng:09e851e8",
+"libduel_eng:09e86ff4",
+"libduel_eng:09ed3400",
+"libduel_eng:09ed3704",
+"libduel_eng:09ed4388",
+"libduel_eng:09ed7d78",
+"libduel_eng:09ed97b8",
+"libduel_eng:09ed9a90"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 player record predicates.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e82654 libduel_eng:09e82a30 libduel_eng:09e851e8 libduel_eng:09e86ff4 libduel_eng:09ed3400 libduel_eng:09ed3704 libduel_eng:09ed4388 libduel_eng:09ed7d78 libduel_eng:09ed97b8 libd",
+"updated": "2026-12-15T20:17:08Z",
+"created": "2026-12-15T14:33:42Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/99",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 98,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ec97f0",
+"libduel_eng:09ec981c",
+"libduel_eng:09ec99cc",
+"libduel_eng:09ecb4f4",
+"libduel_eng:09ecbcfc",
+"libduel_eng:09ee6b3c",
+"libduel_eng:09ee7f58",
+"libduel_eng:09ee9104",
+"libduel_eng:09eee30c",
+"libduel_eng:09ef30f8"
+],
+"targets": [
+[
+"libduel_eng:09ec97f0",
+"libduel_eng:09ec981c",
+"libduel_eng:09ec99cc",
+"libduel_eng:09ecb4f4",
+"libduel_eng:09ecbcfc",
+"libduel_eng:09ee6b3c",
+"libduel_eng:09ee7f58",
+"libduel_eng:09ee9104",
+"libduel_eng:09eee30c",
+"libduel_eng:09ef30f8"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ec97f0",
+"libduel_eng:09ec981c",
+"libduel_eng:09ec99cc",
+"libduel_eng:09ecb4f4",
+"libduel_eng:09ecbcfc",
+"libduel_eng:09ee6b3c",
+"libduel_eng:09ee7f58",
+"libduel_eng:09ee9104",
+"libduel_eng:09eee30c",
+"libduel_eng:09ef30f8"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 context action requests.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ec97f0 libduel_eng:09ec981c libduel_eng:09ec99cc libduel_eng:09ecb4f4 libduel_eng:09ecbcfc libduel_eng:09ee6b3c libduel_eng:09ee7f58 libduel_eng:09ee9104 libduel_eng:09eee30c libd",
+"updated": "2026-12-15T20:17:09Z",
+"created": "2026-12-15T14:33:40Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/98",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 97,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e82994",
+"libduel_eng:09e8467c",
+"libduel_eng:09e848bc",
+"libduel_eng:09e855c0",
+"libduel_eng:09e87168",
+"libduel_eng:09e86f10",
+"libduel_eng:09ed7d4c",
+"libduel_eng:09ed978c",
+"libduel_eng:09edbd98",
+"libduel_eng:09ede3b8"
+],
+"targets": [
+[
+"libduel_eng:09e82994",
+"libduel_eng:09e8467c",
+"libduel_eng:09e848bc",
+"libduel_eng:09e855c0",
+"libduel_eng:09e87168",
+"libduel_eng:09e86f10",
+"libduel_eng:09ed7d4c",
+"libduel_eng:09ed978c",
+"libduel_eng:09edbd98",
+"libduel_eng:09ede3b8"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e82994",
+"libduel_eng:09e8467c",
+"libduel_eng:09e848bc",
+"libduel_eng:09e855c0",
+"libduel_eng:09e87168",
+"libduel_eng:09e86f10",
+"libduel_eng:09ed7d4c",
+"libduel_eng:09ed978c",
+"libduel_eng:09edbd98",
+"libduel_eng:09ede3b8"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 owner criteria.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e82994 libduel_eng:09e8467c libduel_eng:09e848bc libduel_eng:09e855c0 libduel_eng:09e87168 libduel_eng:09e86f10 libduel_eng:09ed7d4c libduel_eng:09ed978c libduel_eng:09edbd98 libd",
+"updated": "2026-12-15T20:17:09Z",
+"created": "2026-12-15T14:33:38Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/97",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 96,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e81344",
+"libduel_eng:09e78d7c",
+"libduel_eng:09e81600",
+"libduel_eng:09e81630",
+"libduel_eng:09e8211c",
+"libduel_eng:09e82624",
+"libduel_eng:09e8455c",
+"libduel_eng:09e86e28",
+"libduel_eng:09e86e54",
+"libduel_eng:09e86e84"
+],
+"targets": [
+[
+"libduel_eng:09e81344",
+"libduel_eng:09e78d7c",
+"libduel_eng:09e81600",
+"libduel_eng:09e81630",
+"libduel_eng:09e8211c",
+"libduel_eng:09e82624",
+"libduel_eng:09e8455c",
+"libduel_eng:09e86e28",
+"libduel_eng:09e86e54",
+"libduel_eng:09e86e84"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e81344",
+"libduel_eng:09e78d7c",
+"libduel_eng:09e81600",
+"libduel_eng:09e81630",
+"libduel_eng:09e8211c",
+"libduel_eng:09e82624",
+"libduel_eng:09e8455c",
+"libduel_eng:09e86e28",
+"libduel_eng:09e86e54",
+"libduel_eng:09e86e84"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 opponent predicates.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e81344 libduel_eng:09e78d7c libduel_eng:09e81600 libduel_eng:09e81630 libduel_eng:09e8211c libduel_eng:09e82624 libduel_eng:09e8455c libduel_eng:09e86e28 libduel_eng:09e86e54 libd",
+"updated": "2026-12-15T20:17:09Z",
+"created": "2026-12-15T14:33:37Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/96",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 95,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e85888",
+"libduel_eng:09e858cc",
+"libduel_eng:09e8686c",
+"libduel_eng:09e99564",
+"libduel_eng:09e9970c",
+"libduel_eng:09eb12d8",
+"libduel_eng:09eb5c18",
+"libduel_eng:09ed2dcc",
+"libduel_eng:09ed893c",
+"libduel_eng:09ee2d6c"
+],
+"targets": [
+[
+"libduel_eng:09e85888",
+"libduel_eng:09e858cc",
+"libduel_eng:09e8686c",
+"libduel_eng:09e99564",
+"libduel_eng:09e9970c",
+"libduel_eng:09eb12d8",
+"libduel_eng:09eb5c18",
+"libduel_eng:09ed2dcc",
+"libduel_eng:09ed893c",
+"libduel_eng:09ee2d6c"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e85888",
+"libduel_eng:09e858cc",
+"libduel_eng:09e8686c",
+"libduel_eng:09e99564",
+"libduel_eng:09e9970c",
+"libduel_eng:09eb12d8",
+"libduel_eng:09eb5c18",
+"libduel_eng:09ed2dcc",
+"libduel_eng:09ed893c",
+"libduel_eng:09ee2d6c"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 native argument forwarding.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e85888 libduel_eng:09e858cc libduel_eng:09e8686c libduel_eng:09e99564 libduel_eng:09e9970c libduel_eng:09eb12d8 libduel_eng:09eb5c18 libduel_eng:09ed2dcc libduel_eng:09ed893c libd",
+"updated": "2026-12-15T20:17:09Z",
+"created": "2026-12-15T14:16:36Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/95",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 94,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09eca47c",
+"libduel_eng:09ecb1a4",
+"libduel_eng:09ed8e94",
+"libduel_eng:09edb22c",
+"libduel_eng:09edd7a4",
+"libduel_eng:09edd9dc",
+"libduel_eng:09ee0928",
+"libduel_eng:09ee1048",
+"libduel_eng:09f09604",
+"libduel_eng:09e814b4"
+],
+"targets": [
+[
+"libduel_eng:09eca47c",
+"libduel_eng:09ecb1a4",
+"libduel_eng:09ed8e94",
+"libduel_eng:09edb22c",
+"libduel_eng:09edd7a4",
+"libduel_eng:09edd9dc",
+"libduel_eng:09ee0928",
+"libduel_eng:09ee1048",
+"libduel_eng:09f09604",
+"libduel_eng:09e814b4"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09eca47c",
+"libduel_eng:09ecb1a4",
+"libduel_eng:09ed8e94",
+"libduel_eng:09edb22c",
+"libduel_eng:09edd7a4",
+"libduel_eng:09edd9dc",
+"libduel_eng:09ee0928",
+"libduel_eng:09ee1048",
+"libduel_eng:09f09604",
+"libduel_eng:09e814b4"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 callback result adapters.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eca47c libduel_eng:09ecb1a4 libduel_eng:09ed8e94 libduel_eng:09edb22c libduel_eng:09edd7a4 libduel_eng:09edd9dc libduel_eng:09ee0928 libduel_eng:09ee1048 libduel_eng:09f09604 libd",
+"updated": "2026-12-15T20:17:10Z",
+"created": "2026-12-15T14:16:34Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/94",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 93,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ed84c4",
+"libduel_eng:09edc540",
+"libduel_eng:09edd2f4",
+"libduel_eng:09ee00c0",
+"libduel_eng:09ee08a0",
+"libduel_eng:09ee1d68",
+"libduel_eng:09ee2588",
+"libduel_eng:09eda164",
+"libduel_eng:09edd3f4",
+"libduel_eng:09edd77c"
+],
+"targets": [
+[
+"libduel_eng:09ed84c4",
+"libduel_eng:09edc540",
+"libduel_eng:09edd2f4",
+"libduel_eng:09ee00c0",
+"libduel_eng:09ee08a0",
+"libduel_eng:09ee1d68",
+"libduel_eng:09ee2588",
+"libduel_eng:09eda164",
+"libduel_eng:09edd3f4",
+"libduel_eng:09edd77c"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ed84c4",
+"libduel_eng:09edc540",
+"libduel_eng:09edd2f4",
+"libduel_eng:09ee00c0",
+"libduel_eng:09ee08a0",
+"libduel_eng:09ee1d68",
+"libduel_eng:09ee2588",
+"libduel_eng:09eda164",
+"libduel_eng:09edd3f4",
+"libduel_eng:09edd77c"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 owner and field predicates.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ed84c4 libduel_eng:09edc540 libduel_eng:09edd2f4 libduel_eng:09ee00c0 libduel_eng:09ee08a0 libduel_eng:09ee1d68 libduel_eng:09ee2588 libduel_eng:09eda164 libduel_eng:09edd3f4 libd",
+"updated": "2026-12-15T20:17:10Z",
+"created": "2026-12-15T14:16:32Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/93",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 92,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e85e70",
+"libduel_eng:09e85e98",
+"libduel_eng:09e872e0",
+"libduel_eng:09ebb08c",
+"libduel_eng:09ed33d8",
+"libduel_eng:09ed3478",
+"libduel_eng:09ed4364",
+"libduel_eng:09ed55a4",
+"libduel_eng:09ed7dac",
+"libduel_eng:09ed7fa0"
+],
+"targets": [
+[
+"libduel_eng:09e85e70",
+"libduel_eng:09e85e98",
+"libduel_eng:09e872e0",
+"libduel_eng:09ebb08c",
+"libduel_eng:09ed33d8",
+"libduel_eng:09ed3478",
+"libduel_eng:09ed4364",
+"libduel_eng:09ed55a4",
+"libduel_eng:09ed7dac",
+"libduel_eng:09ed7fa0"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e85e70",
+"libduel_eng:09e85e98",
+"libduel_eng:09e872e0",
+"libduel_eng:09ebb08c",
+"libduel_eng:09ed33d8",
+"libduel_eng:09ed3478",
+"libduel_eng:09ed4364",
+"libduel_eng:09ed55a4",
+"libduel_eng:09ed7dac",
+"libduel_eng:09ed7fa0"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 owner query predicates B.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e85e70 libduel_eng:09e85e98 libduel_eng:09e872e0 libduel_eng:09ebb08c libduel_eng:09ed33d8 libduel_eng:09ed3478 libduel_eng:09ed4364 libduel_eng:09ed55a4 libduel_eng:09ed7dac libd",
+"updated": "2026-12-15T20:17:11Z",
+"created": "2026-12-15T14:16:31Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/92",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 91,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e78498",
+"libduel_eng:09e7b2e8",
+"libduel_eng:09e81370",
+"libduel_eng:09e8141c",
+"libduel_eng:09e8148c",
+"libduel_eng:09e8158c",
+"libduel_eng:09e82264",
+"libduel_eng:09e82e38",
+"libduel_eng:09e853c8",
+"libduel_eng:09e858a4"
+],
+"targets": [
+[
+"libduel_eng:09e78498",
+"libduel_eng:09e7b2e8",
+"libduel_eng:09e81370",
+"libduel_eng:09e8141c",
+"libduel_eng:09e8148c",
+"libduel_eng:09e8158c",
+"libduel_eng:09e82264",
+"libduel_eng:09e82e38",
+"libduel_eng:09e853c8",
+"libduel_eng:09e858a4"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e78498",
+"libduel_eng:09e7b2e8",
+"libduel_eng:09e81370",
+"libduel_eng:09e8141c",
+"libduel_eng:09e8148c",
+"libduel_eng:09e8158c",
+"libduel_eng:09e82264",
+"libduel_eng:09e82e38",
+"libduel_eng:09e853c8",
+"libduel_eng:09e858a4"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 owner query predicates A.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e78498 libduel_eng:09e7b2e8 libduel_eng:09e81370 libduel_eng:09e8141c libduel_eng:09e8148c libduel_eng:09e8158c libduel_eng:09e82264 libduel_eng:09e82e38 libduel_eng:09e853c8 libd",
+"updated": "2026-12-15T20:17:11Z",
+"created": "2026-12-15T14:16:28Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/91",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 90,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09edd930",
+"libduel_eng:09ee1170",
+"libduel_eng:09ee16d8",
+"libduel_eng:09ee2434",
+"libduel_eng:09ee9df0",
+"libduel_eng:09ecc0c8",
+"libduel_eng:09ee6b6c",
+"libduel_eng:09ee82e8",
+"libduel_eng:09ee9dd0",
+"libduel_eng:09ef8e84"
+],
+"targets": [
+[
+"libduel_eng:09edd930",
+"libduel_eng:09ee1170",
+"libduel_eng:09ee16d8",
+"libduel_eng:09ee2434",
+"libduel_eng:09ee9df0",
+"libduel_eng:09ecc0c8",
+"libduel_eng:09ee6b6c",
+"libduel_eng:09ee82e8",
+"libduel_eng:09ee9dd0",
+"libduel_eng:09ef8e84"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09edd930",
+"libduel_eng:09ee1170",
+"libduel_eng:09ee16d8",
+"libduel_eng:09ee2434",
+"libduel_eng:09ee9df0",
+"libduel_eng:09ecc0c8",
+"libduel_eng:09ee6b6c",
+"libduel_eng:09ee82e8",
+"libduel_eng:09ee9dd0",
+"libduel_eng:09ef8e84"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 state and action callbacks.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09edd930 libduel_eng:09ee1170 libduel_eng:09ee16d8 libduel_eng:09ee2434 libduel_eng:09ee9df0 libduel_eng:09ecc0c8 libduel_eng:09ee6b6c libduel_eng:09ee82e8 libduel_eng:09ee9dd0 libd",
+"updated": "2026-12-15T20:17:11Z",
+"created": "2026-12-15T14:16:26Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/90",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 89,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e76f14",
+"libduel_eng:09e77ca8",
+"libduel_eng:09e7865c",
+"libduel_eng:09e8133c",
+"libduel_eng:09eb4564",
+"libduel_eng:09eb456c",
+"libduel_eng:09ed37dc",
+"libduel_eng:09ed5f8c",
+"libduel_eng:09ed6e1c",
+"libduel_eng:09ed8c10"
+],
+"targets": [
+[
+"libduel_eng:09e76f14",
+"libduel_eng:09e77ca8",
+"libduel_eng:09e7865c",
+"libduel_eng:09e8133c",
+"libduel_eng:09eb4564",
+"libduel_eng:09eb456c",
+"libduel_eng:09ed37dc",
+"libduel_eng:09ed5f8c",
+"libduel_eng:09ed6e1c",
+"libduel_eng:09ed8c10"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e76f14",
+"libduel_eng:09e77ca8",
+"libduel_eng:09e7865c",
+"libduel_eng:09e8133c",
+"libduel_eng:09eb4564",
+"libduel_eng:09eb456c",
+"libduel_eng:09ed37dc",
+"libduel_eng:09ed5f8c",
+"libduel_eng:09ed6e1c",
+"libduel_eng:09ed8c10"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 context state predicates.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e76f14 libduel_eng:09e77ca8 libduel_eng:09e7865c libduel_eng:09e8133c libduel_eng:09eb4564 libduel_eng:09eb456c libduel_eng:09ed37dc libduel_eng:09ed5f8c libduel_eng:09ed6e1c libd",
+"updated": "2026-12-15T20:17:11Z",
+"created": "2026-12-15T14:16:24Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/89",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 88,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f13c7c",
+"libduel_eng:09f10ed8",
+"libduel_eng:09f12178",
+"libduel_eng:09f21b2c",
+"libduel_eng:09f2a3fc",
+"libduel_eng:09f2a7ec",
+"libduel_eng:09f2a7f4",
+"libduel_eng:09f2d838"
+],
+"targets": [
+[
+"libduel_eng:09f13c7c",
+"libduel_eng:09f10ed8",
+"libduel_eng:09f12178",
+"libduel_eng:09f21b2c",
+"libduel_eng:09f2a3fc",
+"libduel_eng:09f2a7ec",
+"libduel_eng:09f2a7f4",
+"libduel_eng:09f2d838"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f13c7c",
+"libduel_eng:09f10ed8",
+"libduel_eng:09f12178",
+"libduel_eng:09f21b2c",
+"libduel_eng:09f2a3fc",
+"libduel_eng:09f2a7ec",
+"libduel_eng:09f2a7f4",
+"libduel_eng:09f2d838"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 coordinate and selection forwarding adapters.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f13c7c libduel_eng:09f10ed8 libduel_eng:09f12178 libduel_eng:09f21b2c libduel_eng:09f2a3fc libduel_eng:09f2a7ec libduel_eng:09f2a7f4 libduel_eng:09f2d838",
+"updated": "2026-12-15T20:17:12Z",
+"created": "2026-12-15T12:59:38Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/88",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 87,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f28a8c",
+"libduel_eng:09f28ab0",
+"libduel_eng:09f2f8f4",
+"libduel_eng:09f2f318",
+"libduel_eng:09f39ad4",
+"libduel_eng:09f3a470",
+"libduel_eng:09f3a580",
+"libduel_eng:09f3a644",
+"libduel_eng:09f2d07c",
+"libduel_eng:09f2fa48"
+],
+"targets": [
+[
+"libduel_eng:09f28a8c",
+"libduel_eng:09f28ab0",
+"libduel_eng:09f2f8f4",
+"libduel_eng:09f2f318",
+"libduel_eng:09f39ad4",
+"libduel_eng:09f3a470",
+"libduel_eng:09f3a580",
+"libduel_eng:09f3a644",
+"libduel_eng:09f2d07c",
+"libduel_eng:09f2fa48"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f28a8c",
+"libduel_eng:09f28ab0",
+"libduel_eng:09f2f8f4",
+"libduel_eng:09f2f318",
+"libduel_eng:09f39ad4",
+"libduel_eng:09f3a470",
+"libduel_eng:09f3a580",
+"libduel_eng:09f3a644",
+"libduel_eng:09f2d07c",
+"libduel_eng:09f2fa48"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 packet producer and consumer utility adapters.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f28a8c libduel_eng:09f28ab0 libduel_eng:09f2f8f4 libduel_eng:09f2f318 libduel_eng:09f39ad4 libduel_eng:09f3a470 libduel_eng:09f3a580 libduel_eng:09f3a644 libduel_eng:09f2d07c libd",
+"updated": "2026-12-15T20:17:12Z",
+"created": "2026-12-15T12:59:36Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/87",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 86,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f14174",
+"libduel_eng:09f14430",
+"libduel_eng:09f14a14",
+"libduel_eng:09f14ab8",
+"libduel_eng:09f150b4",
+"libduel_eng:09f15398",
+"libduel_eng:09f15668",
+"libduel_eng:09f1377c",
+"libduel_eng:09f137b0",
+"libduel_eng:09f13c48"
+],
+"targets": [
+[
+"libduel_eng:09f14174",
+"libduel_eng:09f14430",
+"libduel_eng:09f14a14",
+"libduel_eng:09f14ab8",
+"libduel_eng:09f150b4",
+"libduel_eng:09f15398",
+"libduel_eng:09f15668",
+"libduel_eng:09f1377c",
+"libduel_eng:09f137b0",
+"libduel_eng:09f13c48"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f14174",
+"libduel_eng:09f14430",
+"libduel_eng:09f14a14",
+"libduel_eng:09f14ab8",
+"libduel_eng:09f150b4",
+"libduel_eng:09f15398",
+"libduel_eng:09f15668",
+"libduel_eng:09f1377c",
+"libduel_eng:09f137b0",
+"libduel_eng:09f13c48"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 effect-context selection callbacks.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f14174 libduel_eng:09f14430 libduel_eng:09f14a14 libduel_eng:09f14ab8 libduel_eng:09f150b4 libduel_eng:09f15398 libduel_eng:09f15668 libduel_eng:09f1377c libduel_eng:09f137b0 libd",
+"updated": "2026-12-15T20:17:12Z",
+"created": "2026-12-15T12:59:34Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/86",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 85,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f2bd04",
+"libduel_eng:09f2bdf8",
+"libduel_eng:09f2be28",
+"libduel_eng:09f2be58",
+"libduel_eng:09f2c0b0",
+"libduel_eng:09f2ccb4",
+"libduel_eng:09f2cd80",
+"libduel_eng:09f2d048",
+"libduel_eng:09f2fe38",
+"libduel_eng:09f30664"
+],
+"targets": [
+[
+"libduel_eng:09f2bd04",
+"libduel_eng:09f2bdf8",
+"libduel_eng:09f2be28",
+"libduel_eng:09f2be58",
+"libduel_eng:09f2c0b0",
+"libduel_eng:09f2ccb4",
+"libduel_eng:09f2cd80",
+"libduel_eng:09f2d048",
+"libduel_eng:09f2fe38",
+"libduel_eng:09f30664"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f2bd04",
+"libduel_eng:09f2bdf8",
+"libduel_eng:09f2be28",
+"libduel_eng:09f2be58",
+"libduel_eng:09f2c0b0",
+"libduel_eng:09f2ccb4",
+"libduel_eng:09f2cd80",
+"libduel_eng:09f2d048",
+"libduel_eng:09f2fe38",
+"libduel_eng:09f30664"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 native packet encoding adapters.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f2bd04 libduel_eng:09f2bdf8 libduel_eng:09f2be28 libduel_eng:09f2be58 libduel_eng:09f2c0b0 libduel_eng:09f2ccb4 libduel_eng:09f2cd80 libduel_eng:09f2d048 libduel_eng:09f2fe38 libd",
+"updated": "2026-12-15T20:17:12Z",
+"created": "2026-12-15T12:59:33Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/85",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 84,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f5b110",
+"libduel_eng:09f5b280",
+"libduel_eng:09f40d68",
+"libduel_eng:09f44114",
+"libduel_eng:09f21cdc"
+],
+"targets": [
+[
+"libduel_eng:09f5b110",
+"libduel_eng:09f5b280",
+"libduel_eng:09f40d68",
+"libduel_eng:09f44114",
+"libduel_eng:09f21cdc"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f5b110",
+"libduel_eng:09f5b280",
+"libduel_eng:09f40d68",
+"libduel_eng:09f44114",
+"libduel_eng:09f21cdc"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 deferred command accounting/encoding, Deck shuffle consumer, and original 6550 rule/candidate queries.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f5b110 libduel_eng:09f5b280 libduel_eng:09f40d68 libduel_eng:09f44114 libduel_eng:09f21cdc",
+"updated": "2026-12-15T20:17:13Z",
+"created": "2026-12-15T11:46:21Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/84",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 83,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb28f0",
+"libduel_eng:09f38f00",
+"libduel_eng:09f15694"
+],
+"targets": [
+[
+"libduel_eng:09eb28f0",
+"libduel_eng:09f38f00",
+"libduel_eng:09f15694"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09eb28f0",
+"libduel_eng:09f38f00",
+"libduel_eng:09f15694"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 native candidate selection initialization, action packet enqueue and notification publishing.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb28f0 libduel_eng:09f38f00 libduel_eng:09f15694",
+"updated": "2026-12-15T20:17:13Z",
+"created": "2026-12-15T11:09:20Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/83",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 82,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f2c0c4",
+"libduel_eng:09f2c174",
+"libduel_eng:09f2c210",
+"libduel_eng:09f2c294",
+"libduel_eng:09f2c2f4"
+],
+"targets": [
+[
+"libduel_eng:09f2c0c4",
+"libduel_eng:09f2c174",
+"libduel_eng:09f2c210",
+"libduel_eng:09f2c294",
+"libduel_eng:09f2c2f4"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f2c0c4",
+"libduel_eng:09f2c174",
+"libduel_eng:09f2c210",
+"libduel_eng:09f2c294",
+"libduel_eng:09f2c2f4"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 notification batch depth, deferred open/close, and mode-change packet boundaries.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f2c0c4 libduel_eng:09f2c174 libduel_eng:09f2c210 libduel_eng:09f2c294 libduel_eng:09f2c2f4",
+"updated": "2026-12-15T20:17:13Z",
+"created": "2026-12-15T11:08:56Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/82",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 81,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f38d00",
+"libduel_eng:09f38d08",
+"libduel_eng:09f4b2d0",
+"libduel_eng:09f4aac8",
+"libduel_eng:09f4be20",
+"libduel_eng:09f4d758",
+"libduel_eng:09f4ee6c"
+],
+"targets": [
+[
+"libduel_eng:09f38d00",
+"libduel_eng:09f38d08",
+"libduel_eng:09f4b2d0",
+"libduel_eng:09f4aac8",
+"libduel_eng:09f4be20",
+"libduel_eng:09f4d758",
+"libduel_eng:09f4ee6c"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f38d00",
+"libduel_eng:09f38d08",
+"libduel_eng:09f4b2d0",
+"libduel_eng:09f4aac8",
+"libduel_eng:09f4be20",
+"libduel_eng:09f4d758",
+"libduel_eng:09f4ee6c"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 life-point and field utility adapters.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f38d00 libduel_eng:09f38d08 libduel_eng:09f4b2d0 libduel_eng:09f4aac8 libduel_eng:09f4be20 libduel_eng:09f4d758 libduel_eng:09f4ee6c",
+"updated": "2026-12-15T20:17:14Z",
+"created": "2026-12-15T10:10:37Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/81",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 80,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f358c0",
+"libduel_eng:09f3592c",
+"libduel_eng:09f35b78",
+"libduel_eng:09f35d34",
+"libduel_eng:09f35e08",
+"libduel_eng:09f35e4c",
+"libduel_eng:09f36054",
+"libduel_eng:09f36098",
+"libduel_eng:09f3614c",
+"libduel_eng:09f359ac"
+],
+"targets": [
+[
+"libduel_eng:09f358c0",
+"libduel_eng:09f3592c",
+"libduel_eng:09f35b78",
+"libduel_eng:09f35d34",
+"libduel_eng:09f35e08",
+"libduel_eng:09f35e4c",
+"libduel_eng:09f36054",
+"libduel_eng:09f36098",
+"libduel_eng:09f3614c",
+"libduel_eng:09f359ac"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f358c0",
+"libduel_eng:09f3592c",
+"libduel_eng:09f35b78",
+"libduel_eng:09f35d34",
+"libduel_eng:09f35e08",
+"libduel_eng:09f35e4c",
+"libduel_eng:09f36054",
+"libduel_eng:09f36098",
+"libduel_eng:09f3614c",
+"libduel_eng:09f359ac"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 masked movement request adapters.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f358c0 libduel_eng:09f3592c libduel_eng:09f35b78 libduel_eng:09f35d34 libduel_eng:09f35e08 libduel_eng:09f35e4c libduel_eng:09f36054 libduel_eng:09f36098 libduel_eng:09f3614c libd",
+"updated": "2026-12-15T20:17:14Z",
+"created": "2026-12-15T10:10:35Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/80",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 79,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09e8d3e4",
+"libduel_eng:09f0e500",
+"libduel_eng:09f10134",
+"libduel_eng:09f10158",
+"libduel_eng:09f10188",
+"libduel_eng:09f101b4",
+"libduel_eng:09f0e80c",
+"libduel_eng:09f0fb30",
+"libduel_eng:09f0e8ac",
+"libduel_eng:09f0ec58"
+],
+"targets": [
+[
+"libduel_eng:09e8d3e4",
+"libduel_eng:09f0e500",
+"libduel_eng:09f10134",
+"libduel_eng:09f10158",
+"libduel_eng:09f10188",
+"libduel_eng:09f101b4",
+"libduel_eng:09f0e80c",
+"libduel_eng:09f0fb30",
+"libduel_eng:09f0e8ac",
+"libduel_eng:09f0ec58"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09e8d3e4",
+"libduel_eng:09f0e500",
+"libduel_eng:09f10134",
+"libduel_eng:09f10158",
+"libduel_eng:09f10188",
+"libduel_eng:09f101b4",
+"libduel_eng:09f0e80c",
+"libduel_eng:09f0fb30",
+"libduel_eng:09f0e8ac",
+"libduel_eng:09f0ec58"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 operand persistence and coordinate queries.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09e8d3e4 libduel_eng:09f0e500 libduel_eng:09f10134 libduel_eng:09f10158 libduel_eng:09f10188 libduel_eng:09f101b4 libduel_eng:09f0e80c libduel_eng:09f0fb30 libduel_eng:09f0e8ac libd",
+"updated": "2026-12-15T20:17:14Z",
+"created": "2026-12-15T10:10:33Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/79",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 78,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f43784",
+"libduel_eng:09f41e58",
+"libduel_eng:09f62ba4",
+"libduel_eng:09f62c44",
+"libduel_eng:09f62cf4",
+"libduel_eng:09f62d0c",
+"libduel_eng:09f62d38",
+"libduel_eng:09f62d54",
+"libduel_eng:09f622fc",
+"libduel_eng:09f623b4"
+],
+"targets": [
+[
+"libduel_eng:09f43784",
+"libduel_eng:09f41e58",
+"libduel_eng:09f62ba4",
+"libduel_eng:09f62c44",
+"libduel_eng:09f62cf4",
+"libduel_eng:09f62d0c",
+"libduel_eng:09f62d38",
+"libduel_eng:09f62d54",
+"libduel_eng:09f622fc",
+"libduel_eng:09f623b4"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f43784",
+"libduel_eng:09f41e58",
+"libduel_eng:09f62ba4",
+"libduel_eng:09f62c44",
+"libduel_eng:09f62cf4",
+"libduel_eng:09f62d0c",
+"libduel_eng:09f62d38",
+"libduel_eng:09f62d54",
+"libduel_eng:09f622fc",
+"libduel_eng:09f623b4"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 mode, log and deck setup.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f43784 libduel_eng:09f41e58 libduel_eng:09f62ba4 libduel_eng:09f62c44 libduel_eng:09f62cf4 libduel_eng:09f62d0c libduel_eng:09f62d38 libduel_eng:09f62d54 libduel_eng:09f622fc libd",
+"updated": "2026-12-15T20:17:14Z",
+"created": "2026-12-15T09:34:25Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/78",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 77,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f5a224",
+"libduel_eng:09f5a264",
+"libduel_eng:09f5a690",
+"libduel_eng:09f5afac",
+"libduel_eng:09f5b0a8",
+"libduel_eng:09f5b0dc",
+"libduel_eng:09f5bc68",
+"libduel_eng:09f5bde4",
+"libduel_eng:09f5c2f8",
+"libduel_eng:09f524e0"
+],
+"targets": [
+[
+"libduel_eng:09f5a224",
+"libduel_eng:09f5a264",
+"libduel_eng:09f5a690",
+"libduel_eng:09f5afac",
+"libduel_eng:09f5b0a8",
+"libduel_eng:09f5b0dc",
+"libduel_eng:09f5bc68",
+"libduel_eng:09f5bde4",
+"libduel_eng:09f5c2f8",
+"libduel_eng:09f524e0"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f5a224",
+"libduel_eng:09f5a264",
+"libduel_eng:09f5a690",
+"libduel_eng:09f5afac",
+"libduel_eng:09f5b0a8",
+"libduel_eng:09f5b0dc",
+"libduel_eng:09f5bc68",
+"libduel_eng:09f5bde4",
+"libduel_eng:09f5c2f8",
+"libduel_eng:09f524e0"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 stat and message adapters.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f5a224 libduel_eng:09f5a264 libduel_eng:09f5a690 libduel_eng:09f5afac libduel_eng:09f5b0a8 libduel_eng:09f5b0dc libduel_eng:09f5bc68 libduel_eng:09f5bde4 libduel_eng:09f5c2f8 libd",
+"updated": "2026-12-15T20:17:15Z",
+"created": "2026-12-15T09:34:24Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/77",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 76,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f43ab4",
+"libduel_eng:09f43d74",
+"libduel_eng:09f49b74",
+"libduel_eng:09f4aa94",
+"libduel_eng:09f4adf4",
+"libduel_eng:09f4e4cc",
+"libduel_eng:09f4f91c",
+"libduel_eng:09f53674",
+"libduel_eng:09f537a8",
+"libduel_eng:09f557cc"
+],
+"targets": [
+[
+"libduel_eng:09f43ab4",
+"libduel_eng:09f43d74",
+"libduel_eng:09f49b74",
+"libduel_eng:09f4aa94",
+"libduel_eng:09f4adf4",
+"libduel_eng:09f4e4cc",
+"libduel_eng:09f4f91c",
+"libduel_eng:09f53674",
+"libduel_eng:09f537a8",
+"libduel_eng:09f557cc"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f43ab4",
+"libduel_eng:09f43d74",
+"libduel_eng:09f49b74",
+"libduel_eng:09f4aa94",
+"libduel_eng:09f4adf4",
+"libduel_eng:09f4e4cc",
+"libduel_eng:09f4f91c",
+"libduel_eng:09f53674",
+"libduel_eng:09f537a8",
+"libduel_eng:09f557cc"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 field and target predicates.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f43ab4 libduel_eng:09f43d74 libduel_eng:09f49b74 libduel_eng:09f4aa94 libduel_eng:09f4adf4 libduel_eng:09f4e4cc libduel_eng:09f4f91c libduel_eng:09f53674 libduel_eng:09f537a8 libd",
+"updated": "2026-12-15T20:17:15Z",
+"created": "2026-12-15T09:34:22Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/76",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 75,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f45420",
+"libduel_eng:09f454b8",
+"libduel_eng:09f46510",
+"libduel_eng:09f46548",
+"libduel_eng:09f46584",
+"libduel_eng:09f469a8",
+"libduel_eng:09f469d0",
+"libduel_eng:09f46a00",
+"libduel_eng:09f46a38",
+"libduel_eng:09f442b0"
+],
+"targets": [
+[
+"libduel_eng:09f45420",
+"libduel_eng:09f454b8",
+"libduel_eng:09f46510",
+"libduel_eng:09f46548",
+"libduel_eng:09f46584",
+"libduel_eng:09f469a8",
+"libduel_eng:09f469d0",
+"libduel_eng:09f46a00",
+"libduel_eng:09f46a38",
+"libduel_eng:09f442b0"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f45420",
+"libduel_eng:09f454b8",
+"libduel_eng:09f46510",
+"libduel_eng:09f46548",
+"libduel_eng:09f46584",
+"libduel_eng:09f469a8",
+"libduel_eng:09f469d0",
+"libduel_eng:09f46a00",
+"libduel_eng:09f46a38",
+"libduel_eng:09f442b0"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 effect list queries.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f45420 libduel_eng:09f454b8 libduel_eng:09f46510 libduel_eng:09f46548 libduel_eng:09f46584 libduel_eng:09f469a8 libduel_eng:09f469d0 libduel_eng:09f46a00 libduel_eng:09f46a38 libd",
+"updated": "2026-12-15T20:17:15Z",
+"created": "2026-12-15T09:34:20Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/75",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 74,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f412ec",
+"libduel_eng:09f412f4",
+"libduel_eng:09f412fc",
+"libduel_eng:09f41304",
+"libduel_eng:09f4130c",
+"libduel_eng:09f41314",
+"libduel_eng:09f4131c",
+"libduel_eng:09f41498",
+"libduel_eng:09f41d80",
+"libduel_eng:09f41db4"
+],
+"targets": [
+[
+"libduel_eng:09f412ec",
+"libduel_eng:09f412f4",
+"libduel_eng:09f412fc",
+"libduel_eng:09f41304",
+"libduel_eng:09f4130c",
+"libduel_eng:09f41314",
+"libduel_eng:09f4131c",
+"libduel_eng:09f41498",
+"libduel_eng:09f41d80",
+"libduel_eng:09f41db4"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f412ec",
+"libduel_eng:09f412f4",
+"libduel_eng:09f412fc",
+"libduel_eng:09f41304",
+"libduel_eng:09f4130c",
+"libduel_eng:09f41314",
+"libduel_eng:09f4131c",
+"libduel_eng:09f41498",
+"libduel_eng:09f41d80",
+"libduel_eng:09f41db4"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 request phase and wait adapters.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f412ec libduel_eng:09f412f4 libduel_eng:09f412fc libduel_eng:09f41304 libduel_eng:09f4130c libduel_eng:09f41314 libduel_eng:09f4131c libduel_eng:09f41498 libduel_eng:09f41d80 libd",
+"updated": "2026-12-15T20:17:16Z",
+"created": "2026-12-15T09:34:18Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/74",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 73,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f4f4bc",
+"libduel_eng:09f4f550",
+"libduel_eng:09f4f74c",
+"libduel_eng:09f54bf0",
+"libduel_eng:09f54c84",
+"libduel_eng:09f54d0c",
+"libduel_eng:09f54d68",
+"libduel_eng:09f550cc",
+"libduel_eng:09f55154",
+"libduel_eng:09f55c44"
+],
+"targets": [
+[
+"libduel_eng:09f4f4bc",
+"libduel_eng:09f4f550",
+"libduel_eng:09f4f74c",
+"libduel_eng:09f54bf0",
+"libduel_eng:09f54c84",
+"libduel_eng:09f54d0c",
+"libduel_eng:09f54d68",
+"libduel_eng:09f550cc",
+"libduel_eng:09f55154",
+"libduel_eng:09f55c44"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f4f4bc",
+"libduel_eng:09f4f550",
+"libduel_eng:09f4f74c",
+"libduel_eng:09f54bf0",
+"libduel_eng:09f54c84",
+"libduel_eng:09f54d0c",
+"libduel_eng:09f54d68",
+"libduel_eng:09f550cc",
+"libduel_eng:09f55154",
+"libduel_eng:09f55c44"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 off-field descriptor searches and counts.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f4f4bc libduel_eng:09f4f550 libduel_eng:09f4f74c libduel_eng:09f54bf0 libduel_eng:09f54c84 libduel_eng:09f54d0c libduel_eng:09f54d68 libduel_eng:09f550cc libduel_eng:09f55154 libd",
+"updated": "2026-12-15T20:17:16Z",
+"created": "2026-12-15T09:23:55Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/73",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 72,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f4cbe4",
+"libduel_eng:09f4d0d4",
+"libduel_eng:09f4d2b8",
+"libduel_eng:09f4d840",
+"libduel_eng:09f4d8b4",
+"libduel_eng:09f4da6c",
+"libduel_eng:09f4de28",
+"libduel_eng:09f4dea0",
+"libduel_eng:09f4df0c",
+"libduel_eng:09f4f450"
+],
+"targets": [
+[
+"libduel_eng:09f4cbe4",
+"libduel_eng:09f4d0d4",
+"libduel_eng:09f4d2b8",
+"libduel_eng:09f4d840",
+"libduel_eng:09f4d8b4",
+"libduel_eng:09f4da6c",
+"libduel_eng:09f4de28",
+"libduel_eng:09f4dea0",
+"libduel_eng:09f4df0c",
+"libduel_eng:09f4f450"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f4cbe4",
+"libduel_eng:09f4d0d4",
+"libduel_eng:09f4d2b8",
+"libduel_eng:09f4d840",
+"libduel_eng:09f4d8b4",
+"libduel_eng:09f4da6c",
+"libduel_eng:09f4de28",
+"libduel_eng:09f4dea0",
+"libduel_eng:09f4df0c",
+"libduel_eng:09f4f450"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 field counts and predicates.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f4cbe4 libduel_eng:09f4d0d4 libduel_eng:09f4d2b8 libduel_eng:09f4d840 libduel_eng:09f4d8b4 libduel_eng:09f4da6c libduel_eng:09f4de28 libduel_eng:09f4dea0 libduel_eng:09f4df0c libd",
+"updated": "2026-12-15T20:17:16Z",
+"created": "2026-12-15T09:23:53Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/72",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 71,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f4c188",
+"libduel_eng:09f54878",
+"libduel_eng:09f54918",
+"libduel_eng:09f549c0",
+"libduel_eng:09f54ab4",
+"libduel_eng:09f55974",
+"libduel_eng:09f55a04",
+"libduel_eng:09f55a98",
+"libduel_eng:09f55b30",
+"libduel_eng:09f55bbc"
+],
+"targets": [
+[
+"libduel_eng:09f4c188",
+"libduel_eng:09f54878",
+"libduel_eng:09f54918",
+"libduel_eng:09f549c0",
+"libduel_eng:09f54ab4",
+"libduel_eng:09f55974",
+"libduel_eng:09f55a04",
+"libduel_eng:09f55a98",
+"libduel_eng:09f55b30",
+"libduel_eng:09f55bbc"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f4c188",
+"libduel_eng:09f54878",
+"libduel_eng:09f54918",
+"libduel_eng:09f549c0",
+"libduel_eng:09f54ab4",
+"libduel_eng:09f55974",
+"libduel_eng:09f55a04",
+"libduel_eng:09f55a98",
+"libduel_eng:09f55b30",
+"libduel_eng:09f55bbc"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 field, graveyard, banished and hand queries/reordering.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f4c188 libduel_eng:09f54878 libduel_eng:09f54918 libduel_eng:09f549c0 libduel_eng:09f54ab4 libduel_eng:09f55974 libduel_eng:09f55a04 libduel_eng:09f55a98 libduel_eng:09f55b30 libd",
+"updated": "2026-12-15T20:17:17Z",
+"created": "2026-12-15T09:11:55Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/71",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 70,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09f49e50",
+"libduel_eng:09f49e78",
+"libduel_eng:09f4a958",
+"libduel_eng:09f4a994",
+"libduel_eng:09f4ae24",
+"libduel_eng:09f4aecc",
+"libduel_eng:09f4af30",
+"libduel_eng:09f4af94",
+"libduel_eng:09f4b01c",
+"libduel_eng:09f4b0a8"
+],
+"targets": [
+[
+"libduel_eng:09f49e50",
+"libduel_eng:09f49e78",
+"libduel_eng:09f4a958",
+"libduel_eng:09f4a994",
+"libduel_eng:09f4ae24",
+"libduel_eng:09f4aecc",
+"libduel_eng:09f4af30",
+"libduel_eng:09f4af94",
+"libduel_eng:09f4b01c",
+"libduel_eng:09f4b0a8"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09f49e50",
+"libduel_eng:09f49e78",
+"libduel_eng:09f4a958",
+"libduel_eng:09f4a994",
+"libduel_eng:09f4ae24",
+"libduel_eng:09f4aecc",
+"libduel_eng:09f4af30",
+"libduel_eng:09f4af94",
+"libduel_eng:09f4b01c",
+"libduel_eng:09f4b0a8"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 physical descriptors, serial allocation, deck storage and queries.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f49e50 libduel_eng:09f49e78 libduel_eng:09f4a958 libduel_eng:09f4a994 libduel_eng:09f4ae24 libduel_eng:09f4aecc libduel_eng:09f4af30 libduel_eng:09f4af94 libduel_eng:09f4b01c libd",
+"updated": "2026-12-15T20:17:17Z",
+"created": "2026-12-15T09:11:53Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/70",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 69,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ed0cb0",
+"libduel_eng:09eb5640",
+"libduel_eng:09eb53b0",
+"libduel_eng:09eb9654"
+],
+"targets": [
+[
+"libduel_eng:09ed0cb0",
+"libduel_eng:09eb5640",
+"libduel_eng:09eb53b0",
+"libduel_eng:09eb9654"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09ed0cb0",
+"libduel_eng:09eb5640",
+"libduel_eng:09eb53b0",
+"libduel_eng:09eb9654"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 admission policy and pending effect context scheduler (continuation of PR #168).",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ed0cb0 libduel_eng:09eb5640 libduel_eng:09eb53b0 libduel_eng:09eb9654",
+"updated": "2026-12-15T20:17:17Z",
+"created": "2026-12-15T08:56:19Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/69",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 68,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09ed12e0"
+],
+"targets": [
+[
+"libduel_eng:09ed12e0"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09ed12e0,09ee38d8,09ee3b5c,09f0e618,09f0e918,09f2fdc8,09f5a204,09f5a244",
+"updated": "2026-12-15T20:17:18Z",
+"created": "2026-12-15T08:49:31Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/68",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 67,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb4d20"
+],
+"targets": [
+[
+"libduel_eng:09eb4d20"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09eb4d20"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 native effect feasibility matcher.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb4d20",
+"updated": "2026-12-15T20:17:18Z",
+"created": "2026-12-15T06:54:14Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/67",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 66,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb3d08",
+"libduel_eng:09eb3d74",
+"libduel_eng:09eb3e40",
+"libduel_eng:09eb3e88"
+],
+"targets": [
+[
+"libduel_eng:09eb3d08",
+"libduel_eng:09eb3d74",
+"libduel_eng:09eb3e40",
+"libduel_eng:09eb3e88"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09eb3d08",
+"libduel_eng:09eb3d74",
+"libduel_eng:09eb3e40",
+"libduel_eng:09eb3e88"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 native setup key storage and update helpers; fix progress scanner compatibility of prior registrations.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb3d08 libduel_eng:09eb3d74 libduel_eng:09eb3e40 libduel_eng:09eb3e88",
+"updated": "2026-12-15T20:17:18Z",
+"created": "2026-12-14T22:55:07Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/66",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 65,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb4f44",
+"libduel_eng:09f240b4",
+"libduel_eng:09f243c8",
+"libduel_eng:09f24428"
+],
+"targets": [
+[
+"libduel_eng:09eb4f44",
+"libduel_eng:09f240b4",
+"libduel_eng:09f243c8",
+"libduel_eng:09f24428"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09eb4f44",
+"libduel_eng:09f240b4",
+"libduel_eng:09f243c8",
+"libduel_eng:09f24428"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 resolution dispatcher and candidate storage/enumeration.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb4f44 libduel_eng:09f240b4 libduel_eng:09f243c8 libduel_eng:09f24428",
+"updated": "2026-12-15T20:17:18Z",
+"created": "2026-12-14T22:40:33Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/65",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 64,
+"user": "SyrusKyury",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb30b8",
+"libduel_eng:09eb46d0",
+"libduel_eng:09eb471c",
+"libduel_eng:09eb4778",
+"libduel_eng:09eb4e44",
+"libduel_eng:09eb4e90",
+"libduel_eng:09eb4ec4",
+"libduel_eng:09eb4f10",
+"libduel_eng:09eb5008"
+],
+"targets": [
+[
+"libduel_eng:09eb30b8",
+"libduel_eng:09eb46d0",
+"libduel_eng:09eb471c",
+"libduel_eng:09eb4778",
+"libduel_eng:09eb4e44",
+"libduel_eng:09eb4e90",
+"libduel_eng:09eb4ec4",
+"libduel_eng:09eb4f10",
+"libduel_eng:09eb5008"
+],
+[],
+[]
+],
+"working": [
+[
+"libduel_eng:09eb30b8",
+"libduel_eng:09eb46d0",
+"libduel_eng:09eb471c",
+"libduel_eng:09eb4778",
+"libduel_eng:09eb4e44",
+"libduel_eng:09eb4e90",
+"libduel_eng:09eb4ec4",
+"libduel_eng:09eb4f10",
+"libduel_eng:09eb5008"
+],
+[],
+[]
+],
+"now": "TF1Effects \u2014 effect callback dispatch, presence queries and bounded RNG.",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb30b8 libduel_eng:09eb46d0 libduel_eng:09eb471c libduel_eng:09eb4778 libduel_eng:09eb4e44 libduel_eng:09eb4e90 libduel_eng:09eb4ec4 libduel_eng:09eb4f10 libduel_eng:09eb5008",
+"updated": "2026-12-15T20:17:19Z",
+"created": "2026-12-14T22:24:08Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/64",
+"labels": [],
+"model": "GPT-6.2"
+},
+{
+"number": 63,
+"user": "SLADJANDROO",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb1094",
+"libduel_eng:09eb13fc",
+"libduel_eng:09eb2b20",
+"libduel_eng:09eb3ec4",
+"libduel_eng:09ed2f9c",
+"libduel_eng:09f4abd8",
+"libduel_eng:09f4abe0",
+"libduel_eng:09f4abe8",
+"libduel_eng:09f4d2b0",
+"libduel_eng:09f4d838"
+],
+"targets": [
+[
+"libduel_eng:09eb1094",
+"libduel_eng:09eb13fc",
+"libduel_eng:09eb2b20",
+"libduel_eng:09eb3ec4",
+"libduel_eng:09ed2f9c",
+"libduel_eng:09f4abd8",
+"libduel_eng:09f4abe0",
+"libduel_eng:09f4abe8",
+"libduel_eng:09f4d2b0",
+"libduel_eng:09f4d838"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb1094 libduel_eng:09eb13fc libduel_eng:09eb2b20 libduel_eng:09eb3ec4 libduel_eng:09ed2f9c libduel_eng:09f4abd8 libduel_eng:09f4abe0 libduel_eng:09f4abe8 libduel_eng:09f4d2b0 libd",
+"updated": "2026-12-15T20:20:04Z",
+"created": "2026-12-14T20:34:18Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/63",
+"labels": [],
+"model": "gpt-6-luna"
+},
+{
+"number": 62,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f42de8",
+"libduel_eng:09f42fa8",
+"libduel_eng:09f43150",
+"libduel_eng:09f433a0",
+"libduel_eng:09f43470",
+"libduel_eng:09f4aaf8",
+"libduel_eng:09f4ab68"
+],
+"targets": [
+[
+"libduel_eng:09f42de8",
+"libduel_eng:09f42fa8",
+"libduel_eng:09f43150",
+"libduel_eng:09f433a0",
+"libduel_eng:09f43470",
+"libduel_eng:09f4aaf8",
+"libduel_eng:09f4ab68"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f42de8 libduel_eng:09f42fa8 libduel_eng:09f43150 libduel_eng:09f433a0 libduel_eng:09f43470 libduel_eng:09f4aaf8 libduel_eng:09f4ab68",
+"updated": "2026-12-14T20:09:13Z",
+"created": "2026-12-14T20:06:59Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/62",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 61,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f43954",
+"libduel_eng:09f43c04",
+"libduel_eng:09f43adc",
+"libduel_eng:09f43ca0",
+"libduel_eng:09f43f00",
+"libduel_eng:09f44114"
+],
+"targets": [
+[
+"libduel_eng:09f43954",
+"libduel_eng:09f43c04",
+"libduel_eng:09f43adc",
+"libduel_eng:09f43ca0",
+"libduel_eng:09f43f00",
+"libduel_eng:09f44114"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f43954 libduel_eng:09f43c04 libduel_eng:09f43adc libduel_eng:09f43ca0 libduel_eng:09f43f00 libduel_eng:09f44114",
+"updated": "2026-12-14T20:05:51Z",
+"created": "2026-12-14T19:53:51Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/61",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 60,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a3844c",
+"libduel_draw:09a3849c",
+"libduel_draw:09a384f8",
+"libduel_draw:09a3856c",
+"libduel_draw:09a385c0",
+"libduel_draw:09a3863c"
+],
+"targets": [
+[
+"libduel_draw:09a3844c",
+"libduel_draw:09a3849c",
+"libduel_draw:09a384f8",
+"libduel_draw:09a3856c",
+"libduel_draw:09a385c0",
+"libduel_draw:09a3863c"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a3844c libduel_draw:09a3849c libduel_draw:09a384f8 libduel_draw:09a3856c libduel_draw:09a385c0 libduel_draw:09a3863c",
+"updated": "2026-12-14T19:52:16Z",
+"created": "2026-12-14T19:41:49Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/60",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 59,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a66310",
+"libduel_draw:09a67084",
+"libduel_draw:09a67acc",
+"libduel_draw:09a67734",
+"libduel_draw:09a67fd4",
+"libduel_draw:09a682d4",
+"libduel_draw:09a683b0"
+],
+"targets": [
+[
+"libduel_draw:09a66310",
+"libduel_draw:09a67084",
+"libduel_draw:09a67acc",
+"libduel_draw:09a67734",
+"libduel_draw:09a67fd4",
+"libduel_draw:09a682d4",
+"libduel_draw:09a683b0"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a66310 libduel_draw:09a67084 libduel_draw:09a67acc libduel_draw:09a67734 libduel_draw:09a67fd4 libduel_draw:09a682d4 libduel_draw:09a683b0",
+"updated": "2026-12-14T19:38:48Z",
+"created": "2026-12-14T19:29:47Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/59",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 58,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a72664",
+"libduel_draw:09a726d8",
+"libduel_draw:09a72718",
+"libduel_draw:09a727d8",
+"libduel_draw:09a72d98",
+"libduel_draw:09a72f38",
+"libduel_draw:09a73d68",
+"libduel_draw:09a74088",
+"libduel_draw:09a745e0",
+"libduel_draw:09a74614"
+],
+"targets": [
+[
+"libduel_draw:09a72664",
+"libduel_draw:09a726d8",
+"libduel_draw:09a72718",
+"libduel_draw:09a727d8",
+"libduel_draw:09a72d98",
+"libduel_draw:09a72f38",
+"libduel_draw:09a73d68",
+"libduel_draw:09a74088",
+"libduel_draw:09a745e0",
+"libduel_draw:09a74614"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a72664 libduel_draw:09a726d8 libduel_draw:09a72718 libduel_draw:09a727d8 libduel_draw:09a72d98 libduel_draw:09a72f38 libduel_draw:09a73d68 libduel_draw:09a74088 libduel_draw:09a7",
+"updated": "2026-12-14T18:45:30Z",
+"created": "2026-12-14T18:36:13Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/58",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 57,
+"user": "SLADJANDROO",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb30e8",
+"libduel_eng:09f42de8",
+"libduel_eng:09f4aaf8"
+],
+"targets": [
+[
+"libduel_eng:09eb30e8",
+"libduel_eng:09f42de8",
+"libduel_eng:09f4aaf8"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb30e8 libduel_eng:09f42de8 libduel_eng:09f4aaf8",
+"updated": "2026-12-14T18:29:28Z",
+"created": "2026-12-14T18:27:08Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/57",
+"labels": [],
+"model": "auto"
+},
+{
+"number": 56,
+"user": "SLADJANDROO",
+"state": "closed",
+"ids": [
+"libduel_draw:09a30a84",
+"libduel_draw:09a30e68",
+"libduel_draw:09a740ec",
+"libduel_draw:09a76618",
+"libduel_draw:09a76620",
+"libduel_draw:09a766a4",
+"libduel_draw:09a76964",
+"libduel_draw:09a7696c",
+"libduel_draw:09a7698c",
+"libduel_draw:09a76a50"
+],
+"targets": [
+[
+"libduel_draw:09a30a84",
+"libduel_draw:09a30e68",
+"libduel_draw:09a740ec",
+"libduel_draw:09a76618",
+"libduel_draw:09a76620",
+"libduel_draw:09a766a4",
+"libduel_draw:09a76964",
+"libduel_draw:09a7696c",
+"libduel_draw:09a7698c",
+"libduel_draw:09a76a50"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a30a84 libduel_draw:09a30e68 libduel_draw:09a740ec libduel_draw:09a76618 libduel_draw:09a76620 libduel_draw:09a766a4 libduel_draw:09a76964 libduel_draw:09a7696c libduel_draw:09a7",
+"updated": "2026-12-14T18:26:28Z",
+"created": "2026-12-14T18:23:34Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/56",
+"labels": [],
+"model": "auto"
+},
+{
+"number": 55,
+"user": "SLADJANDROO",
+"state": "closed",
+"ids": [
+"libduel_draw:09a76994",
+"libduel_draw:09a7699c",
+"libduel_draw:09a769ec",
+"libduel_draw:09a7697c",
+"libduel_draw:09a76984",
+"libduel_draw:09a76974",
+"libduel_draw:09a76a48"
+],
+"targets": [
+[
+"libduel_draw:09a76994",
+"libduel_draw:09a7699c",
+"libduel_draw:09a769ec",
+"libduel_draw:09a7697c",
+"libduel_draw:09a76984",
+"libduel_draw:09a76974",
+"libduel_draw:09a76a48"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a76994 libduel_draw:09a7699c libduel_draw:09a769ec libduel_draw:09a7697c libduel_draw:09a76984 libduel_draw:09a76974 libduel_draw:09a76a48",
+"updated": "2026-12-14T18:22:42Z",
+"created": "2026-12-14T18:19:58Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/55",
+"labels": [],
+"model": "auto"
+},
+{
+"number": 54,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a3844c",
+"libduel_draw:09a3849c",
+"libduel_draw:09a384f8",
+"libduel_draw:09a3856c",
+"libduel_draw:09a385c0",
+"libduel_draw:09a3863c",
+"libduel_draw:09a387e8",
+"libduel_draw:09a38848"
+],
+"targets": [
+[
+"libduel_draw:09a3844c",
+"libduel_draw:09a3849c",
+"libduel_draw:09a384f8",
+"libduel_draw:09a3856c",
+"libduel_draw:09a385c0",
+"libduel_draw:09a3863c",
+"libduel_draw:09a387e8",
+"libduel_draw:09a38848"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a3844c libduel_draw:09a3849c libduel_draw:09a384f8 libduel_draw:09a3856c libduel_draw:09a385c0 libduel_draw:09a3863c libduel_draw:09a387e8 libduel_draw:09a38848",
+"updated": "2026-12-14T18:26:54Z",
+"created": "2026-12-14T17:49:38Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/54",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 53,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a76404",
+"libduel_draw:09a7640c",
+"libduel_draw:09a7643c",
+"libduel_draw:09a76444",
+"libduel_draw:09a7644c",
+"libduel_draw:09a76454",
+"libduel_draw:09a7646c",
+"libduel_draw:09a76484",
+"libduel_draw:09a7649c",
+"libduel_draw:09a764b4"
+],
+"targets": [
+[
+"libduel_draw:09a76404",
+"libduel_draw:09a7640c",
+"libduel_draw:09a7643c",
+"libduel_draw:09a76444",
+"libduel_draw:09a7644c",
+"libduel_draw:09a76454",
+"libduel_draw:09a7646c",
+"libduel_draw:09a76484",
+"libduel_draw:09a7649c",
+"libduel_draw:09a764b4"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a76404 libduel_draw:09a7640c libduel_draw:09a7643c libduel_draw:09a76444 libduel_draw:09a7644c libduel_draw:09a76454 libduel_draw:09a7646c libduel_draw:09a76484 libduel_draw:09a7",
+"updated": "2026-12-14T17:43:04Z",
+"created": "2026-12-14T17:33:43Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/53",
+"labels": [],
+"model": "gpt-6-codex"
+},
+{
+"number": 52,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a2c11c",
+"libduel_draw:09a2c570",
+"libduel_draw:09a2d04c",
+"libduel_draw:09a2c95c",
+"libduel_draw:09a2c9e8",
+"libduel_draw:09a2d808"
+],
+"targets": [
+[
+"libduel_draw:09a2c11c",
+"libduel_draw:09a2c570",
+"libduel_draw:09a2d04c",
+"libduel_draw:09a2c95c",
+"libduel_draw:09a2c9e8",
+"libduel_draw:09a2d808"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a2c11c libduel_draw:09a2c570 libduel_draw:09a2d04c libduel_draw:09a2c95c libduel_draw:09a2c9e8 libduel_draw:09a2d808",
+"updated": "2026-12-14T17:24:26Z",
+"created": "2026-12-14T17:06:17Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/52",
+"labels": [],
+"model": "gpt-6-codex"
+},
+{
+"number": 51,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a2b46c",
+"libduel_draw:09a2b4a8",
+"libduel_draw:09a2c564",
+"libduel_draw:09a2c6ac",
+"libduel_draw:09a2d040",
+"libduel_draw:09a2d14c",
+"libduel_draw:09a2d758"
+],
+"targets": [
+[
+"libduel_draw:09a2b46c",
+"libduel_draw:09a2b4a8",
+"libduel_draw:09a2c564",
+"libduel_draw:09a2c6ac",
+"libduel_draw:09a2d040",
+"libduel_draw:09a2d14c",
+"libduel_draw:09a2d758"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a2b46c libduel_draw:09a2b4a8 libduel_draw:09a2c564 libduel_draw:09a2c6ac libduel_draw:09a2d040 libduel_draw:09a2d14c libduel_draw:09a2d758",
+"updated": "2026-12-14T17:01:41Z",
+"created": "2026-12-14T16:53:17Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/51",
+"labels": [],
+"model": "gpt-6-codex"
+},
+{
+"number": 50,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a3844c",
+"libduel_draw:09a3849c",
+"libduel_draw:09a384f8",
+"libduel_draw:09a3856c",
+"libduel_draw:09a385c0",
+"libduel_draw:09a3863c",
+"libduel_draw:09a387e8",
+"libduel_draw:09a38848"
+],
+"targets": [
+[
+"libduel_draw:09a3844c",
+"libduel_draw:09a3849c",
+"libduel_draw:09a384f8",
+"libduel_draw:09a3856c",
+"libduel_draw:09a385c0",
+"libduel_draw:09a3863c",
+"libduel_draw:09a387e8",
+"libduel_draw:09a38848"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a3844c libduel_draw:09a3849c libduel_draw:09a384f8 libduel_draw:09a3856c libduel_draw:09a385c0 libduel_draw:09a3863c libduel_draw:09a387e8 libduel_draw:09a38848",
+"updated": "2026-12-14T16:49:30Z",
+"created": "2026-12-14T16:17:52Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/50",
+"labels": [],
+"model": "gpt-6"
+},
+{
+"number": 49,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a37898",
+"libduel_draw:09a378e4",
+"libduel_draw:09a37ef0",
+"libduel_draw:09a37f90",
+"libduel_draw:09a37fd8",
+"libduel_draw:09a38024",
+"libduel_draw:09a38248"
+],
+"targets": [
+[
+"libduel_draw:09a37898",
+"libduel_draw:09a378e4",
+"libduel_draw:09a37ef0",
+"libduel_draw:09a37f90",
+"libduel_draw:09a37fd8",
+"libduel_draw:09a38024",
+"libduel_draw:09a38248"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a37898 libduel_draw:09a378e4 libduel_draw:09a37ef0 libduel_draw:09a37f90 libduel_draw:09a37fd8 libduel_draw:09a38024 libduel_draw:09a38248",
+"updated": "2026-12-14T15:59:27Z",
+"created": "2026-12-14T15:42:57Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/49",
+"labels": [],
+"model": "gpt-6"
+},
+{
+"number": 48,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a74dc4",
+"libduel_draw:09a74d8c",
+"libduel_draw:09a75cb0",
+"libduel_draw:09a5db98",
+"libduel_draw:09a16c7c",
+"libduel_draw:09a19edc"
+],
+"targets": [
+[
+"libduel_draw:09a74dc4",
+"libduel_draw:09a74d8c",
+"libduel_draw:09a75cb0",
+"libduel_draw:09a5db98",
+"libduel_draw:09a16c7c",
+"libduel_draw:09a19edc"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw voice and resource helpers batch",
+"updated": "2026-12-15T20:20:03Z",
+"created": "2026-12-14T15:08:38Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/48",
+"labels": [],
+"model": "gpt-6"
+},
+{
+"number": 47,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a17dc8",
+"libduel_draw:09a17ea8",
+"libduel_draw:09a17ef0",
+"libduel_draw:09a17f10",
+"libduel_draw:09a17fb8",
+"libduel_draw:09a17fc4",
+"libduel_draw:09a17fd0"
+],
+"targets": [
+[
+"libduel_draw:09a17dc8",
+"libduel_draw:09a17ea8",
+"libduel_draw:09a17ef0",
+"libduel_draw:09a17f10",
+"libduel_draw:09a17fb8",
+"libduel_draw:09a17fc4",
+"libduel_draw:09a17fd0"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a17dc8 libduel_draw:09a17ea8 libduel_draw:09a17ef0 libduel_draw:09a17f10 libduel_draw:09a17fb8 libduel_draw:09a17fc4 libduel_draw:09a17fd0",
+"updated": "2026-12-15T20:20:03Z",
+"created": "2026-12-14T14:52:24Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/47",
+"labels": [],
+"model": "gpt-6"
+},
+{
+"number": 46,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a15a38",
+"libduel_draw:09a16534",
+"libduel_draw:09a165a8",
+"libduel_draw:09a166e8",
+"libduel_draw:09a16f14",
+"libduel_draw:09a17a40",
+"libduel_draw:09a17a7c"
+],
+"targets": [
+[
+"libduel_draw:09a15a38",
+"libduel_draw:09a16534",
+"libduel_draw:09a165a8",
+"libduel_draw:09a166e8",
+"libduel_draw:09a16f14",
+"libduel_draw:09a17a40",
+"libduel_draw:09a17a7c"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a15a38 libduel_draw:09a16534 libduel_draw:09a165a8 libduel_draw:09a166e8 libduel_draw:09a16f14 libduel_draw:09a17a40 libduel_draw:09a17a7c",
+"updated": "2026-12-15T20:20:02Z",
+"created": "2026-12-14T14:26:40Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/46",
+"labels": [],
+"model": "gpt-6"
+},
+{
+"number": 45,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a17388",
+"libduel_draw:09a174f4",
+"libduel_draw:09a17528",
+"libduel_draw:09a1755c",
+"libduel_draw:09a2aa24",
+"libduel_draw:09a2aa70"
+],
+"targets": [
+[
+"libduel_draw:09a17388",
+"libduel_draw:09a174f4",
+"libduel_draw:09a17528",
+"libduel_draw:09a1755c",
+"libduel_draw:09a2aa24",
+"libduel_draw:09a2aa70"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a17388 libduel_draw:09a174f4 libduel_draw:09a17528 libduel_draw:09a1755c libduel_draw:09a2aa24 libduel_draw:09a2aa70",
+"updated": "2026-12-15T20:20:02Z",
+"created": "2026-12-14T14:17:09Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/45",
+"labels": [],
+"model": "gpt-6"
+},
+{
+"number": 44,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a17cd8",
+"libduel_draw:09a17d14",
+"libduel_draw:09a17ce0",
+"libduel_draw:09a17d3c",
+"libduel_draw:09a17eb0",
+"libduel_draw:09a18050",
+"libduel_draw:09a18380"
+],
+"targets": [
+[
+"libduel_draw:09a17cd8",
+"libduel_draw:09a17d14",
+"libduel_draw:09a17ce0",
+"libduel_draw:09a17d3c",
+"libduel_draw:09a17eb0",
+"libduel_draw:09a18050",
+"libduel_draw:09a18380"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a17cd8 libduel_draw:09a17d14 libduel_draw:09a17ce0 libduel_draw:09a17d3c libduel_draw:09a17eb0 libduel_draw:09a18050 libduel_draw:09a18380",
+"updated": "2026-12-14T16:15:42Z",
+"created": "2026-12-14T13:53:48Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/44",
+"labels": [],
+"model": "gpt-6"
+},
+{
+"number": 43,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a765d0",
+"libduel_draw:09a765e8",
+"libduel_draw:09a76718",
+"libduel_draw:09a76730",
+"libduel_draw:09a767a8",
+"libduel_draw:09a767c0",
+"libduel_draw:09a767d8",
+"libduel_draw:09a76868",
+"libduel_draw:09a76898"
+],
+"targets": [
+[
+"libduel_draw:09a765d0",
+"libduel_draw:09a765e8",
+"libduel_draw:09a76718",
+"libduel_draw:09a76730",
+"libduel_draw:09a767a8",
+"libduel_draw:09a767c0",
+"libduel_draw:09a767d8",
+"libduel_draw:09a76868",
+"libduel_draw:09a76898"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a765d0 libduel_draw:09a765e8 libduel_draw:09a76718 libduel_draw:09a76730 libduel_draw:09a767a8 libduel_draw:09a767c0 libduel_draw:09a767d8 libduel_draw:09a76868 libduel_draw:09a7",
+"updated": "2026-12-15T20:20:01Z",
+"created": "2026-12-14T13:41:03Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/43",
+"labels": [],
+"model": "gpt-6"
+},
+{
+"number": 42,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f625ec",
+"libduel_eng:09f62768",
+"libduel_eng:09f62780",
+"libduel_eng:09f62798",
+"libduel_eng:09f62b98",
+"libduel_eng:09f62e04"
+],
+"targets": [
+[
+"libduel_eng:09f625ec",
+"libduel_eng:09f62768",
+"libduel_eng:09f62780",
+"libduel_eng:09f62798",
+"libduel_eng:09f62b98",
+"libduel_eng:09f62e04"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f625ec libduel_eng:09f62768 libduel_eng:09f62780 libduel_eng:09f62798 libduel_eng:09f62b98 libduel_eng:09f62e04",
+"updated": "2026-12-15T20:20:01Z",
+"created": "2026-12-14T13:23:42Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/42",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 41,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f62814",
+"libduel_eng:09f6285c",
+"libduel_eng:09f628a4",
+"libduel_eng:09f628ec",
+"libduel_eng:09f62934",
+"libduel_eng:09f62a68"
+],
+"targets": [
+[
+"libduel_eng:09f62814",
+"libduel_eng:09f6285c",
+"libduel_eng:09f628a4",
+"libduel_eng:09f628ec",
+"libduel_eng:09f62934",
+"libduel_eng:09f62a68"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f62814 libduel_eng:09f6285c libduel_eng:09f628a4 libduel_eng:09f628ec libduel_eng:09f62934 libduel_eng:09f62a68",
+"updated": "2026-12-15T20:20:00Z",
+"created": "2026-12-14T12:59:47Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/41",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 40,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb2fc8",
+"libduel_eng:09eb3020"
+],
+"targets": [
+[
+"libduel_eng:09eb2fc8",
+"libduel_eng:09eb3020"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb2fc8 libduel_eng:09eb3020",
+"updated": "2026-12-15T20:20:00Z",
+"created": "2026-12-14T12:44:46Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/40",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 39,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb2f48"
+],
+"targets": [
+[
+"libduel_eng:09eb2f48"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb2f48",
+"updated": "2026-12-15T20:19:59Z",
+"created": "2026-12-14T12:42:54Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/39",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 38,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb2ef4"
+],
+"targets": [
+[
+"libduel_eng:09eb2ef4"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb2ef4",
+"updated": "2026-12-14T12:56:38Z",
+"created": "2026-12-14T12:31:25Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/38",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 37,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb2c34"
+],
+"targets": [
+[
+"libduel_eng:09eb2c34"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb2c34",
+"updated": "2026-12-15T20:19:59Z",
+"created": "2026-12-14T12:24:07Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/37",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 36,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb2b8c"
+],
+"targets": [
+[
+"libduel_eng:09eb2b8c"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb2b8c",
+"updated": "2026-12-15T20:19:58Z",
+"created": "2026-12-14T12:15:48Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/36",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 35,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb2b6c"
+],
+"targets": [
+[
+"libduel_eng:09eb2b6c"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb2b6c",
+"updated": "2026-12-15T20:19:58Z",
+"created": "2026-12-14T11:57:33Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/35",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 34,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb2b54"
+],
+"targets": [
+[
+"libduel_eng:09eb2b54"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb2b54",
+"updated": "2026-12-15T20:19:57Z",
+"created": "2026-12-14T11:50:41Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/34",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 33,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb2b34"
+],
+"targets": [
+[
+"libduel_eng:09eb2b34"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb2b34",
+"updated": "2026-12-15T20:19:57Z",
+"created": "2026-12-14T11:42:53Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/33",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 32,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb2b28"
+],
+"targets": [
+[
+"libduel_eng:09eb2b28"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb2b28",
+"updated": "2026-12-15T20:19:56Z",
+"created": "2026-12-14T11:35:57Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/32",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 31,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09eb2a80"
+],
+"targets": [
+[
+"libduel_eng:09eb2a80"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09eb2a80",
+"updated": "2026-12-15T20:19:56Z",
+"created": "2026-12-14T11:23:25Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/31",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 30,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_draw:09a2d8dc"
+],
+"targets": [
+[
+"libduel_draw:09a2d8dc"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_draw:09a2d8dc",
+"updated": "2026-12-15T20:19:55Z",
+"created": "2026-12-14T11:15:11Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/30",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 29,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f43664"
+],
+"targets": [
+[
+"libduel_eng:09f43664"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f43664",
+"updated": "2026-12-15T20:19:55Z",
+"created": "2026-12-14T11:07:03Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/29",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 28,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f62dd0"
+],
+"targets": [
+[
+"libduel_eng:09f62dd0"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f62dd0",
+"updated": "2026-12-15T20:19:54Z",
+"created": "2026-12-14T01:58:16Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/28",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 27,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f4e468"
+],
+"targets": [
+[
+"libduel_eng:09f4e468"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f4e468",
+"updated": "2026-12-15T20:19:54Z",
+"created": "2026-12-14T01:51:52Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/27",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 26,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f438d8"
+],
+"targets": [
+[
+"libduel_eng:09f438d8"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f438d8",
+"updated": "2026-12-15T20:19:53Z",
+"created": "2026-12-14T01:42:25Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/26",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 25,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f4a888"
+],
+"targets": [
+[
+"libduel_eng:09f4a888"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f4a888",
+"updated": "2026-12-15T20:19:53Z",
+"created": "2026-12-14T01:36:03Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/25",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 24,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f4a814"
+],
+"targets": [
+[
+"libduel_eng:09f4a814"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f4a814",
+"updated": "2026-12-15T20:19:52Z",
+"created": "2026-12-14T01:28:56Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/24",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 23,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f4a7a0"
+],
+"targets": [
+[
+"libduel_eng:09f4a7a0"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f4a7a0",
+"updated": "2026-12-15T20:20:22Z",
+"created": "2026-12-14T01:22:17Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/23",
+"labels": [],
+"model": "unknown"
+},
+{
+"number": 22,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f4a72c"
+],
+"targets": [
+[
+"libduel_eng:09f4a72c"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f4a72c",
+"updated": "2026-12-15T20:20:22Z",
+"created": "2026-12-14T01:11:55Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/22",
+"labels": [],
+"model": "gpt-6-luna"
+},
+{
+"number": 21,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f4a6b8"
+],
+"targets": [
+[
+"libduel_eng:09f4a6b8"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f4a6b8",
+"updated": "2026-12-15T20:20:21Z",
+"created": "2026-12-14T01:03:27Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/21",
+"labels": [],
+"model": "gpt-6-luna"
+},
+{
+"number": 20,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f45878"
+],
+"targets": [
+[
+"libduel_eng:09f45878"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f45878",
+"updated": "2026-12-15T20:20:21Z",
+"created": "2026-12-14T00:51:45Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/20",
+"labels": [],
+"model": "gpt-6-luna"
+},
+{
+"number": 19,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f62e10"
+],
+"targets": [
+[
+"libduel_eng:09f62e10"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f62e10",
+"updated": "2026-12-15T20:20:20Z",
+"created": "2026-12-14T00:44:01Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/19",
+"labels": [],
+"model": "gpt-6-luna"
+},
+{
+"number": 18,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f62c1c"
+],
+"targets": [
+[
+"libduel_eng:09f62c1c"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f62c1c",
+"updated": "2026-12-15T20:20:20Z",
+"created": "2026-12-14T00:38:16Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/18",
+"labels": [],
+"model": "gpt-6-luna"
+},
+{
+"number": 17,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f62c10"
+],
+"targets": [
+[
+"libduel_eng:09f62c10"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f62c10",
+"updated": "2026-12-15T20:20:19Z",
+"created": "2026-12-14T00:30:54Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/17",
+"labels": [],
+"model": "gpt-6-luna"
+},
+{
+"number": 16,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f62be4"
+],
+"targets": [
+[
+"libduel_eng:09f62be4"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f62be4",
+"updated": "2026-12-15T20:20:19Z",
+"created": "2026-12-14T00:24:21Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/16",
+"labels": [],
+"model": "gpt-6-luna"
+},
+{
+"number": 15,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f62bd0"
+],
+"targets": [
+[
+"libduel_eng:09f62bd0"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f62bd0",
+"updated": "2026-12-15T20:20:18Z",
+"created": "2026-12-14T00:13:27Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/15",
+"labels": [],
+"model": "gpt-6-luna"
+},
+{
+"number": 14,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f62b8c"
+],
+"targets": [
+[
+"libduel_eng:09f62b8c"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f62b8c",
+"updated": "2026-12-15T20:20:18Z",
+"created": "2026-12-13T21:45:29Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/14",
+"labels": [],
+"model": "gpt-6-luna"
+},
+{
+"number": 12,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f627a4"
+],
+"targets": [
+[
+"libduel_eng:09f627a4"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f627a4",
+"updated": "2026-12-14T21:00:12Z",
+"created": "2026-12-13T21:36:41Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/12",
+"labels": [],
+"model": "gpt-6-luna"
+},
+{
+"number": 11,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f6278c"
+],
+"targets": [
+[
+"libduel_eng:09f6278c"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f6278c",
+"updated": "2026-12-13T21:36:39Z",
+"created": "2026-12-13T21:30:01Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/11",
+"labels": [],
+"model": "gpt-6-luna"
+},
+{
+"number": 10,
+"user": "norym-hyacinthum",
+"state": "closed",
+"ids": [
+"libduel_eng:09f62774"
+],
+"targets": [
+[
+"libduel_eng:09f62774"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f62774",
+"updated": "2026-12-13T21:29:50Z",
+"created": "2026-12-13T19:58:01Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/10",
+"labels": [],
+"model": "gpt-6-luna"
+},
+{
+"number": 9,
+"user": "SLADJANDROO",
+"state": "closed",
+"ids": [
+"libhtml_view:08efcd9c",
+"libhtml_view:08efce14",
+"libhtml_view:08efceb8",
+"libhtml_view:08efcf08",
+"libhtml_view:08efd034",
+"libhtml_view:08efd0e4",
+"libhtml_view:08efd104"
+],
+"targets": [
+[
+"libhtml_view:08efcd9c",
+"libhtml_view:08efce14",
+"libhtml_view:08efceb8",
+"libhtml_view:08efcf08",
+"libhtml_view:08efd034",
+"libhtml_view:08efd0e4",
+"libhtml_view:08efd104"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "Batch 2 of 2 \u2014 implementing language mapping, URL/save paths, and viewer callbacks.",
+"wide": false,
+"prs": [],
+"title": "claim: libhtml_view:08efcd9c libhtml_view:08efce14 libhtml_view:08efceb8 libhtml_view:08efcf08 libhtml_view:08efd034 libhtml_view:08efd0e4 libhtml_view:08efd104",
+"updated": "2026-12-15T20:20:17Z",
+"created": "2026-12-13T19:38:54Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/9",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 8,
+"user": "SLADJANDROO",
+"state": "closed",
+"ids": [
+"libhtml_view:08efca00",
+"libhtml_view:08efca34",
+"libhtml_view:08efca84",
+"libhtml_view:08efca8c",
+"libhtml_view:08efcb34",
+"libhtml_view:08efcb78",
+"libhtml_view:08efcc44",
+"libhtml_view:08efcc78",
+"libhtml_view:08efcd58"
+],
+"targets": [
+[
+"libhtml_view:08efca00",
+"libhtml_view:08efca34",
+"libhtml_view:08efca84",
+"libhtml_view:08efca8c",
+"libhtml_view:08efcb34",
+"libhtml_view:08efcb78",
+"libhtml_view:08efcc44",
+"libhtml_view:08efcc78",
+"libhtml_view:08efcd58"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "Batch 1 of 2 \u2014 implementing module entry, main loop, and network/HTTP lifecycle.",
+"wide": false,
+"prs": [],
+"title": "claim: libhtml_view:08efca00 libhtml_view:08efca34 libhtml_view:08efca84 libhtml_view:08efca8c libhtml_view:08efcb34 libhtml_view:08efcb78 libhtml_view:08efcc44 libhtml_view:08efcc78 libhtml_view:08ef",
+"updated": "2026-12-13T19:56:09Z",
+"created": "2026-12-13T19:38:53Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/8",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 7,
+"user": "SLADJANDROO",
+"state": "closed",
+"ids": [
+"libduel_eng:09f6240c"
+],
+"targets": [
+[
+"libduel_eng:09f6240c"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f6240c",
+"updated": "2026-12-13T19:36:22Z",
+"created": "2026-12-13T19:30:46Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/7",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 6,
+"user": "SLADJANDROO",
+"state": "closed",
+"ids": [
+"libduel_eng:09f623f4"
+],
+"targets": [
+[
+"libduel_eng:09f623f4"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f623f4",
+"updated": "2026-12-13T19:30:21Z",
+"created": "2026-12-13T19:22:33Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/6",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 5,
+"user": "SLADJANDROO",
+"state": "closed",
+"ids": [],
+"targets": [
+[],
+[],
+[
+"libconv_machine"
+]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "All 47 libconv_machine functions have merged; the module is complete.",
+"wide": true,
+"prs": [],
+"title": "claim: libconv_machine:*",
+"updated": "2026-12-13T21:32:35Z",
+"created": "2026-12-13T19:12:47Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/5",
+"labels": [],
+"model": "auto"
+},
+{
+"number": 4,
+"user": "SLADJANDROO",
+"state": "closed",
+"ids": [
+"libduel_eng:09f622dc"
+],
+"targets": [
+[
+"libduel_eng:09f622dc"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f622dc",
+"updated": "2026-12-13T19:21:42Z",
+"created": "2026-12-13T19:00:09Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/4",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 3,
+"user": "SLADJANDROO",
+"state": "closed",
+"ids": [
+"libduel_eng:09f622d0"
+],
+"targets": [
+[
+"libduel_eng:09f622d0"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f622d0",
+"updated": "2026-12-15T20:20:17Z",
+"created": "2026-12-13T18:58:15Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/3",
+"labels": [],
+"model": "auto"
+},
+{
+"number": 2,
+"user": "SLADJANDROO",
+"state": "closed",
+"ids": [
+"libduel_eng:09f622c4"
+],
+"targets": [
+[
+"libduel_eng:09f622c4"
+],
+[],
+[]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "",
+"wide": false,
+"prs": [],
+"title": "claim: libduel_eng:09f622c4",
+"updated": "2026-12-13T18:51:00Z",
+"created": "2026-12-13T18:18:59Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/2",
+"labels": [],
+"model": "GPT-6"
+},
+{
+"number": 1,
+"user": "SLADJANDROO",
+"state": "open",
+"ids": [],
+"targets": [
+[],
+[],
+[
+"BOOT"
+]
+],
+"working": [
+[],
+[],
+[]
+],
+"now": "Batch 79 PR open",
+"wide": true,
+"prs": [
+15,
+20,
+29,
+30,
+36,
+151,
+152,
+154,
+155
+],
+"title": "claim: BOOT:*",
+"updated": "2026-12-15T20:22:16Z",
+"created": "2026-12-13T17:34:49Z",
+"url": "https://github.com/SLADJANDROO/tagforce-decomp/issues/1",
+"labels": [],
+"model": "claude-opus-5-5"
+}
+],
+"open_prs": [
+{
+"number": 330,
+"title": "decomp: lesson duel setup swaps",
+"user": "Chill-Guy-Hub",
+"url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/330",
+"created": "2026-12-22T18:44:49Z",
+"updated": "2026-12-23T10:00:04Z",
+"draft": false,
+"branch": "decomp-libstory-lesson-duels",
+"text": "decomp: lesson duel setup swaps\nReadable C++ swaps for Tag Force Decomp.\n\nClaims:\n- SLADJANDROO/tagforce-decomp#146 claim: libstory:08f0ef0c libstory:08f0ef4c\n- SLADJANDROO/tagforce-decomp#145 claim: libfield:091ddcbc libfield:091ddd08\n- SLADJANDROO/tagforce-decomp#144 claim: libfield:091c7014 libfield:091c70ac\n- SLADJANDROO/tagforce-decomp#143 claim: libfield:091cc628 libfield:091cc6d4\n- SLADJANDROO/tagforce-decomp#142 claim: libstory:08f01ad0 libstory:08f01b60\n- SLADJANDROO/tagforce-decomp#141 claim: libfield:091cccb8 libfield:091ccd44 libfield:091ccdd4 libfield:091ccbc4\n- SLADJANDROO/tagforce-decomp#140 claim: libduel_mgr:08efebdc libduel_mgr:08eff020 libduel_mgr:08eff0e4\n- SLADJANDROO/tagforce-decomp#139 claim: libduel_mgr:08efeaa4 libduel_mgr:08efeab8 libduel_mgr:08efeb10 libduel_mgr:08efeb58\n\nChecked with `tfdecomp.py check`:\n```\nstatic check passed with 2 new swaps; full build passed; runtime session not supplied\n```\ndecomp-libstory-lesson-duels"
+},
+{
+"number": 328,
+"title": "decomp: field orthographic scope swaps",
+"user": "Chill-Guy-Hub",
+"url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/328",
+"created": "2026-12-22T18:30:53Z",
+"updated": "2026-12-22T18:30:53Z",
+"draft": false,
+"branch": "decomp-libfield-ortho-scope",
+"text": "decomp: field orthographic scope swaps\nReadable C++ swaps for Tag Force Decomp.\n\nClaims:\n- SLADJANDROO/tagforce-decomp#144 claim: libfield:091c7014 libfield:091c70ac\n- SLADJANDROO/tagforce-decomp#143 claim: libfield:091cc628 libfield:091cc6d4\n- SLADJANDROO/tagforce-decomp#142 claim: libstory:08f01ad0 libstory:08f01b60\n- SLADJANDROO/tagforce-decomp#141 claim: libfield:091cccb8 libfield:091ccd44 libfield:091ccdd4 libfield:091ccbc4\n- SLADJANDROO/tagforce-decomp#140 claim: libduel_mgr:08efebdc libduel_mgr:08eff020 libduel_mgr:08eff0e4\n- SLADJANDROO/tagforce-decomp#139 claim: libduel_mgr:08efeaa4 libduel_mgr:08efeab8 libduel_mgr:08efeb10 libduel_mgr:08efeb58\n\nChecked with `tfdecomp.py check`:\n```\nstatic check passed with 2 new swaps; full build passed; runtime session not supplied\n```\ndecomp-libfield-ortho-scope"
+},
+{
+"number": 327,
+"title": "decomp: field GIM resource cleanup swaps",
+"user": "Chill-Guy-Hub",
+"url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/327",
+"created": "2026-12-22T17:54:27Z",
+"updated": "2026-12-22T17:54:27Z",
+"draft": false,
+"branch": "decomp-libfield-resource-cleanup",
+"text": "decomp: field GIM resource cleanup swaps\nReadable C++ swaps for Tag Force Decomp.\n\nClaims:\n- SLADJANDROO/tagforce-decomp#143 claim: libfield:091cc628 libfield:091cc6d4\n- SLADJANDROO/tagforce-decomp#142 claim: libstory:08f01ad0 libstory:08f01b60\n- SLADJANDROO/tagforce-decomp#141 claim: libfield:091cccb8 libfield:091ccd44 libfield:091ccdd4 libfield:091ccbc4\n- SLADJANDROO/tagforce-decomp#140 claim: libduel_mgr:08efebdc libduel_mgr:08eff020 libduel_mgr:08eff0e4\n- SLADJANDROO/tagforce-decomp#139 claim: libduel_mgr:08efeaa4 libduel_mgr:08efeab8 libduel_mgr:08efeb10 libduel_mgr:08efeb58\n\nChecked with `tfdecomp.py check`:\n```\nstatic check passed with 2 new swaps; full build passed; runtime session not supplied\n```\ndecomp-libfield-resource-cleanup"
+},
+{
+"number": 326,
+"title": "decomp: story money operation swaps",
+"user": "Chill-Guy-Hub",
+"url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/326",
+"created": "2026-12-22T17:46:13Z",
+"updated": "2026-12-22T17:46:13Z",
+"draft": false,
+"branch": "decomp-libstory-money-ops",
+"text": "decomp: story money operation swaps\nReadable C++ swaps for Tag Force Decomp.\n\nClaims:\n- SLADJANDROO/tagforce-decomp#142 claim: libstory:08f01ad0 libstory:08f01b60\n- SLADJANDROO/tagforce-decomp#141 claim: libfield:091cccb8 libfield:091ccd44 libfield:091ccdd4 libfield:091ccbc4\n- SLADJANDROO/tagforce-decomp#140 claim: libduel_mgr:08efebdc libduel_mgr:08eff020 libduel_mgr:08eff0e4\n- SLADJANDROO/tagforce-decomp#139 claim: libduel_mgr:08efeaa4 libduel_mgr:08efeab8 libduel_mgr:08efeb10 libduel_mgr:08efeb58\n\nChecked with `tfdecomp.py check`:\n```\nstatic check passed with 2 new swaps; full build passed; runtime session not supplied\n```\ndecomp-libstory-money-ops"
+},
+{
+"number": 325,
+"title": "decomp: field load cancellation swaps",
+"user": "Chill-Guy-Hub",
+"url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/325",
+"created": "2026-12-22T17:32:23Z",
+"updated": "2026-12-22T17:32:23Z",
+"draft": false,
+"branch": "decomp-libfield-load-cancellations",
+"text": "decomp: field load cancellation swaps\nReadable C++ swaps for Tag Force Decomp.\n\nClaims:\n- SLADJANDROO/tagforce-decomp#141 claim: libfield:091cccb8 libfield:091ccd44 libfield:091ccdd4 libfield:091ccbc4\n- SLADJANDROO/tagforce-decomp#140 claim: libduel_mgr:08efebdc libduel_mgr:08eff020 libduel_mgr:08eff0e4\n- SLADJANDROO/tagforce-decomp#139 claim: libduel_mgr:08efeaa4 libduel_mgr:08efeab8 libduel_mgr:08efeb10 libduel_mgr:08efeb58\n\nChecked with `tfdecomp.py check`:\n```\nstatic check passed with 4 new swaps; full build passed; runtime session not supplied\n```\ndecomp-libfield-load-cancellations"
+},
+{
+"number": 324,
+"title": "decomp: duel manager cut-in controls",
+"user": "Chill-Guy-Hub",
+"url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/324",
+"created": "2026-12-22T17:22:06Z",
+"updated": "2026-12-22T17:22:06Z",
+"draft": false,
+"branch": "decomp-libduel_mgr-cutin-controls",
+"text": "decomp: duel manager cut-in controls\nReadable C++ swaps for Tag Force Decomp.\n\nClaims:\n- SLADJANDROO/tagforce-decomp#140 claim: libduel_mgr:08efebdc libduel_mgr:08eff020 libduel_mgr:08eff0e4\n- SLADJANDROO/tagforce-decomp#139 claim: libduel_mgr:08efeaa4 libduel_mgr:08efeab8 libduel_mgr:08efeb10 libduel_mgr:08efeb58\n\nChecked with `tfdecomp.py check`:\n```\nstatic check: 3573 swaps in your tree, 3 new compared with the site; build: ok; no replay session supplied (runtime not verified)\n```\ndecomp-libduel_mgr-cutin-controls"
+},
+{
+"number": 323,
+"title": "decomp: duel manager event queue",
+"user": "Chill-Guy-Hub",
+"url": "https://github.com/SLADJANDROO/tagforcerecomp-preview/pull/323",
+"created": "2026-12-22T16:32:53Z",
+"updated": "2026-12-22T16:32:53Z",
+"draft": false,
+"branch": "decomp-libduel_mgr-event-queue",
+"text": "decomp: duel manager event queue\nReadable C++ swaps for Tag Force Decomp.\n\nClaims:\n- SLADJANDROO/tagforce-decomp#139 claim: libduel_mgr:08efeaa4 libduel_mgr:08efeab8 libduel_mgr:08efeb10 libduel_mgr:08efeb58\n\nChecked with `tfdecomp.py check`:\n```\nstatic check: 3574 swaps in your tree, 4 new compared with the site; build: ok; no replay session supplied (runtime not verified)\n```\ndecomp-libduel_mgr-event-queue"
+}
+]
+}
